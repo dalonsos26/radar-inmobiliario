@@ -10188,7 +10188,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "MURRA Y ASOCIADOS BIENES RAICES S.C.",
       "fecha_publicacion": "2026-05-17",
-      "days_on_market": 62,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/ca0b264e-62ed-47f9-a69a-018b261c49b1",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/200714134623-21fe170462b74762bd1c397f3ad6deea.jpg",
@@ -10196,9 +10196,9 @@
         "https://s3.amazonaws.com/nocnok-img/200714134635-7b64898d7e464651abf50b6542476fc3.jpg"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -10207,7 +10207,7 @@
           "precio": "8,500,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "lat": 25.5426189,
       "lng": -103.4583872,
       "m2_terreno": 860,
@@ -10676,7 +10676,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "MURRA Y ASOCIADOS BIENES RAICES S.C.",
       "fecha_publicacion": "2026-05-17",
-      "days_on_market": 62,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/5c66fbe9-ad94-45d9-a9de-018b20da292f",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/170625203811-64de96921bf0499d86d609880f50dba2.jpg",
@@ -10684,9 +10684,9 @@
         "https://s3.amazonaws.com/nocnok-img/170625203934-0f47c8a637934693973d7be22bf42e32.jpg"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -10695,7 +10695,7 @@
           "precio": "5,000,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 518,
       "m2_construccion": 915,
       "banos": 1,
@@ -10720,7 +10720,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "MURRA Y ASOCIADOS BIENES RAICES S.C.",
       "fecha_publicacion": "2026-05-17",
-      "days_on_market": 31,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/8aa583c0-d408-4454-b1df-018b20efe2e7",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/170711225717-a1ae54c046ae4debad59a7ce293241be.jpg",
@@ -10728,9 +10728,9 @@
         "https://s3.amazonaws.com/nocnok-img/170711230033-646ce029a7884940b41950f921ae741b.jpg"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -10739,7 +10739,7 @@
           "precio": "3,500,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 544,
       "m2_construccion": 682,
       "banos": 6,
@@ -10832,7 +10832,7 @@
     "1ce73233-3ca8-4a22-946e-0196d9db76fa": {
       "id": "1ce73233-3ca8-4a22-946e-0196d9db76fa",
       "code": "MX25-EQ10054",
-      "title": "Local en Venta en Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "title": "LOCAL EN VENTA EN EL CENTRO DE TORREON",
       "categoria": "Comercial",
       "tipo": "Local",
       "operacion": "Venta",
@@ -11337,7 +11337,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "MURRA Y ASOCIADOS BIENES RAICES S.C.",
       "fecha_publicacion": "2026-05-17",
-      "days_on_market": 31,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/b2128a77-81fd-48e5-be00-01900f809267",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/240612205205-0eb0db339b384489967019f30a7e1113.jpg",
@@ -11345,9 +11345,9 @@
         "https://s3.amazonaws.com/nocnok-img/240612205055-6c1ac54690494bb786fe63821b91894a.jpg"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -11356,7 +11356,7 @@
           "precio": "26,200,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 1906,
       "m2_construccion": 2693,
       "banos": 4,
@@ -11493,7 +11493,7 @@
     "9e9c9dd1-2119-4b5c-a0dd-019a5ff40f55": {
       "id": "9e9c9dd1-2119-4b5c-a0dd-019a5ff40f55",
       "code": "NN-EQ1000175",
-      "title": "Local en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "title": "RENTA LOCAL EN EL CENTRO, EN 2° PISO",
       "categoria": "Comercial",
       "tipo": "Local",
       "operacion": "Renta",
@@ -11861,7 +11861,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "MURRA Y ASOCIADOS BIENES RAICES S.C.",
       "fecha_publicacion": "2026-05-17",
-      "days_on_market": 31,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/fb3c2020-d1ae-4432-9d2f-01956f1158b5",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250615210314-c1f80696701e400f8140da8d70e4882es.webp",
@@ -11869,9 +11869,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250306233106-25886c34e71442198d004274256f603cs.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -11880,7 +11880,7 @@
           "precio": "6,990,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 463,
       "m2_construccion": 686,
       "banos": 6,
@@ -58504,7 +58504,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "MURRA Y ASOCIADOS BIENES RAICES S.C.",
       "fecha_publicacion": "2026-05-17",
-      "days_on_market": 31,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/dec90d67-d189-48a4-b5c1-01904747b86e",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-240623164816-b256357ae49e475bad741a255cd2d2afs.webp",
@@ -58512,9 +58512,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-240623164829-8d06faeca52847628b285ec8e76e4a59s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -58523,7 +58523,7 @@
           "precio": "5,000,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 751,
       "m2_construccion": 751,
       "banos": null,
@@ -58548,7 +58548,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "MURRA Y ASOCIADOS BIENES RAICES S.C.",
       "fecha_publicacion": "2026-05-17",
-      "days_on_market": 31,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/03ae0e51-c963-4603-8458-019182797583",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-240823214204-42d129c4a00145df963806c21ce0f6b2s.webp",
@@ -58556,9 +58556,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-240823214204-a957adde848e4f67b70eaaea8318cb0cs.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -58567,7 +58567,7 @@
           "precio": "3,282,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 7298,
       "m2_construccion": null,
       "banos": null,
@@ -94781,7 +94781,7 @@
       "estado": "Durango",
       "broker": "Diana Arenas",
       "fecha_publicacion": "2026-02-24",
-      "days_on_market": 61,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/3a6b2378-cf01-45aa-8c3c-019c97cbaf93",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260225203733-8a0985bb153c4dd891e13def2831fe81s.webp",
@@ -94789,9 +94789,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260225203735-a0762e2ee0ea4568a5176a73f31ce8c6s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-24",
-      "status": "delisted",
-      "delisted_at": "2026-11-25",
+      "last_seen": "2026-11-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 177,
       "precio_history": [
         {
@@ -94800,7 +94800,7 @@
           "precio": "5,000,000 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 3880,
       "m2_construccion": null,
       "banos": null,
@@ -105692,16 +105692,16 @@
       "estado": "Durango",
       "broker": "MURRA Y ASOCIADOS BIENES RAICES S.C.",
       "fecha_publicacion": "2026-05-17",
-      "days_on_market": 31,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/8c7b4fab-baba-4649-a2a2-019776715997",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250615201024-8b7c9da3b10d4b4c802aead848ab78e3s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-250615201023-bddb9bded11249b49453da85c978ddd4s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -105710,7 +105710,7 @@
           "precio": "1,000,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 3300,
       "m2_construccion": null,
       "banos": null,
@@ -105817,7 +105817,7 @@
       "estado": "Durango",
       "broker": "MURRA Y ASOCIADOS BIENES RAICES S.C.",
       "fecha_publicacion": "2026-05-17",
-      "days_on_market": 31,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/c9831297-7910-45ff-8ea7-019d9e426473",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260417195925-ad282f791b6846a68c75acd7bac8445fs.webp",
@@ -105825,9 +105825,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260417195957-0a02e2d4a5284e738528f8ad1af83b6ds.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -105836,7 +105836,7 @@
           "precio": "175,000 MXN Renta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 5000,
       "m2_construccion": 2948,
       "banos": null,
@@ -120627,7 +120627,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "MURRA Y ASOCIADOS BIENES RAICES S.C.",
       "fecha_publicacion": "2026-05-17",
-      "days_on_market": 31,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/839463cc-8b0d-47dd-afcd-018b26f8aabf",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/210607142656-4e9170d3bb584a55a15d2c630f1992a0.jpg",
@@ -120635,9 +120635,9 @@
         "https://s3.amazonaws.com/nocnok-img/220707175724-c150b78afd6c4e8fad9cb5ec69ba87cc.jpg"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -120646,7 +120646,7 @@
           "precio": "5,150,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 17606,
       "m2_construccion": null,
       "banos": null,
@@ -120671,7 +120671,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "MURRA Y ASOCIADOS BIENES RAICES S.C.",
       "fecha_publicacion": "2026-05-17",
-      "days_on_market": 31,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/d9d5d707-d426-4411-a428-0196c29473e3",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250511214359-127873bdad7748dea6f13c4a3b173b14s.webp",
@@ -120679,9 +120679,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250511214359-eb0732dbf66b47edbd3b267e48d1a3e0s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -120690,7 +120690,7 @@
           "precio": "7,000,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 450000,
       "m2_construccion": null,
       "banos": null,
@@ -130252,7 +130252,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "MURRA Y ASOCIADOS BIENES RAICES S.C.",
       "fecha_publicacion": "2026-06-10",
-      "days_on_market": 31,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/58b7801a-ce06-4816-88d6-019eb356277b",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260610193145-95e081391b9a430095e5e83ea9d33d51s.webp",
@@ -130260,9 +130260,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260610193145-17aaea6bd7574a7a922a5170f65506b5s.webp"
       ],
       "first_seen": "2026-06-11",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 170,
       "precio_history": [
         {
@@ -130271,7 +130271,7 @@
           "precio": "2,750,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 150,
       "m2_construccion": 300,
       "banos": 7,
@@ -211076,9 +211076,9 @@
       ],
       "first_seen": "2026-08-04",
       "last_seen": "2026-11-28",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-11-28",
+      "days_listed": 116,
       "precio_history": [
         {
           "date": "2026-08-04",
@@ -211089,7 +211089,8 @@
       "m2_terreno": 650,
       "m2_construccion": 650,
       "banos": 2,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "524eaaec-4c07-47c6-8130-019273a4b3f8": {
       "id": "524eaaec-4c07-47c6-8130-019273a4b3f8",
@@ -237124,7 +237125,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "MURRA Y ASOCIADOS BIENES RAICES S.C.",
       "fecha_publicacion": "2026-09-11",
-      "days_on_market": 31,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/6f549434-ccee-47f8-a9c3-01a0936d5167",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260911202422-db654bea94154d328e21c32ddf4f3423s.webp",
@@ -237132,9 +237133,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260911202435-a2665c76c10044c281373cbb0dbe2a03s.webp"
       ],
       "first_seen": "2026-09-12",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 77,
       "precio_history": [
         {
@@ -237143,7 +237144,7 @@
           "precio": "2,750,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 150,
       "m2_construccion": 300,
       "banos": 6,
@@ -251955,12 +251956,12 @@
       "tipo": "Bodega",
       "operacion": "Renta",
       "op_key": "renta",
-      "precio": "61,320 MXN Renta",
-      "precio_num": 61320.0,
+      "precio": "60,480 MXN Renta",
+      "precio_num": 60480.0,
       "superficie": "840 m²",
       "area_num": 840.0,
-      "precio_m2": "$73.0/m²",
-      "pm2_num": 73.0,
+      "precio_m2": "$72.0/m²",
+      "pm2_num": 72.0,
       "ubicacion": "Pequeña Zona Industrial, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -251983,6 +251984,11 @@
           "date": "2026-10-26",
           "precio_num": 61320.0,
           "precio": "61,320 MXN Renta"
+        },
+        {
+          "date": "2026-11-28",
+          "precio_num": 60480.0,
+          "precio": "60,480 MXN Renta"
         }
       ],
       "m2_terreno": 840,
