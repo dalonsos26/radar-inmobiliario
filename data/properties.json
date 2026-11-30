@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-11-29 09:37:43",
-  "total": 4605,
-  "new_count": 1,
+  "run_at": "2026-11-29 20:22:20",
+  "total": 4607,
+  "new_count": 2,
   "properties": [
     {
       "id": "2d57506b-194d-4513-86eb-019c9da22590",
@@ -280,6 +280,35 @@
         "https://s3.amazonaws.com/nocnok-img/pp-251107141420-062e590466c64e929f4abe20798ee7b6s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-251107141422-cd6215081d9e4dbab888c8de5aca9f88s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-251107141420-ea4cbc852e6144028c7ca4529c819df0s.webp"
+      ]
+    },
+    {
+      "id": "eb7db895-83dc-4579-b4dc-01a22942e2bd",
+      "code": "NN-HJK216",
+      "title": "Bodega en renta | Carretera Torreón San Pedro | La Concha",
+      "categoria": "Comercial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "21,500 MXN Renta",
+      "precio_num": 21500.0,
+      "superficie": "250 m²",
+      "area_num": 250.0,
+      "m2_terreno": 250,
+      "m2_construccion": 250,
+      "banos": 1,
+      "estacionamientos": null,
+      "precio_m2": "$86.0/m²",
+      "pm2_num": 86.0,
+      "ubicacion": "La Concha, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "KYOMU Inmobiliaria",
+      "fecha_publicacion": "2026-11-29",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/eb7db895-83dc-4579-b4dc-01a22942e2bd",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261129154524-5a1827807adf452fa78b1b50b4b047a4s.webp"
       ]
     },
     {
@@ -90603,6 +90632,37 @@
       ]
     },
     {
+      "id": "5e749513-41c2-4585-b4b0-01a22a4090f7",
+      "code": "NN-HJK286",
+      "title": "Bodega en renta frente al Campo Militar, Torreón",
+      "categoria": "Industrial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "62,000 MXN Renta",
+      "precio_num": 62000.0,
+      "superficie": "945 m²",
+      "area_num": 945.0,
+      "m2_terreno": 945,
+      "m2_construccion": 945,
+      "banos": null,
+      "estacionamientos": 5,
+      "precio_m2": "$65.6/m²",
+      "pm2_num": 65.61,
+      "ubicacion": "Villas Diamante, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Near Real Estate",
+      "fecha_publicacion": "2026-11-29",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/5e749513-41c2-4585-b4b0-01a22a4090f7",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261129202158-a7b29dfeac284b1296f35183fbf646fcs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261129202158-87fe66cfa09e4ff18283d35a881c6126s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261129202158-539ef2bff0f04d8da448858cdfb7d6b0s.webp"
+      ]
+    },
+    {
       "id": "03ae0e51-c963-4603-8458-019182797583",
       "code": "MX24-ST6386",
       "title": "Terreno en Venta en La Concha, Torreón, Coahuila de Zaragoza",
@@ -107754,37 +107814,6 @@
       ]
     },
     {
-      "id": "4a42d0ad-25ff-4372-93f3-019b0055338b",
-      "code": "NN-FG1000286",
-      "title": "Bodega en Renta en El Tajito, Torreón, Coahuila de Zaragoza",
-      "categoria": "Industrial",
-      "tipo": "Bodega",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "175,746 MXN Renta",
-      "precio_num": 175746.0,
-      "superficie": "2,106 m²",
-      "area_num": 2106.0,
-      "m2_terreno": 2514,
-      "m2_construccion": 2106,
-      "banos": null,
-      "estacionamientos": 25,
-      "precio_m2": "$83.5/m²",
-      "pm2_num": 83.45,
-      "ubicacion": "El Tajito, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "Near Real Estate",
-      "fecha_publicacion": "2026-02-19",
-      "days_on_market": 283,
-      "link": "https://app.nocnok.com/crm/154940/properties/4a42d0ad-25ff-4372-93f3-019b0055338b",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-251208173917-9659c44fc6e446ae8f96e75f4483b16as.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-251208173917-c7b1d5967d3d4f5f9f0e6e9e94bd85dfs.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-251208173918-923f519c591245d9979ff6729c924688s.webp"
-      ]
-    },
-    {
       "id": "8ca70015-3d69-440f-a1c7-019b28c86154",
       "code": "NN-FG1000340",
       "title": "Bodega en Renta en Ejido Ana, Torreón, Coahuila de Zaragoza",
@@ -107937,6 +107966,37 @@
         "https://s3.amazonaws.com/nocnok-img/pp-241029111353-768b2aa26cee49bc81176a55e22ae49bs.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-241029111344-7309579a92434dd6b428741b724cdc1es.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-241029111348-6aeb84be7e4641a5b7881bed74dda30es.webp"
+      ]
+    },
+    {
+      "id": "4a42d0ad-25ff-4372-93f3-019b0055338b",
+      "code": "NN-FG1000286",
+      "title": "Bodega en Renta en El Tajito, Torreón, Coahuila de Zaragoza",
+      "categoria": "Industrial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "175,746 MXN Renta",
+      "precio_num": 175746.0,
+      "superficie": "2,106 m²",
+      "area_num": 2106.0,
+      "m2_terreno": 2514,
+      "m2_construccion": 2106,
+      "banos": null,
+      "estacionamientos": 25,
+      "precio_m2": "$83.5/m²",
+      "pm2_num": 83.45,
+      "ubicacion": "El Tajito, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Near Real Estate",
+      "fecha_publicacion": "2026-02-19",
+      "days_on_market": 283,
+      "link": "https://app.nocnok.com/crm/154940/properties/4a42d0ad-25ff-4372-93f3-019b0055338b",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261129190443-949f70eaa37f47d7b0230d78871a5640s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-251208173917-c7b1d5967d3d4f5f9f0e6e9e94bd85dfs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-251208173918-923f519c591245d9979ff6729c924688s.webp"
       ]
     },
     {

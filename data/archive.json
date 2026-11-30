@@ -269004,6 +269004,90 @@
           "precio": "85,000 MXN Renta"
         }
       ]
+    },
+    "eb7db895-83dc-4579-b4dc-01a22942e2bd": {
+      "id": "eb7db895-83dc-4579-b4dc-01a22942e2bd",
+      "code": "NN-HJK216",
+      "title": "Bodega en renta | Carretera Torreón San Pedro | La Concha",
+      "categoria": "Comercial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "21,500 MXN Renta",
+      "precio_num": 21500.0,
+      "superficie": "250 m²",
+      "area_num": 250.0,
+      "m2_terreno": 250,
+      "m2_construccion": 250,
+      "banos": 1,
+      "estacionamientos": null,
+      "precio_m2": "$86.0/m²",
+      "pm2_num": 86.0,
+      "ubicacion": "La Concha, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "KYOMU Inmobiliaria",
+      "fecha_publicacion": "2026-11-29",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/eb7db895-83dc-4579-b4dc-01a22942e2bd",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261129154524-5a1827807adf452fa78b1b50b4b047a4s.webp"
+      ],
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-11-29",
+          "precio_num": 21500.0,
+          "precio": "21,500 MXN Renta"
+        }
+      ]
+    },
+    "5e749513-41c2-4585-b4b0-01a22a4090f7": {
+      "id": "5e749513-41c2-4585-b4b0-01a22a4090f7",
+      "code": "NN-HJK286",
+      "title": "Bodega en renta frente al Campo Militar, Torreón",
+      "categoria": "Industrial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "62,000 MXN Renta",
+      "precio_num": 62000.0,
+      "superficie": "945 m²",
+      "area_num": 945.0,
+      "m2_terreno": 945,
+      "m2_construccion": 945,
+      "banos": null,
+      "estacionamientos": 5,
+      "precio_m2": "$65.6/m²",
+      "pm2_num": 65.61,
+      "ubicacion": "Villas Diamante, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Near Real Estate",
+      "fecha_publicacion": "2026-11-29",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/5e749513-41c2-4585-b4b0-01a22a4090f7",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261129202158-a7b29dfeac284b1296f35183fbf646fcs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261129202158-87fe66cfa09e4ff18283d35a881c6126s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261129202158-539ef2bff0f04d8da448858cdfb7d6b0s.webp"
+      ],
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-11-29",
+          "precio_num": 62000.0,
+          "precio": "62,000 MXN Renta"
+        }
+      ]
     }
   }
 }
