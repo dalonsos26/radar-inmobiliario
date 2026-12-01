@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-01 03:41:33",
+  "run_at": "2026-12-01 09:41:17",
   "total": 4604,
-  "new_count": 9,
+  "new_count": 0,
   "properties": [
     {
       "id": "9db28125-2925-491d-a504-01a22de60463",
@@ -1703,37 +1703,6 @@
       ]
     },
     {
-      "id": "910c7178-6563-484e-a54f-01a212ca5e68",
-      "code": "NN-HIY804",
-      "title": "Edificio comercial en venta con estacionamiento al frente | Calle Morelos y J. A. de la Fuente",
-      "categoria": "Comercial",
-      "tipo": "Oficina",
-      "operacion": "Venta",
-      "op_key": "venta",
-      "precio": "25,000,000 MXN Venta",
-      "precio_num": 25000000.0,
-      "superficie": "3,374 m²",
-      "area_num": 3374.0,
-      "m2_terreno": 1411,
-      "m2_construccion": 3374,
-      "banos": 1,
-      "estacionamientos": 25,
-      "precio_m2": "$7,410/m²",
-      "pm2_num": 7409.6,
-      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "KW Milenio",
-      "fecha_publicacion": "2026-11-25",
-      "days_on_market": 6,
-      "link": "https://app.nocnok.com/crm/154940/properties/910c7178-6563-484e-a54f-01a212ca5e68",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-261125065942-3172ecc997c34c9594d5a4a07d2cf277s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261125065942-c458a68a473d436ea20b01120716a850s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261125065942-6000b496dc3b47a6a1e61ea526d64594s.webp"
-      ]
-    },
-    {
       "id": "9cc023b0-66e3-484c-901a-01a213f0b388",
       "code": "NN-HJD244",
       "title": "Local en renta en avenida Morelos centro Torreón",
@@ -1762,6 +1731,37 @@
         "https://s3.amazonaws.com/nocnok-img/pp-261125122140-00ee8d2f9214452d92380eda38ddbf59s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261125122145-60fa785c15ba4a2b8b8648e887021e06s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261125122144-7ba145fc66bd492db7996632693290b0s.webp"
+      ]
+    },
+    {
+      "id": "910c7178-6563-484e-a54f-01a212ca5e68",
+      "code": "NN-HIY804",
+      "title": "Edificio comercial en venta con estacionamiento al frente | Calle Morelos y J. A. de la Fuente",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "25,000,000 MXN Venta",
+      "precio_num": 25000000.0,
+      "superficie": "3,374 m²",
+      "area_num": 3374.0,
+      "m2_terreno": 1411,
+      "m2_construccion": 3374,
+      "banos": 1,
+      "estacionamientos": 25,
+      "precio_m2": "$7,410/m²",
+      "pm2_num": 7409.6,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "KW Milenio",
+      "fecha_publicacion": "2026-11-25",
+      "days_on_market": 6,
+      "link": "https://app.nocnok.com/crm/154940/properties/910c7178-6563-484e-a54f-01a212ca5e68",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261125065942-3172ecc997c34c9594d5a4a07d2cf277s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261125065942-c458a68a473d436ea20b01120716a850s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261125065942-6000b496dc3b47a6a1e61ea526d64594s.webp"
       ]
     },
     {
@@ -5872,6 +5872,37 @@
       ]
     },
     {
+      "id": "6ed55112-b4dd-47b5-a5d8-01a1d5f32e8b",
+      "code": "NN-HIK632",
+      "title": "Local Comercial en Venta, Torreón Centro",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "7,300,000 MXN Venta",
+      "precio_num": 7300000.0,
+      "superficie": "1,051.4 m²",
+      "area_num": 1051.4,
+      "m2_terreno": 380.8,
+      "m2_construccion": 1051.4,
+      "banos": 9,
+      "estacionamientos": null,
+      "precio_m2": "$6,943/m²",
+      "pm2_num": 6943.12,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "KW Milenio",
+      "fecha_publicacion": "2026-11-13",
+      "days_on_market": 18,
+      "link": "https://app.nocnok.com/crm/154940/properties/6ed55112-b4dd-47b5-a5d8-01a1d5f32e8b",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261113112726-f70df2d2a67c48b89c152d3c267daa00s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261113112726-6481d22a718e4ffab517533c3bf6f795s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261113112726-546676973549423090d58b197ed92d27s.webp"
+      ]
+    },
+    {
       "id": "b6af56a4-ab86-4709-87d6-01a1d48cb1e0",
       "code": "NN-HIK384",
       "title": "EN VENTA LOCAL COMERCIAL  SOBRE BLVD. REVOLUCION, PRIMERA DE COBIAN EN TORREÓN COAHUILA",
@@ -5934,37 +5965,6 @@
       ]
     },
     {
-      "id": "cd4bfef4-e478-43b4-8a7f-01a1d5099d6b",
-      "code": "NN-HIK416",
-      "title": "Casa en venta en Col. Navarro, Torreón. De un piso y en esauina",
-      "categoria": "Comercial",
-      "tipo": "Oficina",
-      "operacion": "Venta",
-      "op_key": "venta",
-      "precio": "2,850,000 MXN Venta",
-      "precio_num": 2850000.0,
-      "superficie": "140 m²",
-      "area_num": 140.0,
-      "m2_terreno": 297,
-      "m2_construccion": 140,
-      "banos": 1,
-      "estacionamientos": null,
-      "precio_m2": "$20,357/m²",
-      "pm2_num": 20357.14,
-      "ubicacion": "Estrella, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "KW Milenio",
-      "fecha_publicacion": "2026-11-13",
-      "days_on_market": 18,
-      "link": "https://app.nocnok.com/crm/154940/properties/cd4bfef4-e478-43b4-8a7f-01a1d5099d6b",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-261113071219-90b426dcc2de46c49649ca75a5e104des.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261113071219-32a980dc1622464a80d0366337b86af2s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261113071219-fc6aead6ae1546709863988c491b4488s.webp"
-      ]
-    },
-    {
       "id": "20bc98b4-84ff-47a9-b1ff-01a1d504ca18",
       "code": "NN-HIK412",
       "title": "LOCAL EN LA HIDALGO",
@@ -5993,6 +5993,37 @@
         "https://s3.amazonaws.com/nocnok-img/pp-261113070703-d9b65a0b246240fc9cadd13d290f183es.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261113070703-5dc8c4196a554bac8a252c0302bbf8abs.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261113070703-e2fc25e0c63d438093092374bae4afb1s.webp"
+      ]
+    },
+    {
+      "id": "cd4bfef4-e478-43b4-8a7f-01a1d5099d6b",
+      "code": "NN-HIK416",
+      "title": "Casa en venta en Col. Navarro, Torreón. De un piso y en esauina",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "2,850,000 MXN Venta",
+      "precio_num": 2850000.0,
+      "superficie": "140 m²",
+      "area_num": 140.0,
+      "m2_terreno": 297,
+      "m2_construccion": 140,
+      "banos": 1,
+      "estacionamientos": null,
+      "precio_m2": "$20,357/m²",
+      "pm2_num": 20357.14,
+      "ubicacion": "Estrella, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "KW Milenio",
+      "fecha_publicacion": "2026-11-13",
+      "days_on_market": 18,
+      "link": "https://app.nocnok.com/crm/154940/properties/cd4bfef4-e478-43b4-8a7f-01a1d5099d6b",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261113071219-90b426dcc2de46c49649ca75a5e104des.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261113071219-32a980dc1622464a80d0366337b86af2s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261113071219-fc6aead6ae1546709863988c491b4488s.webp"
       ]
     },
     {
@@ -6117,37 +6148,6 @@
         "https://s3.amazonaws.com/nocnok-img/pp-261113101958-42096d106c3b49e797e8d271b477d4c1s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261113101958-86ae64ad1a944694a98c30944231452as.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261113101958-73f02584d8924d07ac1e8586939ea2c4s.webp"
-      ]
-    },
-    {
-      "id": "6ed55112-b4dd-47b5-a5d8-01a1d5f32e8b",
-      "code": "NN-HIK632",
-      "title": "Local Comercial en Venta, Torreón Centro",
-      "categoria": "Comercial",
-      "tipo": "Oficina",
-      "operacion": "Venta",
-      "op_key": "venta",
-      "precio": "7,300,000 MXN Venta",
-      "precio_num": 7300000.0,
-      "superficie": "1,051.4 m²",
-      "area_num": 1051.4,
-      "m2_terreno": 380.8,
-      "m2_construccion": 1051.4,
-      "banos": 9,
-      "estacionamientos": null,
-      "precio_m2": "$6,943/m²",
-      "pm2_num": 6943.12,
-      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "KW Milenio",
-      "fecha_publicacion": "2026-11-13",
-      "days_on_market": 18,
-      "link": "https://app.nocnok.com/crm/154940/properties/6ed55112-b4dd-47b5-a5d8-01a1d5f32e8b",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-261113112726-f70df2d2a67c48b89c152d3c267daa00s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261113112726-6481d22a718e4ffab517533c3bf6f795s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261113112726-546676973549423090d58b197ed92d27s.webp"
       ]
     },
     {
@@ -48698,9 +48698,9 @@
       "days_on_market": 185,
       "link": "https://app.nocnok.com/crm/154940/properties/818a0479-0f11-46ca-9f13-019e799e0280",
       "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-260530101611-ed188006aaa54d3ab820081d79c31110s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260530101612-dd9d63e5dc444a69b2e3d71becab2088s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261120163819-53f4a7d49a134555b56ad7bda17b9062s.webp"
+        "https://s3.amazonaws.com/nocnok-img/pp-261201093452-c8a0c370e2c9430c869ab2682727c74ds.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261201093452-bd2203b88faf49fd82f906b3dec5b262s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261201093452-2521ade0c93c48a8a853a71c2d369255s.webp"
       ]
     },
     {
@@ -91967,16 +91967,16 @@
       "tipo": "Bodega",
       "operacion": "Renta",
       "op_key": "renta",
-      "precio": "130,000 MXN Renta",
-      "precio_num": 130000.0,
+      "precio": "150,000 MXN Renta",
+      "precio_num": 150000.0,
       "superficie": "1,790 m²",
       "area_num": 1790.0,
       "m2_terreno": 2065,
       "m2_construccion": 1790,
       "banos": null,
       "estacionamientos": 12,
-      "precio_m2": "$72.6/m²",
-      "pm2_num": 72.63,
+      "precio_m2": "$83.8/m²",
+      "pm2_num": 83.8,
       "ubicacion": "La Perla, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
