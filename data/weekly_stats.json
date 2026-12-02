@@ -7888,22 +7888,22 @@
     },
     "2026-W49": {
       "week": "2026-W49",
-      "total": 9,
+      "total": 14,
       "cities": {
         "Torreón": {
-          "total": 8,
+          "total": 13,
           "tipos_m2": {
             "Local": {
-              "sum": 425.0,
-              "count": 1
+              "sum": 508.3333333333333,
+              "count": 2
             },
             "Terreno": {
               "sum": 80.00036140224069,
               "count": 2
             },
             "Bodega": {
-              "sum": 11943.910029498526,
-              "count": 3
+              "sum": 12210.338600927096,
+              "count": 7
             },
             "Consultorio": {
               "sum": 618.2380216383308,
