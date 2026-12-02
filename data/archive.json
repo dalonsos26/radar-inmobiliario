@@ -269540,6 +269540,49 @@
           "precio": "195,000 MXN Renta"
         }
       ]
+    },
+    "d9e310ef-f730-4fcf-acbf-01a21e1dd0c4": {
+      "id": "d9e310ef-f730-4fcf-acbf-01a21e1dd0c4",
+      "code": "NN-HJJ339",
+      "title": "Terreno en Venta en La Rosita, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "10,163,300 MXN Venta",
+      "precio_num": 10163300.0,
+      "superficie": "14,519 m²",
+      "area_num": 14519.0,
+      "m2_terreno": 14519,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$700.0/m²",
+      "pm2_num": 700.0,
+      "ubicacion": "La Rosita, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RED Bienes Raíces",
+      "fecha_publicacion": "2026-11-27",
+      "days_on_market": 5,
+      "link": "https://app.nocnok.com/crm/154940/properties/d9e310ef-f730-4fcf-acbf-01a21e1dd0c4",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261127115058-70192b7189034f95996bcc9ccfa62861s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261127115128-7af4be8bd66640e7ae7c36817d7281a3s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261127115106-43bbde8d3f134f7ca465fd35646324b0s.webp"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-02",
+          "precio_num": 10163300.0,
+          "precio": "10,163,300 MXN Venta"
+        }
+      ]
     }
   }
 }
