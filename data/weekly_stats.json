@@ -7888,38 +7888,67 @@
     },
     "2026-W49": {
       "week": "2026-W49",
-      "total": 14,
+      "total": 78,
       "cities": {
         "Torreón": {
-          "total": 13,
+          "total": 68,
           "tipos_m2": {
             "Local": {
-              "sum": 508.3333333333333,
-              "count": 2
+              "sum": 2611267.053771471,
+              "count": 7
             },
             "Terreno": {
-              "sum": 80.00036140224069,
-              "count": 2
+              "sum": 74113.07339059103,
+              "count": 17
             },
             "Bodega": {
-              "sum": 12210.338600927096,
-              "count": 7
+              "sum": 2417712.6813087305,
+              "count": 15
             },
             "Consultorio": {
               "sum": 618.2380216383308,
               "count": 1
             },
             "Nave": {
-              "sum": 14285.714285714286,
-              "count": 1
+              "sum": 1794791.194835073,
+              "count": 11
+            },
+            "Oficina": {
+              "sum": 6895892.535029499,
+              "count": 14
+            },
+            "Edificio": {
+              "sum": 14883464.60369164,
+              "count": 3
             }
           }
         },
         "Gómez Palacio": {
+          "total": 9,
+          "tipos_m2": {
+            "Terreno": {
+              "sum": 5545.454545454546,
+              "count": 2
+            },
+            "Oficina": {
+              "sum": 781.8526170798898,
+              "count": 5
+            },
+            "Local": {
+              "sum": 185.71428571428572,
+              "count": 1
+            },
+            "Bodega": {
+              "sum": 4625000.0,
+              "count": 1
+            }
+          }
+        },
+        "Matamoros": {
           "total": 1,
           "tipos_m2": {
             "Terreno": {
-              "sum": 545.4545454545455,
+              "sum": 3442.622950819672,
               "count": 1
             }
           }
