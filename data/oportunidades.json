@@ -47,6 +47,98 @@
       "estacionamientos": null
     },
     {
+      "id": "5321a551-270a-4a1a-a8d9-019595351c6b",
+      "code": "MX25-EI10076",
+      "title": "Bodega en Renta en El Ranchito, Torreón, Coahuila de Zaragoza",
+      "categoria": "Industrial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "240,000 MXN Renta",
+      "precio_num": 240000.0,
+      "superficie": "5,000 m²",
+      "area_num": 5000.0,
+      "precio_m2": "$80.0/m²",
+      "pm2_num": 80.0,
+      "ubicacion": "El Ranchito, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "NATALIA GTZ & ASOC",
+      "fecha_publicacion": "2025-03-13",
+      "days_on_market": 629,
+      "link": "https://app.nocnok.com/crm/154940/properties/5321a551-270a-4a1a-a8d9-019595351c6b",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-250903122854-82b62c40ae654939a0d04a43f519843ds.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-250314113034-606966f1d13b48df85dc5c75681a768fs.webp"
+      ],
+      "first_seen": "2026-06-01",
+      "last_seen": "2026-12-03",
+      "status": "delisted",
+      "delisted_at": "2026-12-03",
+      "days_listed": 185,
+      "precio_history": [
+        {
+          "date": "2026-06-01",
+          "precio_num": 400000.0,
+          "precio": "400,000 MXN Renta"
+        },
+        {
+          "date": "2026-06-24",
+          "precio_num": 240000.0,
+          "precio": "240,000 MXN Renta"
+        }
+      ],
+      "delisted_reason": "sold",
+      "m2_terreno": 3000,
+      "m2_construccion": 3000,
+      "banos": null,
+      "estacionamientos": null
+    },
+    {
+      "id": "5e3a1ca1-2452-4e39-85c6-0193bba0bf4f",
+      "code": "MX24-IC8540",
+      "title": "Bodega en Renta en Ejido Ana, Torreón, Coahuila de Zaragoza",
+      "categoria": "Industrial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "135,000 MXN Renta",
+      "precio_num": 135000.0,
+      "superficie": "2,000 m²",
+      "area_num": 2000.0,
+      "precio_m2": "$67.5/m²",
+      "pm2_num": 67.5,
+      "ubicacion": "Ejido Ana, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "NATALIA GTZ & ASOC",
+      "fecha_publicacion": "2024-12-11",
+      "days_on_market": 721,
+      "link": "https://app.nocnok.com/crm/154940/properties/5e3a1ca1-2452-4e39-85c6-0193bba0bf4f",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-250103125603-af5ae189469442cab0068ab7b5fbd925s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-250103125610-88e522e016ad43b89b83aece0b1810cbs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-250103125613-123bf031d83545ab936d6e4148380f0as.webp"
+      ],
+      "first_seen": "2026-06-01",
+      "last_seen": "2026-12-03",
+      "status": "delisted",
+      "delisted_at": "2026-12-03",
+      "days_listed": 185,
+      "precio_history": [
+        {
+          "date": "2026-06-01",
+          "precio_num": 135000.0,
+          "precio": "135,000 MXN Renta"
+        }
+      ],
+      "delisted_reason": "sold",
+      "m2_terreno": 2000,
+      "m2_construccion": 2000,
+      "banos": 10,
+      "estacionamientos": null
+    },
+    {
       "id": "5a23929e-dee0-45b1-9b28-018b2874471d",
       "code": "MX22-NC9901",
       "title": "Bodega en Renta en Campo Militar la Joya, Torreón, Coahuila de Zaragoza",
@@ -441,6 +533,50 @@
       "m2_construccion": null,
       "banos": null,
       "estacionamientos": null
+    },
+    {
+      "id": "fd4f78f5-3e7f-4ad1-bf8c-01953e417abb",
+      "code": "MX25-EI10057",
+      "title": "Local en renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "17,500 MXN Renta",
+      "precio_num": 17500.0,
+      "superficie": "150 m²",
+      "area_num": 150.0,
+      "precio_m2": "$116.7/m²",
+      "pm2_num": 116.67,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "NATALIA GTZ & ASOC",
+      "fecha_publicacion": "2025-02-25",
+      "days_on_market": 646,
+      "link": "https://app.nocnok.com/crm/154940/properties/fd4f78f5-3e7f-4ad1-bf8c-01953e417abb",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-250225115713-b084474fbe3a4e62ad8ea9d81599dd0bs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-250225115713-97e3f1b3253b4597a1cd3898feb727f8s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-250225115714-2fb8500573184f71b244b3790ff4ffd0s.webp"
+      ],
+      "first_seen": "2026-08-04",
+      "last_seen": "2026-12-03",
+      "status": "delisted",
+      "delisted_at": "2026-12-03",
+      "days_listed": 121,
+      "precio_history": [
+        {
+          "date": "2026-08-04",
+          "precio_num": 17500.0,
+          "precio": "17,500 MXN Renta"
+        }
+      ],
+      "m2_terreno": 150,
+      "m2_construccion": 150,
+      "banos": null,
+      "estacionamientos": 1,
+      "delisted_reason": "sold"
     },
     {
       "id": "5ebfc379-f109-4a61-b953-019ffbdb7fc1",
@@ -63147,9 +63283,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-03",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 46,
+      "status": "delisted",
+      "delisted_at": "2026-12-03",
+      "days_listed": 185,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -63162,7 +63298,7 @@
           "precio": "240,000 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 3000,
       "m2_construccion": 3000,
       "banos": null,
