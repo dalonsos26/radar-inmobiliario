@@ -7888,51 +7888,51 @@
     },
     "2026-W49": {
       "week": "2026-W49",
-      "total": 86,
+      "total": 122,
       "cities": {
         "Torreón": {
-          "total": 76,
+          "total": 103,
           "tipos_m2": {
             "Local": {
-              "sum": 2627822.3076679013,
-              "count": 9
+              "sum": 2627862.3076679013,
+              "count": 10
             },
             "Terreno": {
-              "sum": 79145.07842259607,
-              "count": 18
+              "sum": 126077.586099426,
+              "count": 29
             },
             "Bodega": {
-              "sum": 2428252.7736135684,
-              "count": 18
+              "sum": 11491598.28643408,
+              "count": 23
             },
             "Consultorio": {
               "sum": 618.2380216383308,
               "count": 1
             },
             "Nave": {
-              "sum": 1794791.194835073,
-              "count": 11
+              "sum": 1808431.2829842917,
+              "count": 15
             },
             "Oficina": {
-              "sum": 6895892.535029499,
-              "count": 14
+              "sum": 24826186.134896647,
+              "count": 19
             },
             "Edificio": {
-              "sum": 14883847.254294049,
-              "count": 5
+              "sum": 14883935.536798062,
+              "count": 6
             }
           }
         },
         "Gómez Palacio": {
-          "total": 9,
+          "total": 15,
           "tipos_m2": {
             "Terreno": {
-              "sum": 5545.454545454546,
-              "count": 2
+              "sum": 6994.096955469012,
+              "count": 3
             },
             "Oficina": {
-              "sum": 781.8526170798898,
-              "count": 5
+              "sum": 1142.3408114034219,
+              "count": 7
             },
             "Local": {
               "sum": 185.71428571428572,
@@ -7941,14 +7941,30 @@
             "Bodega": {
               "sum": 4625000.0,
               "count": 1
+            },
+            "Edificio": {
+              "sum": 66.66666666666667,
+              "count": 1
+            },
+            "Nave": {
+              "sum": 74700090.0,
+              "count": 2
             }
           }
         },
         "Matamoros": {
-          "total": 1,
+          "total": 4,
           "tipos_m2": {
             "Terreno": {
-              "sum": 3442.622950819672,
+              "sum": 5338.456284153005,
+              "count": 2
+            },
+            "Oficina": {
+              "sum": 120000.0,
+              "count": 1
+            },
+            "Nave": {
+              "sum": 2300.0,
               "count": 1
             }
           }
