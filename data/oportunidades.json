@@ -1,6 +1,94 @@
 {
   "delisted": [
     {
+      "id": "60573a3c-9781-4cff-b0ee-01a1a397ed8a",
+      "code": "NN-HHZ715",
+      "title": "OFICINA EN RENTA | EDIFICIO PASEO MILEX",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "55,000 MXN Renta",
+      "precio_num": 55000.0,
+      "superficie": "85 m²",
+      "area_num": 85.0,
+      "precio_m2": "$647.1/m²",
+      "pm2_num": 647.06,
+      "ubicacion": "La Union, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Sofía Medinilla Bienes Raíces",
+      "fecha_publicacion": "2026-11-03",
+      "days_on_market": 32,
+      "link": "https://app.nocnok.com/crm/154940/properties/60573a3c-9781-4cff-b0ee-01a1a397ed8a",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261103164816-0a03737f032c430cb6913e58a3f7aedbs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261103164817-41d461e8d93f4ca0a9f99e1bff40800cs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261103164817-3969d23d25814301aa4fcfc0458a4fefs.webp"
+      ],
+      "first_seen": "2026-11-03",
+      "last_seen": "2026-12-05",
+      "status": "delisted",
+      "delisted_at": "2026-12-05",
+      "days_listed": 32,
+      "precio_history": [
+        {
+          "date": "2026-11-03",
+          "precio_num": 55000.0,
+          "precio": "55,000 MXN Renta"
+        }
+      ],
+      "m2_terreno": null,
+      "m2_construccion": 85,
+      "banos": 1,
+      "estacionamientos": 4,
+      "delisted_reason": "sold"
+    },
+    {
+      "id": "10d434ad-0b76-4785-bc59-01a20e51e5ce",
+      "code": "NN-HIX947",
+      "title": "Casa en Renta en Sección 38, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Casa",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "17,000 MXN Renta",
+      "precio_num": 17000.0,
+      "superficie": "350 m²",
+      "area_num": 350.0,
+      "m2_terreno": 180,
+      "m2_construccion": 350,
+      "banos": 4,
+      "estacionamientos": 2,
+      "precio_m2": "$48.6/m²",
+      "pm2_num": 48.57,
+      "ubicacion": "Sección 38, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Sofía Medinilla Bienes Raíces",
+      "fecha_publicacion": "2026-11-24",
+      "days_on_market": 11,
+      "link": "https://app.nocnok.com/crm/154940/properties/10d434ad-0b76-4785-bc59-01a20e51e5ce",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261124101036-994c229253be4394ab162ad3cf58d449s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261124101035-528eb69f6de5404983cbb9087f5e6696s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261124101037-8745773e7c9b4d4d86242ae2c7ca86c0s.webp"
+      ],
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-05",
+      "status": "delisted",
+      "delisted_at": "2026-12-05",
+      "days_listed": 11,
+      "precio_history": [
+        {
+          "date": "2026-11-24",
+          "precio_num": 17000.0,
+          "precio": "17,000 MXN Renta"
+        }
+      ],
+      "delisted_reason": "sold"
+    },
+    {
       "id": "514f8e64-96d1-43d5-9c3d-019d8d06bd37",
       "code": "NN-GXI285",
       "title": "Oficina en Renta en San Isidro, Torreón, Coahuila de Zaragoza",
@@ -64629,6 +64717,65 @@
       "last_drop_date": "2026-09-10"
     },
     {
+      "id": "61a4045a-f981-41e7-8701-019fb3caf9b7",
+      "code": "NN-HCZ835",
+      "title": "Edificio en Renta en Ampliación los Ángeles, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Edificio",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "40,000 MXN Renta",
+      "precio_num": 40000.0,
+      "superficie": "854 m²",
+      "area_num": 854.0,
+      "precio_m2": "$46.8/m²",
+      "pm2_num": 46.84,
+      "ubicacion": "Ampliación los Ángeles, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RE/MAX LAGUNA",
+      "fecha_publicacion": "2026-07-30",
+      "days_on_market": 128,
+      "link": "https://app.nocnok.com/crm/154940/properties/61a4045a-f981-41e7-8701-019fb3caf9b7",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-260730101400-5c4ace431a404c74b9b459f12db657e2s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260730101357-66ac8d3ce0c74571b681ba9a972f2e7cs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260730101401-500330723d164b83925004a3ef352b29s.webp"
+      ],
+      "first_seen": "2026-08-01",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-08-01",
+          "precio_num": 55000.0,
+          "precio": "55,000 MXN Renta"
+        },
+        {
+          "date": "2026-10-06",
+          "precio_num": 50000.0,
+          "precio": "50,000 MXN Renta"
+        },
+        {
+          "date": "2026-12-05",
+          "precio_num": 40000.0,
+          "precio": "40,000 MXN Renta"
+        }
+      ],
+      "m2_terreno": 1105,
+      "m2_construccion": 854,
+      "banos": 2,
+      "estacionamientos": null,
+      "original_precio": "55,000 MXN Renta",
+      "original_precio_num": 55000.0,
+      "current_precio": "40,000 MXN Renta",
+      "current_precio_num": 40000.0,
+      "total_drop_pct": 27.3,
+      "last_drop_date": "2026-12-05"
+    },
+    {
       "id": "f4c9d5bd-09cb-4b2e-871d-019e0dee0d72",
       "code": "NN-GYU420",
       "title": "Terreno y Oficinas en renta en Joyas del Desierto, Torreón, Coahuila de Zaragoza",
@@ -71924,6 +72071,75 @@
       "last_drop_date": "2026-11-12"
     },
     {
+      "id": "07c55a84-55e2-4502-b025-019f7280a7a8",
+      "code": "NN-HCI105",
+      "title": "Edificio en Venta en Ampliación los Ángeles, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Edificio",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "11,500,000 MXN Venta",
+      "precio_num": 11500000.0,
+      "superficie": "854 m²",
+      "area_num": 854.0,
+      "precio_m2": "$13,466/m²",
+      "pm2_num": 13466.04,
+      "ubicacion": "Ampliación los Ángeles, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RE/MAX LAGUNA",
+      "fecha_publicacion": "2026-07-17",
+      "days_on_market": 141,
+      "link": "https://app.nocnok.com/crm/154940/properties/07c55a84-55e2-4502-b025-019f7280a7a8",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-260717175532-0de094e97e2c4db487f8266518931177s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260717175540-ca324a2f727e4689bb63622edc0b5aa1s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260717175538-da07f5e0697e43e3ab0cec43557a1c9as.webp"
+      ],
+      "first_seen": "2026-07-18",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-07-18",
+          "precio_num": 13000000.0,
+          "precio": "13,000,000 MXN Venta"
+        },
+        {
+          "date": "2026-07-30",
+          "precio_num": 12400000.0,
+          "precio": "12,400,000 MXN Venta"
+        },
+        {
+          "date": "2026-09-01",
+          "precio_num": 12200000.0,
+          "precio": "12,200,000 MXN Venta"
+        },
+        {
+          "date": "2026-10-06",
+          "precio_num": 12000000.0,
+          "precio": "12,000,000 MXN Venta"
+        },
+        {
+          "date": "2026-12-05",
+          "precio_num": 11500000.0,
+          "precio": "11,500,000 MXN Venta"
+        }
+      ],
+      "m2_terreno": 1105,
+      "m2_construccion": 854,
+      "banos": 2,
+      "estacionamientos": null,
+      "original_precio": "13,000,000 MXN Venta",
+      "original_precio_num": 13000000.0,
+      "current_precio": "11,500,000 MXN Venta",
+      "current_precio_num": 11500000.0,
+      "total_drop_pct": 11.5,
+      "last_drop_date": "2026-12-05"
+    },
+    {
       "id": "b9b35e15-381c-4b64-ac0f-019b9c1215b9",
       "code": "NN-GQD842",
       "title": "Bodega en venta en el centro de Torreón, oportunidad de inversión",
@@ -73164,6 +73380,60 @@
       "last_drop_date": "2026-09-27"
     },
     {
+      "id": "86fac64d-d1d3-4c30-9e65-01a064ba084a",
+      "code": "NN-HEH888",
+      "title": "Local en Venta en Rincon de la Merced, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "1,350,000 MXN Venta",
+      "precio_num": 1350000.0,
+      "superficie": "92 m²",
+      "area_num": 92.0,
+      "precio_m2": "$14,674/m²",
+      "pm2_num": 14673.91,
+      "ubicacion": "Rincon de la Merced, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Sofía Medinilla Bienes Raíces",
+      "fecha_publicacion": "2026-09-02",
+      "days_on_market": 94,
+      "link": "https://app.nocnok.com/crm/154940/properties/86fac64d-d1d3-4c30-9e65-01a064ba084a",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-260902184605-c14945d6d6f24ca9a4539575c91c6e8ds.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260902184605-bdb198e15c48490fb3d0567375e471b4s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260902184605-addf869059b3422b90eccf7fd29d4fa4s.webp"
+      ],
+      "first_seen": "2026-09-03",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-09-03",
+          "precio_num": 1500000.0,
+          "precio": "1,500,000 MXN Venta"
+        },
+        {
+          "date": "2026-12-05",
+          "precio_num": 1350000.0,
+          "precio": "1,350,000 MXN Venta"
+        }
+      ],
+      "m2_terreno": 140,
+      "m2_construccion": 92,
+      "banos": 4,
+      "estacionamientos": null,
+      "original_precio": "1,500,000 MXN Venta",
+      "original_precio_num": 1500000.0,
+      "current_precio": "1,350,000 MXN Venta",
+      "current_precio_num": 1350000.0,
+      "total_drop_pct": 10.0,
+      "last_drop_date": "2026-12-05"
+    },
+    {
       "id": "0a00bab4-43e5-45a8-be67-01a09164c641",
       "code": "NN-HFD595",
       "title": "Oficina en Renta en Nuevo San Isidro, Torreón, Coahuila de Zaragoza",
@@ -73649,60 +73919,6 @@
       "current_precio_num": 20000.0,
       "total_drop_pct": 9.1,
       "last_drop_date": "2026-10-19"
-    },
-    {
-      "id": "61a4045a-f981-41e7-8701-019fb3caf9b7",
-      "code": "NN-HCZ835",
-      "title": "Edificio en Renta en Ampliación los Ángeles, Torreón, Coahuila de Zaragoza",
-      "categoria": "Comercial",
-      "tipo": "Edificio",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "50,000 MXN Renta",
-      "precio_num": 50000.0,
-      "superficie": "854 m²",
-      "area_num": 854.0,
-      "precio_m2": "$58.5/m²",
-      "pm2_num": 58.55,
-      "ubicacion": "Ampliación los Ángeles, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "RE/MAX LAGUNA",
-      "fecha_publicacion": "2026-07-30",
-      "days_on_market": 128,
-      "link": "https://app.nocnok.com/crm/154940/properties/61a4045a-f981-41e7-8701-019fb3caf9b7",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-260730101400-5c4ace431a404c74b9b459f12db657e2s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260730101357-66ac8d3ce0c74571b681ba9a972f2e7cs.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260730101401-500330723d164b83925004a3ef352b29s.webp"
-      ],
-      "first_seen": "2026-08-01",
-      "last_seen": "2026-12-05",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
-      "precio_history": [
-        {
-          "date": "2026-08-01",
-          "precio_num": 55000.0,
-          "precio": "55,000 MXN Renta"
-        },
-        {
-          "date": "2026-10-06",
-          "precio_num": 50000.0,
-          "precio": "50,000 MXN Renta"
-        }
-      ],
-      "m2_terreno": 1105,
-      "m2_construccion": 854,
-      "banos": 2,
-      "estacionamientos": null,
-      "original_precio": "55,000 MXN Renta",
-      "original_precio_num": 55000.0,
-      "current_precio": "50,000 MXN Renta",
-      "current_precio_num": 50000.0,
-      "total_drop_pct": 9.1,
-      "last_drop_date": "2026-10-06"
     },
     {
       "id": "a965e819-ef41-49d1-aec2-01994e70a421",
@@ -74669,70 +74885,6 @@
       "current_precio_num": 12000.0,
       "total_drop_pct": 7.7,
       "last_drop_date": "2026-10-21"
-    },
-    {
-      "id": "07c55a84-55e2-4502-b025-019f7280a7a8",
-      "code": "NN-HCI105",
-      "title": "Edificio en Venta en Ampliación los Ángeles, Torreón, Coahuila de Zaragoza",
-      "categoria": "Comercial",
-      "tipo": "Edificio",
-      "operacion": "Venta",
-      "op_key": "venta",
-      "precio": "12,000,000 MXN Venta",
-      "precio_num": 12000000.0,
-      "superficie": "854 m²",
-      "area_num": 854.0,
-      "precio_m2": "$14,052/m²",
-      "pm2_num": 14051.52,
-      "ubicacion": "Ampliación los Ángeles, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "RE/MAX LAGUNA",
-      "fecha_publicacion": "2026-07-17",
-      "days_on_market": 141,
-      "link": "https://app.nocnok.com/crm/154940/properties/07c55a84-55e2-4502-b025-019f7280a7a8",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-260717175532-0de094e97e2c4db487f8266518931177s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260717175540-ca324a2f727e4689bb63622edc0b5aa1s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260717175538-da07f5e0697e43e3ab0cec43557a1c9as.webp"
-      ],
-      "first_seen": "2026-07-18",
-      "last_seen": "2026-12-05",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
-      "precio_history": [
-        {
-          "date": "2026-07-18",
-          "precio_num": 13000000.0,
-          "precio": "13,000,000 MXN Venta"
-        },
-        {
-          "date": "2026-07-30",
-          "precio_num": 12400000.0,
-          "precio": "12,400,000 MXN Venta"
-        },
-        {
-          "date": "2026-09-01",
-          "precio_num": 12200000.0,
-          "precio": "12,200,000 MXN Venta"
-        },
-        {
-          "date": "2026-10-06",
-          "precio_num": 12000000.0,
-          "precio": "12,000,000 MXN Venta"
-        }
-      ],
-      "m2_terreno": 1105,
-      "m2_construccion": 854,
-      "banos": 2,
-      "estacionamientos": null,
-      "original_precio": "13,000,000 MXN Venta",
-      "original_precio_num": 13000000.0,
-      "current_precio": "12,000,000 MXN Venta",
-      "current_precio_num": 12000000.0,
-      "total_drop_pct": 7.7,
-      "last_drop_date": "2026-10-06"
     },
     {
       "id": "6207004e-62e9-48de-bea9-019fc9056c93",

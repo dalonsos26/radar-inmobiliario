@@ -154388,12 +154388,12 @@
       "tipo": "Edificio",
       "operacion": "Venta",
       "op_key": "venta",
-      "precio": "12,000,000 MXN Venta",
-      "precio_num": 12000000.0,
+      "precio": "11,500,000 MXN Venta",
+      "precio_num": 11500000.0,
       "superficie": "854 m²",
       "area_num": 854.0,
-      "precio_m2": "$14,052/m²",
-      "pm2_num": 14051.52,
+      "precio_m2": "$13,466/m²",
+      "pm2_num": 13466.04,
       "ubicacion": "Ampliación los Ángeles, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -154431,6 +154431,11 @@
           "date": "2026-10-06",
           "precio_num": 12000000.0,
           "precio": "12,000,000 MXN Venta"
+        },
+        {
+          "date": "2026-12-05",
+          "precio_num": 11500000.0,
+          "precio": "11,500,000 MXN Venta"
         }
       ],
       "m2_terreno": 1105,
@@ -160365,12 +160370,12 @@
       "tipo": "Edificio",
       "operacion": "Renta",
       "op_key": "renta",
-      "precio": "50,000 MXN Renta",
-      "precio_num": 50000.0,
+      "precio": "40,000 MXN Renta",
+      "precio_num": 40000.0,
       "superficie": "854 m²",
       "area_num": 854.0,
-      "precio_m2": "$58.5/m²",
-      "pm2_num": 58.55,
+      "precio_m2": "$46.8/m²",
+      "pm2_num": 46.84,
       "ubicacion": "Ampliación los Ángeles, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -160398,6 +160403,11 @@
           "date": "2026-10-06",
           "precio_num": 50000.0,
           "precio": "50,000 MXN Renta"
+        },
+        {
+          "date": "2026-12-05",
+          "precio_num": 40000.0,
+          "precio": "40,000 MXN Renta"
         }
       ],
       "m2_terreno": 1105,
@@ -220610,17 +220620,17 @@
     "fa672e2b-b0e2-435a-8fe9-019fd4c2952f": {
       "id": "fa672e2b-b0e2-435a-8fe9-019fd4c2952f",
       "code": "NN-HDG811",
-      "title": "OPORTUNIDAD DE INVERSIÓN ! Nave Comercial de 587.76 m² por solo $1,400,000",
+      "title": "OPORTUNIDAD DE INVERSIÓN ! Nave Comercial de 587.76 m² por solo $1,300,000",
       "categoria": "Comercial",
       "tipo": "Bodega",
       "operacion": "Venta",
       "op_key": "venta",
-      "precio": "1,400,000 MXN Venta",
-      "precio_num": 1400000.0,
+      "precio": "1,300,000 MXN Venta",
+      "precio_num": 1300000.0,
       "superficie": "587.76 m²",
       "area_num": 587.76,
-      "precio_m2": "$2,382/m²",
-      "pm2_num": 2381.92,
+      "precio_m2": "$2,212/m²",
+      "pm2_num": 2211.79,
       "ubicacion": "Martinez Adame, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -220646,6 +220656,11 @@
           "date": "2026-10-26",
           "precio_num": 1400000.0,
           "precio": "1,400,000 MXN Venta"
+        },
+        {
+          "date": "2026-12-05",
+          "precio_num": 1300000.0,
+          "precio": "1,300,000 MXN Venta"
         }
       ],
       "delisted_reason": null,
@@ -232918,12 +232933,12 @@
       "tipo": "Local",
       "operacion": "Venta",
       "op_key": "venta",
-      "precio": "1,500,000 MXN Venta",
-      "precio_num": 1500000.0,
+      "precio": "1,350,000 MXN Venta",
+      "precio_num": 1350000.0,
       "superficie": "92 m²",
       "area_num": 92.0,
-      "precio_m2": "$16,304/m²",
-      "pm2_num": 16304.35,
+      "precio_m2": "$14,674/m²",
+      "pm2_num": 14673.91,
       "ubicacion": "Rincon de la Merced, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -232946,6 +232961,11 @@
           "date": "2026-09-03",
           "precio_num": 1500000.0,
           "precio": "1,500,000 MXN Venta"
+        },
+        {
+          "date": "2026-12-05",
+          "precio_num": 1350000.0,
+          "precio": "1,350,000 MXN Venta"
         }
       ],
       "m2_terreno": 140,
@@ -255749,9 +255769,9 @@
       ],
       "first_seen": "2026-11-03",
       "last_seen": "2026-12-05",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-05",
+      "days_listed": 32,
       "precio_history": [
         {
           "date": "2026-11-03",
@@ -255762,7 +255782,8 @@
       "m2_terreno": null,
       "m2_construccion": 85,
       "banos": 1,
-      "estacionamientos": 4
+      "estacionamientos": 4,
+      "delisted_reason": "sold"
     },
     "1aebe765-712a-46e8-b178-019519ced96f": {
       "id": "1aebe765-712a-46e8-b178-019519ced96f",
@@ -267474,16 +267495,17 @@
       ],
       "first_seen": "2026-11-24",
       "last_seen": "2026-12-05",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-05",
+      "days_listed": 11,
       "precio_history": [
         {
           "date": "2026-11-24",
           "precio_num": 17000.0,
           "precio": "17,000 MXN Renta"
         }
-      ]
+      ],
+      "delisted_reason": "sold"
     },
     "feb2259d-64ac-402b-9f75-01a20e74cd58": {
       "id": "feb2259d-64ac-402b-9f75-01a20e74cd58",
@@ -274498,16 +274520,16 @@
       "tipo": "Bodega",
       "operacion": "Renta",
       "op_key": "renta",
-      "precio": "20,000 MXN Renta",
-      "precio_num": 20000.0,
+      "precio": "30,000 MXN Renta",
+      "precio_num": 30000.0,
       "superficie": "540 m²",
       "area_num": 540.0,
       "m2_terreno": 540,
       "m2_construccion": 540,
       "banos": 1,
       "estacionamientos": null,
-      "precio_m2": "$37.0/m²",
-      "pm2_num": 37.04,
+      "precio_m2": "$55.6/m²",
+      "pm2_num": 55.56,
       "ubicacion": "La Union, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -274530,6 +274552,135 @@
           "date": "2026-12-05",
           "precio_num": 20000.0,
           "precio": "20,000 MXN Renta"
+        }
+      ]
+    },
+    "daf19807-82b3-463a-a88b-01a247428607": {
+      "id": "daf19807-82b3-463a-a88b-01a247428607",
+      "code": "NN-HJV892",
+      "title": "TERRENO COMERCIAL EN VENTA EN CUIDAD LA ENCANTADA, GOMEZ PALACIO",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "96,192,740 MXN Venta",
+      "precio_num": 96192740.0,
+      "superficie": "13,741.82 m²",
+      "area_num": 13741.82,
+      "m2_terreno": 13741.82,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$7,000/m²",
+      "pm2_num": 7000.0,
+      "ubicacion": "Ciudad la Encantada, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "API Inmobiliaria",
+      "fecha_publicacion": "2026-12-05",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/daf19807-82b3-463a-a88b-01a247428607",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261205113215-cde52dbedc964f7698a6a1c0740f8670s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261205113215-0a9426ce9b0643a79e42fb221b66b588s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261205113216-7483631afda148db8eb1f893c705c2b1s.webp"
+      ],
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-05",
+          "precio_num": 96192740.0,
+          "precio": "96,192,740 MXN Venta"
+        }
+      ]
+    },
+    "d057383f-8739-4f9e-9991-01a24839ce14": {
+      "id": "d057383f-8739-4f9e-9991-01a24839ce14",
+      "code": "NN-HJW303",
+      "title": "Local en Renta en Gomez Palacio Centro, Gómez Palacio, Durango",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "49,500 MXN Renta",
+      "precio_num": 49500.0,
+      "superficie": "300 m²",
+      "area_num": 300.0,
+      "m2_terreno": 300,
+      "m2_construccion": 300,
+      "banos": 2,
+      "estacionamientos": 5,
+      "precio_m2": "$165.0/m²",
+      "pm2_num": 165.0,
+      "ubicacion": "Gomez Palacio Centro, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "RAMSA REAL ESTATE",
+      "fecha_publicacion": "2026-12-05",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/d057383f-8739-4f9e-9991-01a24839ce14",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261205160149-33a8589d736748c189ef9c79c42c3e87s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261205160153-81b5ee0b610545118a07d40e7b14b26as.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261205160156-5df63e843334406f9e4e9390144a6e0bs.webp"
+      ],
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-05",
+          "precio_num": 49500.0,
+          "precio": "49,500 MXN Renta"
+        }
+      ]
+    },
+    "cb014da2-a967-4ac8-9fb5-01a24781c968": {
+      "id": "cb014da2-a967-4ac8-9fb5-01a24781c968",
+      "code": "NN-HJW150",
+      "title": "BODEGA INDUSTRIAL EN RENTA /PARQUE INDUSTRIAL LAGUNERO/GOMEZ PALACIO DGO",
+      "categoria": "Industrial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "65,000 MXN Renta",
+      "precio_num": 65000.0,
+      "superficie": "1,250 m²",
+      "area_num": 1250.0,
+      "m2_terreno": 1250,
+      "m2_construccion": 1250,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$52.0/m²",
+      "pm2_num": 52.0,
+      "ubicacion": "Parque Industrial Laguna, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "Luxury Bienes Raìces de la Laguna",
+      "fecha_publicacion": "2026-12-05",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/cb014da2-a967-4ac8-9fb5-01a24781c968",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261205124052-e220bd5bd53a42a0806106ab409063bes.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261205124134-ffd198cff3e247fab68efa919ee0fedes.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261205124121-42ff93ca67dd4146a2abcf03752cd3bfs.webp"
+      ],
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-05",
+          "precio_num": 65000.0,
+          "precio": "65,000 MXN Renta"
         }
       ]
     }
