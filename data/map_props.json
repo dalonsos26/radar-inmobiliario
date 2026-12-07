@@ -2874,8 +2874,8 @@
     "tipo": "Local",
     "municipio": "Torreón",
     "superficie": "65 m²",
-    "m2_terreno": null,
-    "m2_construccion": null,
+    "m2_terreno": 65,
+    "m2_construccion": 65,
     "precio": "9,500 MXN Renta",
     "precio_m2": "$146.2/m²",
     "op_key": "renta",
@@ -2885,7 +2885,7 @@
     ],
     "lat": 25.5426189,
     "lng": -103.4583872,
-    "status": "delisted"
+    "status": "active"
   },
   {
     "id": "68744fa0-8f62-448a-b94d-019c269f3b6d",
