@@ -237340,9 +237340,9 @@
       ],
       "first_seen": "2026-09-12",
       "last_seen": "2026-12-08",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-08",
+      "days_listed": 87,
       "precio_history": [
         {
           "date": "2026-09-12",
@@ -237353,7 +237353,8 @@
       "m2_terreno": 300,
       "m2_construccion": 300,
       "banos": 3,
-      "estacionamientos": 5
+      "estacionamientos": 5,
+      "delisted_reason": "sold"
     },
     "645475ef-36e6-46a3-aa3e-01a091e7b320": {
       "id": "645475ef-36e6-46a3-aa3e-01a091e7b320",
@@ -245803,12 +245804,12 @@
       "tipo": "Terreno",
       "operacion": "Renta",
       "op_key": "renta",
-      "precio": "120,160 MXN Renta",
-      "precio_num": 120160.0,
+      "precio": "90,090 MXN Renta",
+      "precio_num": 90090.0,
       "superficie": "6,006 m²",
       "area_num": 6006.0,
-      "precio_m2": "$20.0/m²",
-      "pm2_num": 20.01,
+      "precio_m2": "$15.0/m²",
+      "pm2_num": 15.0,
       "ubicacion": "Hortensias, Gómez Palacio, Durango",
       "municipio": "Gómez Palacio",
       "estado": "Durango",
@@ -245831,6 +245832,11 @@
           "date": "2026-10-05",
           "precio_num": 120160.0,
           "precio": "120,160 MXN Renta"
+        },
+        {
+          "date": "2026-12-08",
+          "precio_num": 90090.0,
+          "precio": "90,090 MXN Renta"
         }
       ],
       "m2_terreno": 6006,
@@ -269470,7 +269476,7 @@
     "aaf6e1a6-3143-4a30-b041-01a23489d4aa": {
       "id": "aaf6e1a6-3143-4a30-b041-01a23489d4aa",
       "code": "NN-HJP284",
-      "title": "Propiedad comercial en renta, Av. Presidente Carranza, Torreón",
+      "title": "Local en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
       "categoria": "Comercial",
       "tipo": "Local",
       "operacion": "Renta",
