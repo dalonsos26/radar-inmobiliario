@@ -358,6 +358,48 @@
       "delisted_reason": "sold"
     },
     {
+      "id": "210f10d1-3ae7-445f-872c-01a1a7aaaedf",
+      "code": "NN-HIA212",
+      "title": "RENTA M2 DE TERRENO QUE NECESITES SOBRE CARRETERA TORREÓN - MATAMOROS",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "215,975 MXN Renta",
+      "precio_num": 215975.0,
+      "superficie": "8,639 m²",
+      "area_num": 8639.0,
+      "precio_m2": "$25.0/m²",
+      "pm2_num": 25.0,
+      "ubicacion": "Residencial el Secreto, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "NATALIA GTZ & ASOC",
+      "fecha_publicacion": "2026-11-04",
+      "days_on_market": 34,
+      "link": "https://app.nocnok.com/crm/154940/properties/210f10d1-3ae7-445f-872c-01a1a7aaaedf",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261104114543-f3fc705c111d4b78978aa51a3925eff5s.webp"
+      ],
+      "first_seen": "2026-11-04",
+      "last_seen": "2026-12-08",
+      "status": "delisted",
+      "delisted_at": "2026-12-08",
+      "days_listed": 34,
+      "precio_history": [
+        {
+          "date": "2026-11-04",
+          "precio_num": 215975.0,
+          "precio": "215,975 MXN Renta"
+        }
+      ],
+      "m2_terreno": 8639,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "delisted_reason": "sold"
+    },
+    {
       "id": "0a896fe1-7c01-4ab3-b645-01a1a7c7c4a4",
       "code": "NN-HIA280",
       "title": "PROPIEDAD COMERCIAL EN RENTA EN TORREÓN",
@@ -2043,196 +2085,6 @@
       "estacionamientos": 2
     },
     {
-      "id": "3291558e-ffb3-44a4-b027-0196475d103c",
-      "code": "MX25-SO10038",
-      "title": "Local en renta en el Centro de Torreón",
-      "categoria": "Comercial",
-      "tipo": "Local",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "15,000 MXN Renta",
-      "precio_num": 15000.0,
-      "superficie": "90 m²",
-      "area_num": 90.0,
-      "precio_m2": "$166.7/m²",
-      "pm2_num": 166.67,
-      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "Real Place Corporativo Inmobiliario",
-      "fecha_publicacion": "2026-05-26",
-      "days_on_market": 184,
-      "link": "https://app.nocnok.com/crm/154940/properties/3291558e-ffb3-44a4-b027-0196475d103c",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-250417233133-b0dc7fc8d17f47e8bcfaec3febc231f1s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-250417233223-946e81a3e03747488f61d969e553edf6s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-250417233229-be4064a0fbf94e89bb7b324d96a4141cs.webp"
-      ],
-      "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
-      "days_listed": 180,
-      "precio_history": [
-        {
-          "date": "2026-06-01",
-          "precio_num": 15000.0,
-          "precio": "15,000 MXN Renta"
-        }
-      ],
-      "lat": 25.5426189,
-      "lng": -103.4583872,
-      "delisted_reason": "sold",
-      "m2_terreno": 100,
-      "m2_construccion": 90,
-      "banos": 2,
-      "estacionamientos": null
-    },
-    {
-      "id": "a5552bad-0882-437f-9094-018b293a3c87",
-      "code": "MX23-PD0955",
-      "title": "Terreno en Venta en Torreon Centro, Torreón, Coahuila de Zaragoza",
-      "categoria": "Comercial",
-      "tipo": "Terreno",
-      "operacion": "Venta",
-      "op_key": "venta",
-      "precio": "1,590,000 MXN Venta",
-      "precio_num": 1590000.0,
-      "superficie": "563 m²",
-      "area_num": 563.0,
-      "precio_m2": "$2,824/m²",
-      "pm2_num": 2824.16,
-      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "Real Place Corporativo Inmobiliario",
-      "fecha_publicacion": "2026-05-26",
-      "days_on_market": 184,
-      "link": "https://app.nocnok.com/crm/154940/properties/a5552bad-0882-437f-9094-018b293a3c87",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/230807161756-73a4838c3fad489392019a42ba11916d.jpg",
-        "https://s3.amazonaws.com/nocnok-img/230807161757-eb93c47b7a0e459c9c488258a09c9b60.jpg",
-        "https://s3.amazonaws.com/nocnok-img/230807161757-7b02fe37e90649008889fb25cc12011c.jpg"
-      ],
-      "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
-      "days_listed": 180,
-      "precio_history": [
-        {
-          "date": "2026-06-01",
-          "precio_num": 1590000.0,
-          "precio": "1,590,000 MXN Venta"
-        }
-      ],
-      "lat": 25.5426189,
-      "lng": -103.4583872,
-      "delisted_reason": "sold",
-      "m2_terreno": 563,
-      "m2_construccion": null,
-      "banos": null,
-      "estacionamientos": null
-    },
-    {
-      "id": "a958cc41-a85b-4f6e-9c50-0199f3ad893d",
-      "code": "NN-SO1000193",
-      "title": "GRAN BODEGA EN RENTA",
-      "categoria": "Industrial",
-      "tipo": "Bodega",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "40,000 MXN Renta",
-      "precio_num": 40000.0,
-      "superficie": "2,300 m²",
-      "area_num": 2300.0,
-      "precio_m2": "$17.4/m²",
-      "pm2_num": 17.39,
-      "ubicacion": "Villas Saltillo 400, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "Real Place Corporativo Inmobiliario",
-      "fecha_publicacion": "2026-05-26",
-      "days_on_market": 184,
-      "link": "https://app.nocnok.com/crm/154940/properties/a958cc41-a85b-4f6e-9c50-0199f3ad893d",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-251105220002-e6fb2dad824a407eac98de6c8fd49452s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-251017134220-716c6b3d7992443e86d83a658d91f10ds.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-251017134158-8bb06a8fdc64486e9f1e4bfcf3bc5355s.webp"
-      ],
-      "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
-      "days_listed": 180,
-      "precio_history": [
-        {
-          "date": "2026-06-01",
-          "precio_num": 50000.0,
-          "precio": "50,000 MXN Renta"
-        },
-        {
-          "date": "2026-07-18",
-          "precio_num": 45000.0,
-          "precio": "45,000 MXN Renta"
-        },
-        {
-          "date": "2026-10-08",
-          "precio_num": 40000.0,
-          "precio": "40,000 MXN Renta"
-        }
-      ],
-      "delisted_reason": "sold",
-      "m2_terreno": 2400,
-      "m2_construccion": 2300,
-      "banos": 4,
-      "estacionamientos": 3
-    },
-    {
-      "id": "a019fbde-3d0d-4425-b9e8-019bf2631b26",
-      "code": "NN-GSS089",
-      "title": "BODEGA en RENTA, Nueva Laguna Norte",
-      "categoria": "Industrial",
-      "tipo": "Bodega",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "60,000 MXN Renta",
-      "precio_num": 60000.0,
-      "superficie": "2,000 m²",
-      "area_num": 2000.0,
-      "precio_m2": "$30.0/m²",
-      "pm2_num": 30.0,
-      "ubicacion": "Nueva Laguna Norte, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "Real Place Corporativo Inmobiliario",
-      "fecha_publicacion": "2026-05-26",
-      "days_on_market": 184,
-      "link": "https://app.nocnok.com/crm/154940/properties/a019fbde-3d0d-4425-b9e8-019bf2631b26",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-260124174243-5820018d3a634db4b0835ec831632d20s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260331104107-25daf02608474609bb92e6108eaef2c5s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260331104106-e765aa77a28748ac8a3c9e6668518713s.webp"
-      ],
-      "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
-      "days_listed": 180,
-      "precio_history": [
-        {
-          "date": "2026-06-01",
-          "precio_num": 60000.0,
-          "precio": "60,000 MXN Renta"
-        }
-      ],
-      "delisted_reason": "sold",
-      "m2_terreno": 2000,
-      "m2_construccion": 2000,
-      "banos": 4,
-      "estacionamientos": null
-    },
-    {
       "id": "d337c93f-0976-41be-b590-018db5d43c66",
       "code": "MX24-PY3061",
       "title": "Nave en renta en Albia, Torreón, Coahuila de Zaragoza",
@@ -2275,94 +2127,6 @@
       "m2_construccion": 1500,
       "banos": 8,
       "estacionamientos": 20
-    },
-    {
-      "id": "65e2c4f8-44ab-4e90-9b33-019785313fa3",
-      "code": "MX25-SO10083",
-      "title": "HACIENDA RECREATIVA EN VENTA / RENTA, GOMEZ PALACIO, DGO.",
-      "categoria": "Comercial",
-      "tipo": "Hotel",
-      "operacion": "Venta",
-      "op_key": "venta",
-      "precio": "8,000,000 MXN Venta",
-      "precio_num": 8000000.0,
-      "superficie": "1,000 m²",
-      "area_num": 1000.0,
-      "precio_m2": "$8,000/m²",
-      "pm2_num": 8000.0,
-      "ubicacion": "Puente de la Torreña, Gómez Palacio, Durango",
-      "municipio": "Gómez Palacio",
-      "estado": "Durango",
-      "broker": "Real Place Corporativo Inmobiliario",
-      "fecha_publicacion": "2026-05-26",
-      "days_on_market": 184,
-      "link": "https://app.nocnok.com/crm/154940/properties/65e2c4f8-44ab-4e90-9b33-019785313fa3",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-250618164130-41a53310087644ac87fb1538ad877cdbs.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-250618164129-e6edd8f1ffb341839ed2e9b987756113s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-250618164129-3b9cb493b6f945048110bd7ceb0ca1bas.webp"
-      ],
-      "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
-      "days_listed": 180,
-      "precio_history": [
-        {
-          "date": "2026-06-01",
-          "precio_num": 8000000.0,
-          "precio": "8,000,000 MXN Venta"
-        }
-      ],
-      "delisted_reason": "sold",
-      "m2_terreno": 4000,
-      "m2_construccion": 1000,
-      "banos": 8,
-      "estacionamientos": 20
-    },
-    {
-      "id": "1656b29e-83f9-4afb-bf2c-019e8f69f6ef",
-      "code": "NN-GZZ815",
-      "title": "OFICINAS EN COWORK – TODO INCLUIDO EN EL CENTRO",
-      "categoria": "Comercial",
-      "tipo": "Oficina",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "6,000 MXN Renta",
-      "precio_num": 6000.0,
-      "superficie": "270 m²",
-      "area_num": 270.0,
-      "precio_m2": "$22.2/m²",
-      "pm2_num": 22.22,
-      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "Real Place Corporativo Inmobiliario",
-      "fecha_publicacion": "2026-06-02",
-      "days_on_market": 177,
-      "link": "https://app.nocnok.com/crm/154940/properties/1656b29e-83f9-4afb-bf2c-019e8f69f6ef",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-260603154025-48066c4753304fdebe19a8b289d22992s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260603153722-43506005a1a34dacb14489d924a486ads.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260603153722-d282cf9567a7459fb87bf50696d33ac6s.webp"
-      ],
-      "first_seen": "2026-06-04",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
-      "days_listed": 177,
-      "precio_history": [
-        {
-          "date": "2026-06-04",
-          "precio_num": 6000.0,
-          "precio": "6,000 MXN Renta"
-        }
-      ],
-      "delisted_reason": "sold",
-      "m2_terreno": null,
-      "m2_construccion": 270,
-      "banos": 4,
-      "estacionamientos": 4
     },
     {
       "id": "a62f3ac6-ff84-4728-8112-01927d986e48",
@@ -66520,7 +66284,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Real Place Corporativo Inmobiliario",
       "fecha_publicacion": "2026-05-26",
-      "days_on_market": 184,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/a958cc41-a85b-4f6e-9c50-0199f3ad893d",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-251105220002-e6fb2dad824a407eac98de6c8fd49452s.webp",
@@ -66528,9 +66292,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-251017134158-8bb06a8fdc64486e9f1e4bfcf3bc5355s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -66549,7 +66313,7 @@
           "precio": "40,000 MXN Renta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 2400,
       "m2_construccion": 2300,
       "banos": 4,
@@ -66611,6 +66375,61 @@
       "current_precio_num": 60000.0,
       "total_drop_pct": 20.0,
       "last_drop_date": "2026-08-04"
+    },
+    {
+      "id": "36d530ff-a809-4294-a08e-0198e1e792dd",
+      "code": "NN-SW1000133",
+      "title": "TERRENO EN VENTA, EN GÓMEZ PALACIO DURANGO",
+      "categoria": "Industrial",
+      "tipo": "Bodega",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "1,600,000 MXN Venta",
+      "precio_num": 1600000.0,
+      "superficie": "477 m²",
+      "area_num": 477.0,
+      "precio_m2": "$3,579/m²",
+      "pm2_num": 3579.42,
+      "ubicacion": "Niños Heroes, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "API Inmobiliaria",
+      "fecha_publicacion": "2026-04-12",
+      "days_on_market": 239,
+      "link": "https://app.nocnok.com/crm/154940/properties/36d530ff-a809-4294-a08e-0198e1e792dd",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-250825094518-47203676965946fe946f1c54efd7fc73s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-250825094520-027df1e5de284ca1bd9f59743916a599s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-250825094518-95415a1507344089a1fbbd9784ab7c0cs.webp"
+      ],
+      "first_seen": "2026-06-01",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 46,
+      "precio_history": [
+        {
+          "date": "2026-06-01",
+          "precio_num": 2000000.0,
+          "precio": "2,000,000 MXN Venta"
+        },
+        {
+          "date": "2026-12-08",
+          "precio_num": 1600000.0,
+          "precio": "1,600,000 MXN Venta"
+        }
+      ],
+      "delisted_reason": null,
+      "m2_terreno": 447,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "original_precio": "2,000,000 MXN Venta",
+      "original_precio_num": 2000000.0,
+      "current_precio": "1,600,000 MXN Venta",
+      "current_precio_num": 1600000.0,
+      "total_drop_pct": 20.0,
+      "last_drop_date": "2026-12-08"
     },
     {
       "id": "a4543137-b581-45be-ade7-019eb92dc4f4",
@@ -69796,6 +69615,60 @@
       "current_precio_num": 12000.0,
       "total_drop_pct": 14.3,
       "last_drop_date": "2026-11-25"
+    },
+    {
+      "id": "c1b2f116-6d8d-46f6-ad10-01a1c6912d0f",
+      "code": "NN-HIH126",
+      "title": "Casa u Oficina en Renta en Estrella, Torreón - Espaciosa y Funcional",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "12,000 MXN Renta",
+      "precio_num": 12000.0,
+      "superficie": "400 m²",
+      "area_num": 400.0,
+      "precio_m2": "$30.0/m²",
+      "pm2_num": 30.0,
+      "ubicacion": "Estrella, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "CRECIENDO BIENES RAICES",
+      "fecha_publicacion": "2026-11-10",
+      "days_on_market": 28,
+      "link": "https://app.nocnok.com/crm/154940/properties/c1b2f116-6d8d-46f6-ad10-01a1c6912d0f",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261110114844-c74b99a5175f4568ab0d63564c9c983bs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261110114844-adc8c1db0a8b4417b815fcb892255532s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261110114845-a45eb7bd7abb4db99f6c8370a0e8a5a2s.webp"
+      ],
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-11-10",
+          "precio_num": 14000.0,
+          "precio": "14,000 MXN Renta"
+        },
+        {
+          "date": "2026-12-08",
+          "precio_num": 12000.0,
+          "precio": "12,000 MXN Renta"
+        }
+      ],
+      "m2_terreno": 400,
+      "m2_construccion": 400,
+      "banos": 2,
+      "estacionamientos": null,
+      "original_precio": "14,000 MXN Renta",
+      "original_precio_num": 14000.0,
+      "current_precio": "12,000 MXN Renta",
+      "current_precio_num": 12000.0,
+      "total_drop_pct": 14.3,
+      "last_drop_date": "2026-12-08"
     },
     {
       "id": "61700c6a-b1c9-4d0a-a8aa-01a1cdb61cca",
@@ -75351,7 +75224,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Avanza Inmobiliaria",
       "fecha_publicacion": "2026-05-17",
-      "days_on_market": 52,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/df0a6db7-ad59-4076-9128-018b25e352da",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/200212191822-a549750b78304bfc9eea403bea5a20c6.jpg",
@@ -75359,9 +75232,9 @@
         "https://s3.amazonaws.com/nocnok-img/200326135021-ac05d6871e4249e8aba9094f5713c5a5.jpg"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-04",
-      "status": "delisted",
-      "delisted_at": "2026-12-04",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 186,
       "precio_history": [
         {
@@ -75375,7 +75248,7 @@
           "precio": "6,500,000 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "lat": 25.5986164,
       "lng": -103.415279,
       "m2_terreno": 200,
@@ -77728,7 +77601,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Avanza Inmobiliaria",
       "fecha_publicacion": "2026-09-21",
-      "days_on_market": 29,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/f1e0ecb3-9b19-4549-87fa-01a0c5fe1043",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260921160406-232b4af85945485db05cec01654774abs.webp",
@@ -77736,9 +77609,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260921160406-9f68d77b4b70408d964ca06d1b8c00bas.webp"
       ],
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-04",
-      "status": "delisted",
-      "delisted_at": "2026-12-04",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 70,
       "precio_history": [
         {
@@ -77756,7 +77629,7 @@
       "m2_construccion": 156,
       "banos": 3,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "original_precio": "22,000 MXN Renta",
       "original_precio_num": 22000.0,
       "current_precio": "21,000 MXN Renta",

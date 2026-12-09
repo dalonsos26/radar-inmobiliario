@@ -852,7 +852,7 @@
     ],
     "lat": 25.5426189,
     "lng": -103.4583872,
-    "status": "delisted"
+    "status": "active"
   },
   {
     "id": "a5552bad-0882-437f-9094-018b293a3c87",
@@ -871,7 +871,7 @@
     ],
     "lat": 25.5426189,
     "lng": -103.4583872,
-    "status": "delisted"
+    "status": "active"
   },
   {
     "id": "9357907c-f4ce-46cb-8214-019e6b6dd4f7",
@@ -3151,7 +3151,7 @@
     ],
     "lat": 25.5986164,
     "lng": -103.415279,
-    "status": "delisted"
+    "status": "active"
   },
   {
     "id": "4c2179b5-3b45-4b3f-8bfc-018b26f49fb8",
