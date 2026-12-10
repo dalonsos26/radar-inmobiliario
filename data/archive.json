@@ -26605,7 +26605,7 @@
     "a61fd994-16c6-4c61-ac9b-019dbfbfb2b2": {
       "id": "a61fd994-16c6-4c61-ac9b-019dbfbfb2b2",
       "code": "NN-GXY972",
-      "title": "OPORTUNIDAD DE INVERSIÓN ??????Terreno Comercial en Venta en el Centro de Torreón, Coahuila",
+      "title": "Terreno en Venta en Torreon Centro, Torreón, Coahuila de Zaragoza",
       "categoria": "Comercial",
       "tipo": "Terreno",
       "operacion": "Venta",
@@ -35654,9 +35654,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-10",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 40,
+      "status": "delisted",
+      "delisted_at": "2026-12-10",
+      "days_listed": 192,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -35664,7 +35664,7 @@
           "precio": "50,171 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 174,
       "m2_construccion": 174,
       "banos": null,
@@ -276348,12 +276348,12 @@
       "precio_num": 9254439.0,
       "superficie": "816 m²",
       "area_num": 816.0,
-      "m2_terreno": 698,
-      "m2_construccion": 816,
+      "m2_terreno": 816,
+      "m2_construccion": 698,
       "banos": null,
       "estacionamientos": null,
-      "precio_m2": "$11,341/m²",
-      "pm2_num": 11341.22,
+      "precio_m2": "$13,259/m²",
+      "pm2_num": 13258.51,
       "ubicacion": "Industrial Mieleras, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",

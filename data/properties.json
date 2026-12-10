@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-10 03:10:11",
-  "total": 4750,
-  "new_count": 17,
+  "run_at": "2026-12-10 09:50:53",
+  "total": 4749,
+  "new_count": 0,
   "properties": [
     {
       "id": "a83d4f4d-61e9-47a0-a812-01a25bccae8b",
@@ -159,37 +159,6 @@
       ]
     },
     {
-      "id": "553f6149-cad7-4878-9321-01a25bcbfcc2",
-      "code": "NN-HJZ839",
-      "title": "Edificio comercial en venta  en el centro de Torreón",
-      "categoria": "Comercial",
-      "tipo": "Local",
-      "operacion": "Venta",
-      "op_key": "venta",
-      "precio": "6,200,000 MXN Venta",
-      "precio_num": 6200000.0,
-      "superficie": "344 m²",
-      "area_num": 344.0,
-      "m2_terreno": 182,
-      "m2_construccion": 344,
-      "banos": 9,
-      "estacionamientos": null,
-      "precio_m2": "$18,023/m²",
-      "pm2_num": 18023.26,
-      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "Jasa Bienes Raices",
-      "fecha_publicacion": "2026-12-09",
-      "days_on_market": 1,
-      "link": "https://app.nocnok.com/crm/154940/properties/553f6149-cad7-4878-9321-01a25bcbfcc2",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-261209111553-b6e699bb9ce74215952151a9f0204ef7s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261209111550-b191cea3cc5d4f1a9e985a35520d242as.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261209111551-fc23eab301b148a79b0584338db0ba1as.webp"
-      ]
-    },
-    {
       "id": "769217fe-fe43-452a-839a-01a25dffd1b6",
       "code": "NN-HKA859",
       "title": "Local en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
@@ -218,6 +187,37 @@
         "https://s3.amazonaws.com/nocnok-img/pp-261209213241-db0af8edd0fd4fb8842753180529cd85s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261209213240-7f53de57af134b19875a07567644f8afs.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261209213239-5be761b804e84395aae7283c2df0bcb4s.webp"
+      ]
+    },
+    {
+      "id": "553f6149-cad7-4878-9321-01a25bcbfcc2",
+      "code": "NN-HJZ839",
+      "title": "Edificio comercial en venta  en el centro de Torreón",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "6,200,000 MXN Venta",
+      "precio_num": 6200000.0,
+      "superficie": "344 m²",
+      "area_num": 344.0,
+      "m2_terreno": 182,
+      "m2_construccion": 344,
+      "banos": 9,
+      "estacionamientos": null,
+      "precio_m2": "$18,023/m²",
+      "pm2_num": 18023.26,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Jasa Bienes Raices",
+      "fecha_publicacion": "2026-12-09",
+      "days_on_market": 1,
+      "link": "https://app.nocnok.com/crm/154940/properties/553f6149-cad7-4878-9321-01a25bcbfcc2",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261210072008-69afda8523854f12a0b09d81114d5b5ds.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261209111550-b191cea3cc5d4f1a9e985a35520d242as.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261209111551-fc23eab301b148a79b0584338db0ba1as.webp"
       ]
     },
     {
@@ -19805,7 +19805,7 @@
     {
       "id": "a61fd994-16c6-4c61-ac9b-019dbfbfb2b2",
       "code": "NN-GXY972",
-      "title": "OPORTUNIDAD DE INVERSIÓN ??????Terreno Comercial en Venta en el Centro de Torreón, Coahuila",
+      "title": "Terreno en Venta en Torreon Centro, Torreón, Coahuila de Zaragoza",
       "categoria": "Comercial",
       "tipo": "Terreno",
       "operacion": "Venta",
@@ -60467,37 +60467,6 @@
       ]
     },
     {
-      "id": "0ce40a81-5a5f-49f6-b9fc-0191a47bd83b",
-      "code": "MX24-JQ6483",
-      "title": "Local en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
-      "categoria": "Comercial",
-      "tipo": "Local",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "50,171 MXN Renta",
-      "precio_num": 50171.0,
-      "superficie": "174 m²",
-      "area_num": 174.0,
-      "m2_terreno": 174,
-      "m2_construccion": 174,
-      "banos": null,
-      "estacionamientos": null,
-      "precio_m2": "$288.3/m²",
-      "pm2_num": 288.34,
-      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "FERNANDO MARTINEZ",
-      "fecha_publicacion": "2026-04-09",
-      "days_on_market": 245,
-      "link": "https://app.nocnok.com/crm/154940/properties/0ce40a81-5a5f-49f6-b9fc-0191a47bd83b",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-240830121117-6400c6370c824a03bbc214ad0e5a6cd6s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-240830121117-9976a03e047b4f9f9fd071d693098136s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-240830121116-722b57707968448e88feed422848ddd2s.webp"
-      ]
-    },
-    {
       "id": "94698b9b-2bd2-43a3-9026-0197faa4999d",
       "code": "NN-IK1000110",
       "title": "Consultorio en Renta en Más Médica, Torreón, Coahuila.",
@@ -92861,37 +92830,6 @@
       ]
     },
     {
-      "id": "fc9b6380-6d61-49cf-87d2-01a25bde9d37",
-      "code": "NN-HJZ883",
-      "title": "Bodega Industrial en Venta en MOOD 08 Mieleras, Torreón",
-      "categoria": "Industrial",
-      "tipo": "Bodega",
-      "operacion": "Venta",
-      "op_key": "venta",
-      "precio": "9,254,439 MXN Venta",
-      "precio_num": 9254439.0,
-      "superficie": "816 m²",
-      "area_num": 816.0,
-      "m2_terreno": 698,
-      "m2_construccion": 816,
-      "banos": null,
-      "estacionamientos": null,
-      "precio_m2": "$11,341/m²",
-      "pm2_num": 11341.22,
-      "ubicacion": "Industrial Mieleras, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "Asesoria Inmobiliaria Ileana Portilla",
-      "fecha_publicacion": "2026-12-09",
-      "days_on_market": 1,
-      "link": "https://app.nocnok.com/crm/154940/properties/fc9b6380-6d61-49cf-87d2-01a25bde9d37",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-261209113759-a058671f64114a649cd6d5c372977928s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261209113625-2380b8d3b271489da1c2e9c973fbcde1s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261209113621-54db36ea90734b3abe3ba0ef4510c9b6s.webp"
-      ]
-    },
-    {
       "id": "7537f099-399b-4fae-a694-01947aa574c2",
       "code": "MX25-YG1735",
       "title": "Terreno en Renta en El Ranchito, Torreón, Coahuila de Zaragoza",
@@ -93044,6 +92982,37 @@
         "https://s3.amazonaws.com/nocnok-img/pp-261209164710-1d8fbdd3c0a04bb9b2dbaa0d32461b04s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261209164710-7f973500c5eb416d8ba9ccb5580cd103s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261209164710-3f447b89fe9d41cd89c27435ffad715es.webp"
+      ]
+    },
+    {
+      "id": "fc9b6380-6d61-49cf-87d2-01a25bde9d37",
+      "code": "NN-HJZ883",
+      "title": "Bodega Industrial en Venta en MOOD 08 Mieleras, Torreón",
+      "categoria": "Industrial",
+      "tipo": "Bodega",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "9,254,439 MXN Venta",
+      "precio_num": 9254439.0,
+      "superficie": "698 m²",
+      "area_num": 698.0,
+      "m2_terreno": 816,
+      "m2_construccion": 698,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$13,259/m²",
+      "pm2_num": 13258.51,
+      "ubicacion": "Industrial Mieleras, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Asesoria Inmobiliaria Ileana Portilla",
+      "fecha_publicacion": "2026-12-09",
+      "days_on_market": 1,
+      "link": "https://app.nocnok.com/crm/154940/properties/fc9b6380-6d61-49cf-87d2-01a25bde9d37",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261209113759-a058671f64114a649cd6d5c372977928s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261209113625-2380b8d3b271489da1c2e9c973fbcde1s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261209113621-54db36ea90734b3abe3ba0ef4510c9b6s.webp"
       ]
     },
     {
