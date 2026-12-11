@@ -167071,9 +167071,9 @@
       ],
       "first_seen": "2026-08-04",
       "last_seen": "2026-12-11",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-11",
+      "days_listed": 129,
       "precio_history": [
         {
           "date": "2026-08-04",
@@ -167084,7 +167084,8 @@
       "m2_terreno": 200,
       "m2_construccion": 200,
       "banos": 2,
-      "estacionamientos": 2
+      "estacionamientos": 2,
+      "delisted_reason": "sold"
     },
     "1dbfe851-e7e5-4ce2-a3b2-019c26ce02cb": {
       "id": "1dbfe851-e7e5-4ce2-a3b2-019c26ce02cb",
@@ -266068,16 +266069,17 @@
       ],
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-11",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-11",
+      "days_listed": 20,
       "precio_history": [
         {
           "date": "2026-11-21",
           "precio_num": 22500.0,
           "precio": "22,500 MXN Renta"
         }
-      ]
+      ],
+      "delisted_reason": "sold"
     },
     "67751ed1-2f45-4b4d-aee9-01a1fc3bc763": {
       "id": "67751ed1-2f45-4b4d-aee9-01a1fc3bc763",
@@ -276941,6 +276943,49 @@
           "date": "2026-12-11",
           "precio_num": 44000000.0,
           "precio": "44,000,000 MXN Venta"
+        }
+      ]
+    },
+    "efa5265c-7ceb-4bb3-9e85-01a265796441": {
+      "id": "efa5265c-7ceb-4bb3-9e85-01a265796441",
+      "code": "NN-HKB661",
+      "title": "Bodega de 300 m2 en renta , La Unión",
+      "categoria": "Comercial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "22,500 MXN Renta",
+      "precio_num": 22500.0,
+      "superficie": "300 m²",
+      "area_num": 300.0,
+      "m2_terreno": 300,
+      "m2_construccion": 300,
+      "banos": 2,
+      "estacionamientos": 2,
+      "precio_m2": "$75.0/m²",
+      "pm2_num": 75.0,
+      "ubicacion": "Primera Rinconada de la Unión, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Avante Bienes Raices",
+      "fecha_publicacion": "2026-12-11",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/efa5265c-7ceb-4bb3-9e85-01a265796441",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261211081944-50e8f86592a348efa1ea354c85b3688fs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261211081944-8fe6713b91c84a6181300e139d9a74afs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261211081944-6c6335455c6641aba5015af3c2020140s.webp"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-11",
+          "precio_num": 22500.0,
+          "precio": "22,500 MXN Renta"
         }
       ]
     }

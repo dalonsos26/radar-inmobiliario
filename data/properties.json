@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-11 04:45:41",
-  "total": 4751,
-  "new_count": 9,
+  "run_at": "2026-12-11 09:37:59",
+  "total": 4750,
+  "new_count": 1,
   "properties": [
     {
       "id": "5d6273b2-7196-4fa2-8768-01a263bb4a3d",
@@ -32,6 +32,37 @@
         "https://s3.amazonaws.com/nocnok-img/pp-261211004713-34b61b333fa44950b702c4d79bd74014s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261211004800-545aedf5ec5c4cee9d0cc7be07269332s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261211004846-f52f0a7759c54e8ea7dd3a9ff7f11e97s.webp"
+      ]
+    },
+    {
+      "id": "efa5265c-7ceb-4bb3-9e85-01a265796441",
+      "code": "NN-HKB661",
+      "title": "Bodega de 300 m2 en renta , La Unión",
+      "categoria": "Comercial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "22,500 MXN Renta",
+      "precio_num": 22500.0,
+      "superficie": "300 m²",
+      "area_num": 300.0,
+      "m2_terreno": 300,
+      "m2_construccion": 300,
+      "banos": 2,
+      "estacionamientos": 2,
+      "precio_m2": "$75.0/m²",
+      "pm2_num": 75.0,
+      "ubicacion": "Primera Rinconada de la Unión, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Avante Bienes Raices",
+      "fecha_publicacion": "2026-12-11",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/efa5265c-7ceb-4bb3-9e85-01a265796441",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261211081944-50e8f86592a348efa1ea354c85b3688fs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261211081944-8fe6713b91c84a6181300e139d9a74afs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261211081944-6c6335455c6641aba5015af3c2020140s.webp"
       ]
     },
     {
@@ -8745,37 +8776,6 @@
         "https://s3.amazonaws.com/nocnok-img/pp-261120175848-8ec5c58a2254452098011cffd4d1d28bs.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261120175851-1181153e20844c40af7fdb632cdc9892s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261120175851-e5b374764fa8401f80be6f269a15e74bs.webp"
-      ]
-    },
-    {
-      "id": "92a3dd73-57ba-417a-86c0-01a1fbf48ff3",
-      "code": "NN-HIV510",
-      "title": "Bodega de 300 m2 en renta , La Unión",
-      "categoria": "Comercial",
-      "tipo": "Bodega",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "22,500 MXN Renta",
-      "precio_num": 22500.0,
-      "superficie": "300 m²",
-      "area_num": 300.0,
-      "m2_terreno": 300,
-      "m2_construccion": 300,
-      "banos": 2,
-      "estacionamientos": 2,
-      "precio_m2": "$75.0/m²",
-      "pm2_num": 75.0,
-      "ubicacion": "Primera Rinconada de la Unión, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "Avante Bienes Raices",
-      "fecha_publicacion": "2026-11-20",
-      "days_on_market": 21,
-      "link": "https://app.nocnok.com/crm/154940/properties/92a3dd73-57ba-417a-86c0-01a1fbf48ff3",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-261120203431-f1d4a34fdc96452782efa2b1729d5cbes.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261120203431-48b0f892f4c449f0aaf14bbe979e54cfs.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261120203431-eea8f4f31ef041669e43c3a5d132aebcs.webp"
       ]
     },
     {
@@ -70490,37 +70490,6 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260203084333-1e902743e98e49d9815db2acf829ec54s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-260203084332-8dca0f1248104bbc827615d9819b40e1s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-260203084331-d127a351f5c54f9aabf1ab99eb78c5dcs.webp"
-      ]
-    },
-    {
-      "id": "c69342ed-e158-49f4-becd-019c2510d508",
-      "code": "NN-GSX492",
-      "title": "Local en Renta para oficinas sobre BLVD. INDEPENDENCIA En San Isidro",
-      "categoria": "Comercial",
-      "tipo": "Local",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "34,000 MXN Renta",
-      "precio_num": 34000.0,
-      "superficie": "200 m²",
-      "area_num": 200.0,
-      "m2_terreno": 200,
-      "m2_construccion": 200,
-      "banos": 2,
-      "estacionamientos": 2,
-      "precio_m2": "$170.0/m²",
-      "pm2_num": 170.0,
-      "ubicacion": "San Isidro, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "NATALIA GTZ & ASOC",
-      "fecha_publicacion": "2026-02-03",
-      "days_on_market": 311,
-      "link": "https://app.nocnok.com/crm/154940/properties/c69342ed-e158-49f4-becd-019c2510d508",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-260512131019-4385fde13fcb4ba2b081ebd306c34f34s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260203135307-2363989b0bc14498ace25ff6c6c63640s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260203135306-6ef07f40be6d400c9ba6611f3cc039abs.webp"
       ]
     },
     {
