@@ -7977,35 +7977,43 @@
     },
     "2026-W50": {
       "week": "2026-W50",
-      "total": 61,
+      "total": 70,
       "cities": {
         "Torreón": {
-          "total": 50,
+          "total": 57,
           "tipos_m2": {
             "Bodega": {
-              "sum": 12923.934952975535,
-              "count": 25
+              "sum": 13020.184952975535,
+              "count": 26
             },
             "Local": {
-              "sum": 51015.67092024691,
-              "count": 16
+              "sum": 51391.32309415995,
+              "count": 18
             },
             "Nave": {
               "sum": 7898.894154818326,
               "count": 1
             },
             "Terreno": {
-              "sum": 6114.156305506216,
-              "count": 5
+              "sum": 12614.156305506216,
+              "count": 6
             },
             "Oficina": {
-              "sum": 261.3131313131313,
-              "count": 3
+              "sum": 529.6058142399606,
+              "count": 4
+            },
+            "Consultorio": {
+              "sum": 244.44,
+              "count": 1
+            },
+            "Casa": {
+              "sum": 83.33333333333333,
+              "count": 1
             }
           }
         },
         "Gómez Palacio": {
-          "total": 10,
+          "total": 12,
           "tipos_m2": {
             "Terreno": {
               "sum": 3970.3030303030305,
@@ -8021,6 +8029,14 @@
             },
             "Hotel": {
               "sum": 8000.0,
+              "count": 1
+            },
+            "Local": {
+              "sum": 201.66666666666666,
+              "count": 1
+            },
+            "Nave": {
+              "sum": 22000.0,
               "count": 1
             }
           }
