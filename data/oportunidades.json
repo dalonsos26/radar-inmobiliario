@@ -177,6 +177,49 @@
       "delisted_reason": "sold"
     },
     {
+      "id": "ba7a7e4b-01be-4e45-96a6-01a267557147",
+      "code": "NN-HKC371",
+      "title": "Terreno comercial en venta, Villas de las Perlas, Torreón",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "1,479,400 MXN Venta",
+      "precio_num": 1479400.0,
+      "superficie": "369.85 m²",
+      "area_num": 369.85,
+      "m2_terreno": 369.85,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$4,000/m²",
+      "pm2_num": 4000.0,
+      "ubicacion": "Villas de las Perlas, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "SAMAX Inmobiliaria",
+      "fecha_publicacion": "2026-12-11",
+      "days_on_market": 1,
+      "link": "https://app.nocnok.com/crm/154940/properties/ba7a7e4b-01be-4e45-96a6-01a267557147",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261211170038-257e2d8b32f447d8a4f823e41c36444fs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261211170037-a3647ec7fde34d0c85b4d6de574720e0s.webp"
+      ],
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "delisted",
+      "delisted_at": "2026-12-12",
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-12",
+          "precio_num": 1479400.0,
+          "precio": "1,479,400 MXN Venta"
+        }
+      ],
+      "delisted_reason": "sold"
+    },
+    {
       "id": "5739a2b7-5225-4a83-960e-0196b6334723",
       "code": "MX25-FB10355",
       "title": "Oficina en Renta en La Union, Torreón, Coahuila de Zaragoza",

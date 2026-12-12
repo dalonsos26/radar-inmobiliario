@@ -1,8 +1,39 @@
 {
-  "run_at": "2026-12-12 04:51:44",
-  "total": 4755,
-  "new_count": 9,
+  "run_at": "2026-12-12 09:38:11",
+  "total": 4752,
+  "new_count": 0,
   "properties": [
+    {
+      "id": "0ce40a81-5a5f-49f6-b9fc-0191a47bd83b",
+      "code": "MX24-JQ6483",
+      "title": "Local en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "50,171 MXN Renta",
+      "precio_num": 50171.0,
+      "superficie": "174 m²",
+      "area_num": 174.0,
+      "m2_terreno": 174,
+      "m2_construccion": 174,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$288.3/m²",
+      "pm2_num": 288.34,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "FERNANDO MARTINEZ",
+      "fecha_publicacion": "2026-12-12",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/0ce40a81-5a5f-49f6-b9fc-0191a47bd83b",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-240830121117-6400c6370c824a03bbc214ad0e5a6cd6s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-240830121117-9976a03e047b4f9f9fd071d693098136s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-240830121116-722b57707968448e88feed422848ddd2s.webp"
+      ]
+    },
     {
       "id": "5d6273b2-7196-4fa2-8768-01a263bb4a3d",
       "code": "NN-HKB602",
@@ -156,36 +187,6 @@
         "https://s3.amazonaws.com/nocnok-img/pp-261211163448-c2c434ed7d284778a4189c1c9acf2ed4s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261211163448-395f8927f828469091494068595e9f35s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261211163448-738e07ba8f214c3999dc856e786acfdcs.webp"
-      ]
-    },
-    {
-      "id": "ba7a7e4b-01be-4e45-96a6-01a267557147",
-      "code": "NN-HKC371",
-      "title": "Terreno comercial en venta, Villas de las Perlas, Torreón",
-      "categoria": "Comercial",
-      "tipo": "Terreno",
-      "operacion": "Venta",
-      "op_key": "venta",
-      "precio": "1,479,400 MXN Venta",
-      "precio_num": 1479400.0,
-      "superficie": "369.85 m²",
-      "area_num": 369.85,
-      "m2_terreno": 369.85,
-      "m2_construccion": null,
-      "banos": null,
-      "estacionamientos": null,
-      "precio_m2": "$4,000/m²",
-      "pm2_num": 4000.0,
-      "ubicacion": "Villas de las Perlas, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "SAMAX Inmobiliaria",
-      "fecha_publicacion": "2026-12-11",
-      "days_on_market": 1,
-      "link": "https://app.nocnok.com/crm/154940/properties/ba7a7e4b-01be-4e45-96a6-01a267557147",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-261211170038-257e2d8b32f447d8a4f823e41c36444fs.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261211170037-a3647ec7fde34d0c85b4d6de574720e0s.webp"
       ]
     },
     {
@@ -10842,37 +10843,6 @@
         "https://s3.amazonaws.com/nocnok-img/pp-261111115215-fc8a446b96b647039fcfe6a10ca84d4ds.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-260609134239-6a57874c9830449d86b0b2dedef9307as.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-260609134247-15bbca8b8d6c4d7f9e2f20937b2eb862s.webp"
-      ]
-    },
-    {
-      "id": "5c47d9f1-55e5-4127-9357-019d459b8a4d",
-      "code": "NN-GWS272",
-      "title": "Local en Renta en Residencial del Nazas, Torreón, Coahuila de Zaragoza",
-      "categoria": "Comercial",
-      "tipo": "Local",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "45,000 MXN Renta",
-      "precio_num": 45000.0,
-      "superficie": "300 m²",
-      "area_num": 300.0,
-      "m2_terreno": 300,
-      "m2_construccion": 300,
-      "banos": null,
-      "estacionamientos": null,
-      "precio_m2": "$150.0/m²",
-      "pm2_num": 150.0,
-      "ubicacion": "Residencial del Nazas, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "Kotiva Inmobiliaria",
-      "fecha_publicacion": "2026-11-11",
-      "days_on_market": 31,
-      "link": "https://app.nocnok.com/crm/154940/properties/5c47d9f1-55e5-4127-9357-019d459b8a4d",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-260331143541-d60418a5242b42b18576902e5d9c5eafs.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260331143541-7387b24ae03e4d45949311a313bedb38s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260331143541-8826fd95f9c546c0886e499ebca67e63s.webp"
       ]
     },
     {
@@ -122714,37 +122684,6 @@
       ]
     },
     {
-      "id": "47b557e7-fc6f-4394-b3db-01902df8dbe5",
-      "code": "MX24-QJ1701",
-      "title": "Casa en Venta en Tabachines, Gómez Palacio, Durango",
-      "categoria": "Comercial",
-      "tipo": "Casa",
-      "operacion": "Venta",
-      "op_key": "venta",
-      "precio": "1,400,000 MXN Venta",
-      "precio_num": 1400000.0,
-      "superficie": "107 m²",
-      "area_num": 107.0,
-      "m2_terreno": 90,
-      "m2_construccion": 107,
-      "banos": 2,
-      "estacionamientos": 1,
-      "precio_m2": "$13,084/m²",
-      "pm2_num": 13084.11,
-      "ubicacion": "Tabachines, Gómez Palacio, Durango",
-      "municipio": "Gómez Palacio",
-      "estado": "Durango",
-      "broker": "Lo&Ace Royal Advisor",
-      "fecha_publicacion": "2026-09-11",
-      "days_on_market": 92,
-      "link": "https://app.nocnok.com/crm/154940/properties/47b557e7-fc6f-4394-b3db-01902df8dbe5",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/240618180917-747e36d6c48f48a3ac167eb530e9275b.jpg",
-        "https://s3.amazonaws.com/nocnok-img/240618180918-e585ed5a7ba44c10ba929ee99b8ef30b.jpg",
-        "https://s3.amazonaws.com/nocnok-img/240618180919-4009457a54b348ccac525ea36746ab41.jpg"
-      ]
-    },
-    {
       "id": "d760a33b-2b3f-48fb-a42e-01a09289108b",
       "code": "NN-HFD945",
       "title": "PREDIO EN RENTA-GOMEZ PALACIO",
@@ -141296,37 +141235,6 @@
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-261118114716-2852d5ace4d344fc905c82297d994a9ds.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-261118114542-87a52dd20b65489fa4ecfab0143b1abas.webp"
-      ]
-    },
-    {
-      "id": "1c352702-25f8-4c13-8a60-01986168ddc2",
-      "code": "NN-WE1000153",
-      "title": "Local en Renta en Francisco Villa, Matamoros, Coahuila de Zaragoza",
-      "categoria": "Comercial",
-      "tipo": "Local",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "5,500 MXN Renta",
-      "precio_num": 5500.0,
-      "superficie": "40 m²",
-      "area_num": 40.0,
-      "m2_terreno": 40,
-      "m2_construccion": 40,
-      "banos": 1,
-      "estacionamientos": null,
-      "precio_m2": "$137.5/m²",
-      "pm2_num": 137.5,
-      "ubicacion": "Francisco Villa, Matamoros, Coahuila de Zaragoza",
-      "municipio": "Matamoros",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "Kotiva Inmobiliaria",
-      "fecha_publicacion": "2026-11-11",
-      "days_on_market": 31,
-      "link": "https://app.nocnok.com/crm/154940/properties/1c352702-25f8-4c13-8a60-01986168ddc2",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-250731105740-56bc09b969cc46a7a7bd714a0c91b4d1s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-250731105740-df4883be24b14834a13e2dc0b2ee85c4s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-250731105743-7bb48a46ae6d45ab9be262bc8d6db135s.webp"
       ]
     },
     {

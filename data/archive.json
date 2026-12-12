@@ -912,9 +912,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-12",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 130,
+      "status": "delisted",
+      "delisted_at": "2026-12-12",
+      "days_listed": 194,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -924,7 +924,7 @@
       ],
       "lat": null,
       "lng": null,
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 300,
       "m2_construccion": 300,
       "banos": null,
@@ -35645,7 +35645,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "FERNANDO MARTINEZ",
       "fecha_publicacion": "2026-04-08",
-      "days_on_market": 245,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/0ce40a81-5a5f-49f6-b9fc-0191a47bd83b",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-240830121117-6400c6370c824a03bbc214ad0e5a6cd6s.webp",
@@ -35653,9 +35653,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-240830121116-722b57707968448e88feed422848ddd2s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-10",
-      "status": "delisted",
-      "delisted_at": "2026-12-10",
+      "last_seen": "2026-12-12",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 192,
       "precio_history": [
         {
@@ -35664,7 +35664,7 @@
           "precio": "50,171 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 174,
       "m2_construccion": 174,
       "banos": null,
@@ -87071,9 +87071,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-12",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 30,
+      "status": "delisted",
+      "delisted_at": "2026-12-12",
+      "days_listed": 194,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -87081,7 +87081,7 @@
           "precio": "1,400,000 MXN Venta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 90,
       "m2_construccion": 107,
       "banos": 2,
@@ -116083,9 +116083,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-12",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 130,
+      "status": "delisted",
+      "delisted_at": "2026-12-12",
+      "days_listed": 194,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -116093,7 +116093,7 @@
           "precio": "5,000 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 40,
       "m2_construccion": 40,
       "banos": 1,
@@ -277158,8 +277158,8 @@
       ],
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "status": "active",
-      "delisted_at": null,
+      "status": "delisted",
+      "delisted_at": "2026-12-12",
       "days_listed": 0,
       "precio_history": [
         {
@@ -277167,7 +277167,8 @@
           "precio_num": 1479400.0,
           "precio": "1,479,400 MXN Venta"
         }
-      ]
+      ],
+      "delisted_reason": "sold"
     },
     "c50444dc-89dc-4afd-9cca-01a26746dc7f": {
       "id": "c50444dc-89dc-4afd-9cca-01a26746dc7f",
