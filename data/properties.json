@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-13 02:57:40",
-  "total": 4748,
-  "new_count": 1,
+  "run_at": "2026-12-13 09:37:50",
+  "total": 4747,
+  "new_count": 0,
   "properties": [
     {
       "id": "0ce40a81-5a5f-49f6-b9fc-0191a47bd83b",
@@ -192,7 +192,7 @@
     {
       "id": "5e537a32-6476-4bad-aab9-01a2671da086",
       "code": "NN-HKC206",
-      "title": "Oficinas en renta en Av. Bravo esquina con Eugenio Benavides, Torreón",
+      "title": "Oficina en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
       "categoria": "Comercial",
       "tipo": "Oficina",
       "operacion": "Renta",
@@ -10602,7 +10602,7 @@
     {
       "id": "60d310ba-a58a-498f-b9df-019c301fedb1",
       "code": "NN-GTP178",
-      "title": "LOCAL COMERCIAL ZONA DE HOSPITALES",
+      "title": "Local en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
       "categoria": "Comercial",
       "tipo": "Local",
       "operacion": "Renta",
@@ -10633,7 +10633,7 @@
     {
       "id": "3d374098-b572-460c-b1c5-019d8ebd9af2",
       "code": "NN-GXK065",
-      "title": "LOCAL EN RENTA",
+      "title": "Local en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
       "categoria": "Comercial",
       "tipo": "Local",
       "operacion": "Renta",
@@ -29872,36 +29872,6 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260910151604-5f43611b5cea45f19907609bcc1b2a4as.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-260910151604-f8a0b6f045794489be6dfa0c9d798d5bs.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-260910151604-adae0bfcd3004cda9df5e56fe72d24f2s.webp"
-      ]
-    },
-    {
-      "id": "58bd046b-0853-41b0-9146-019b6c21297e",
-      "code": "NN-GQB885",
-      "title": "PROPIEDAD EN VENTA",
-      "categoria": "Comercial",
-      "tipo": "Casa",
-      "operacion": "Venta",
-      "op_key": "venta",
-      "precio": "2,100,000 MXN Venta",
-      "precio_num": 2100000.0,
-      "superficie": "289 m²",
-      "area_num": 289.0,
-      "m2_terreno": 144,
-      "m2_construccion": 289,
-      "banos": 2,
-      "estacionamientos": null,
-      "precio_m2": "$7,266/m²",
-      "pm2_num": 7266.44,
-      "ubicacion": "Nueva California, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "MCJ BIENES RAICES",
-      "fecha_publicacion": "2026-09-10",
-      "days_on_market": 94,
-      "link": "https://app.nocnok.com/crm/154940/properties/58bd046b-0853-41b0-9146-019b6c21297e",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-251229160131-e63576c3e1d445d5a4787b69385e3bc4s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-251229160150-7c5d97508af94482ba0580b286becda7s.webp"
       ]
     },
     {

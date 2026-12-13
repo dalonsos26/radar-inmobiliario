@@ -20484,9 +20484,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-13",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 101,
+      "status": "delisted",
+      "delisted_at": "2026-12-13",
+      "days_listed": 195,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -20494,7 +20494,7 @@
           "precio": "2,100,000 MXN Venta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 144,
       "m2_construccion": 289,
       "banos": 2,
@@ -21151,7 +21151,7 @@
     "60d310ba-a58a-498f-b9df-019c301fedb1": {
       "id": "60d310ba-a58a-498f-b9df-019c301fedb1",
       "code": "NN-GTP178",
-      "title": "LOCAL COMERCIAL ZONA DE HOSPITALES",
+      "title": "Local en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
       "categoria": "Comercial",
       "tipo": "Local",
       "operacion": "Renta",
@@ -31195,7 +31195,7 @@
     "3d374098-b572-460c-b1c5-019d8ebd9af2": {
       "id": "3d374098-b572-460c-b1c5-019d8ebd9af2",
       "code": "NN-GXK065",
-      "title": "LOCAL EN RENTA",
+      "title": "Local en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
       "categoria": "Comercial",
       "tipo": "Local",
       "operacion": "Renta",
@@ -277088,7 +277088,7 @@
     "5e537a32-6476-4bad-aab9-01a2671da086": {
       "id": "5e537a32-6476-4bad-aab9-01a2671da086",
       "code": "NN-HKC206",
-      "title": "Oficinas en renta en Av. Bravo esquina con Eugenio Benavides, Torreón",
+      "title": "Oficina en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
       "categoria": "Comercial",
       "tipo": "Oficina",
       "operacion": "Renta",

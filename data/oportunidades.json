@@ -45,6 +45,49 @@
       "estacionamientos": null
     },
     {
+      "id": "58bd046b-0853-41b0-9146-019b6c21297e",
+      "code": "NN-GQB885",
+      "title": "PROPIEDAD EN VENTA",
+      "categoria": "Comercial",
+      "tipo": "Casa",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "2,100,000 MXN Venta",
+      "precio_num": 2100000.0,
+      "superficie": "289 m²",
+      "area_num": 289.0,
+      "precio_m2": "$7,266/m²",
+      "pm2_num": 7266.44,
+      "ubicacion": "Nueva California, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "MCJ BIENES RAICES",
+      "fecha_publicacion": "2026-05-04",
+      "days_on_market": 94,
+      "link": "https://app.nocnok.com/crm/154940/properties/58bd046b-0853-41b0-9146-019b6c21297e",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-251229160131-e63576c3e1d445d5a4787b69385e3bc4s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-251229160150-7c5d97508af94482ba0580b286becda7s.webp"
+      ],
+      "first_seen": "2026-06-01",
+      "last_seen": "2026-12-13",
+      "status": "delisted",
+      "delisted_at": "2026-12-13",
+      "days_listed": 195,
+      "precio_history": [
+        {
+          "date": "2026-06-01",
+          "precio_num": 2100000.0,
+          "precio": "2,100,000 MXN Venta"
+        }
+      ],
+      "delisted_reason": "sold",
+      "m2_terreno": 144,
+      "m2_construccion": 289,
+      "banos": 2,
+      "estacionamientos": null
+    },
+    {
       "id": "46b02d4c-82f4-4740-8c93-019c96763f6a",
       "code": "NN-GVA275",
       "title": "Bodega en renta con excelente infraestructura para operación logística e industrial.",
