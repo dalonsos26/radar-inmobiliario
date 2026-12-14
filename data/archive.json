@@ -157,9 +157,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 25,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 196,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -169,7 +169,7 @@
       ],
       "lat": 25.5426189,
       "lng": -103.4583872,
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 45,
       "m2_construccion": 45,
       "banos": 1,
@@ -647,9 +647,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 25,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 196,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -659,7 +659,7 @@
       ],
       "lat": 25.5247247,
       "lng": -103.4199821,
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 127,
       "m2_construccion": 127,
       "banos": 3,
@@ -6749,9 +6749,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 25,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 196,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -6761,7 +6761,7 @@
       ],
       "lat": 25.5752622,
       "lng": -103.4335239,
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 118,
       "m2_construccion": 118,
       "banos": 1,
@@ -19415,9 +19415,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 25,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 196,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -19425,7 +19425,7 @@
           "precio": "115,000 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 228,
       "m2_construccion": 800,
       "banos": 9,
@@ -128135,9 +128135,9 @@
       ],
       "first_seen": "2026-06-08",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 18,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 189,
       "precio_history": [
         {
           "date": "2026-06-08",
@@ -128145,7 +128145,7 @@
           "precio": "55,000 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 914,
       "m2_construccion": null,
       "banos": null,
@@ -129361,9 +129361,9 @@
       ],
       "first_seen": "2026-06-09",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 17,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 188,
       "precio_history": [
         {
           "date": "2026-06-09",
@@ -129371,7 +129371,7 @@
           "precio": "20,000 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 100,
       "m2_construccion": 100,
       "banos": 1,
@@ -130539,9 +130539,9 @@
       ],
       "first_seen": "2026-06-11",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 15,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 186,
       "precio_history": [
         {
           "date": "2026-06-11",
@@ -130549,7 +130549,7 @@
           "precio": "20,000 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 250,
       "m2_construccion": 250,
       "banos": 5,
@@ -137124,9 +137124,9 @@
       ],
       "first_seen": "2026-06-20",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 177,
       "precio_history": [
         {
           "date": "2026-06-20",
@@ -137137,7 +137137,8 @@
       "m2_terreno": 80,
       "m2_construccion": 80,
       "banos": 1,
-      "estacionamientos": 2
+      "estacionamientos": 2,
+      "delisted_reason": "sold"
     },
     "c2d1f231-f236-4be2-9bba-019ee0f93474": {
       "id": "c2d1f231-f236-4be2-9bba-019ee0f93474",
@@ -137337,9 +137338,9 @@
       ],
       "first_seen": "2026-06-20",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 177,
       "precio_history": [
         {
           "date": "2026-06-20",
@@ -137350,7 +137351,8 @@
       "m2_terreno": 150,
       "m2_construccion": 150,
       "banos": 1,
-      "estacionamientos": 2
+      "estacionamientos": 2,
+      "delisted_reason": "sold"
     },
     "33f35829-cb1f-4da4-8fa6-019edc6c0c0d": {
       "id": "33f35829-cb1f-4da4-8fa6-019edc6c0c0d",
@@ -169231,9 +169233,9 @@
       ],
       "first_seen": "2026-08-04",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 132,
       "precio_history": [
         {
           "date": "2026-08-04",
@@ -169244,7 +169246,8 @@
       "m2_terreno": 400,
       "m2_construccion": 400,
       "banos": 2,
-      "estacionamientos": 2
+      "estacionamientos": 2,
+      "delisted_reason": "sold"
     },
     "d4c913f8-5968-443c-ba83-019bd306990c": {
       "id": "d4c913f8-5968-443c-ba83-019bd306990c",
@@ -171616,9 +171619,9 @@
       ],
       "first_seen": "2026-08-04",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 132,
       "precio_history": [
         {
           "date": "2026-08-04",
@@ -171629,7 +171632,8 @@
       "m2_terreno": 120,
       "m2_construccion": 120,
       "banos": 2,
-      "estacionamientos": 1
+      "estacionamientos": 1,
+      "delisted_reason": "sold"
     },
     "bee71d65-49c6-4da7-b9a1-018b24aa4f27": {
       "id": "bee71d65-49c6-4da7-b9a1-018b24aa4f27",
@@ -171659,9 +171663,9 @@
       ],
       "first_seen": "2026-08-04",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 132,
       "precio_history": [
         {
           "date": "2026-08-04",
@@ -171672,7 +171676,8 @@
       "m2_terreno": 231,
       "m2_construccion": 158,
       "banos": 3,
-      "estacionamientos": 1
+      "estacionamientos": 1,
+      "delisted_reason": "sold"
     },
     "70416bb0-5b06-476a-87b3-018b24976663": {
       "id": "70416bb0-5b06-476a-87b3-018b24976663",
@@ -171702,9 +171707,9 @@
       ],
       "first_seen": "2026-08-04",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 132,
       "precio_history": [
         {
           "date": "2026-08-04",
@@ -171715,7 +171720,8 @@
       "m2_terreno": 30,
       "m2_construccion": 30,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "a0caf2f8-f0ab-4a91-9e9d-01937956533c": {
       "id": "a0caf2f8-f0ab-4a91-9e9d-01937956533c",
@@ -231322,9 +231328,9 @@
       ],
       "first_seen": "2026-08-31",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 74,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 105,
       "precio_history": [
         {
           "date": "2026-08-31",
@@ -231332,7 +231338,7 @@
           "precio": "17,000 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 150,
       "m2_construccion": 150,
       "banos": 1,
@@ -231449,9 +231455,9 @@
       ],
       "first_seen": "2026-08-31",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 74,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 105,
       "precio_history": [
         {
           "date": "2026-08-31",
@@ -231464,7 +231470,7 @@
           "precio": "165,704 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 1883,
       "m2_construccion": 1883,
       "banos": null,
@@ -231498,9 +231504,9 @@
       ],
       "first_seen": "2026-08-31",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 74,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 105,
       "precio_history": [
         {
           "date": "2026-08-31",
@@ -231508,7 +231514,7 @@
           "precio": "28,100,000 MXN Venta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 1883,
       "m2_construccion": 1883,
       "banos": 1,
@@ -231542,9 +231548,9 @@
       ],
       "first_seen": "2026-08-31",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 74,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 105,
       "precio_history": [
         {
           "date": "2026-08-31",
@@ -231552,7 +231558,7 @@
           "precio": "177,900 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 2512,
       "m2_construccion": 2512,
       "banos": 2,
@@ -231586,9 +231592,9 @@
       ],
       "first_seen": "2026-08-31",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 74,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 105,
       "precio_history": [
         {
           "date": "2026-08-31",
@@ -231596,7 +231602,7 @@
           "precio": "16,150,000 MXN Venta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 2512,
       "m2_construccion": 2512,
       "banos": 2,
@@ -233134,9 +233140,9 @@
       ],
       "first_seen": "2026-09-03",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 102,
       "precio_history": [
         {
           "date": "2026-09-03",
@@ -233147,7 +233153,8 @@
       "m2_terreno": 157,
       "m2_construccion": 157,
       "banos": 2,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "744bc41c-58ae-428d-8054-01a062ec987a": {
       "id": "744bc41c-58ae-428d-8054-01a062ec987a",
@@ -235825,9 +235832,9 @@
       ],
       "first_seen": "2026-09-09",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 96,
       "precio_history": [
         {
           "date": "2026-09-09",
@@ -235838,7 +235845,8 @@
       "m2_terreno": 60,
       "m2_construccion": 60,
       "banos": 1,
-      "estacionamientos": 2
+      "estacionamientos": 2,
+      "delisted_reason": "sold"
     },
     "1e4426e2-7b0b-49f8-8281-01a0822fb7f1": {
       "id": "1e4426e2-7b0b-49f8-8281-01a0822fb7f1",
@@ -237027,9 +237035,9 @@
       ],
       "first_seen": "2026-09-11",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 63,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 94,
       "precio_history": [
         {
           "date": "2026-09-11",
@@ -237037,7 +237045,7 @@
           "precio": "2,690,000 MXN Venta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 800,
       "m2_construccion": 724,
       "banos": 11,
@@ -237462,9 +237470,9 @@
       ],
       "first_seen": "2026-09-12",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 93,
       "precio_history": [
         {
           "date": "2026-09-12",
@@ -237475,7 +237483,8 @@
       "m2_terreno": 108,
       "m2_construccion": 108,
       "banos": 2,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "4bd2dfc3-6a84-456d-a543-01a092a8e52a": {
       "id": "4bd2dfc3-6a84-456d-a543-01a092a8e52a",
@@ -237839,9 +237848,9 @@
       ],
       "first_seen": "2026-09-13",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 92,
       "precio_history": [
         {
           "date": "2026-09-13",
@@ -237852,7 +237861,8 @@
       "m2_terreno": 50,
       "m2_construccion": 9,
       "banos": 1,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "82eda88b-017c-4fa1-ab58-01a09685b64f": {
       "id": "82eda88b-017c-4fa1-ab58-01a09685b64f",
@@ -237882,9 +237892,9 @@
       ],
       "first_seen": "2026-09-13",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 92,
       "precio_history": [
         {
           "date": "2026-09-13",
@@ -237895,7 +237905,8 @@
       "m2_terreno": 50,
       "m2_construccion": 6,
       "banos": 1,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "ee392687-5873-480d-b928-01a09785fe8f": {
       "id": "ee392687-5873-480d-b928-01a09785fe8f",
@@ -237925,9 +237936,9 @@
       ],
       "first_seen": "2026-09-13",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 92,
       "precio_history": [
         {
           "date": "2026-09-13",
@@ -237938,7 +237949,8 @@
       "m2_terreno": 139,
       "m2_construccion": 139,
       "banos": 1,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "3052a0b8-d5fa-4758-84d8-01a0a0c81c41": {
       "id": "3052a0b8-d5fa-4758-84d8-01a0a0c81c41",
@@ -241717,9 +241729,9 @@
       ],
       "first_seen": "2026-09-25",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 49,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 80,
       "precio_history": [
         {
           "date": "2026-09-25",
@@ -241727,7 +241739,7 @@
           "precio": "4,000,000 MXN Venta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 79,
       "m2_construccion": 312,
       "banos": 1,
@@ -242319,9 +242331,9 @@
       ],
       "first_seen": "2026-09-26",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 79,
       "precio_history": [
         {
           "date": "2026-09-26",
@@ -242332,7 +242344,8 @@
       "m2_terreno": 255,
       "m2_construccion": 255,
       "banos": 1,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "b5bcd812-6e99-453b-a020-01a0da2561a1": {
       "id": "b5bcd812-6e99-453b-a020-01a0da2561a1",
@@ -242577,9 +242590,9 @@
       ],
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 47,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 78,
       "precio_history": [
         {
           "date": "2026-09-27",
@@ -242587,7 +242600,7 @@
           "precio": "12,500 MXN Venta | 85 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 589,
       "m2_construccion": 589,
       "banos": null,
@@ -242621,9 +242634,9 @@
       ],
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 78,
       "precio_history": [
         {
           "date": "2026-09-27",
@@ -242634,7 +242647,8 @@
       "m2_terreno": 710,
       "m2_construccion": 1420,
       "banos": 19,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "932ac16e-23c8-492a-b18c-01a0df1517e4": {
       "id": "932ac16e-23c8-492a-b18c-01a0df1517e4",
@@ -242664,9 +242678,9 @@
       ],
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 47,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 78,
       "precio_history": [
         {
           "date": "2026-09-27",
@@ -242674,7 +242688,7 @@
           "precio": "12,500 MXN Venta | 85 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 2000,
       "m2_construccion": 2000,
       "banos": null,
@@ -242708,9 +242722,9 @@
       ],
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 47,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 78,
       "precio_history": [
         {
           "date": "2026-09-27",
@@ -242718,7 +242732,7 @@
           "precio": "1,800 MXN Venta | 85 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 72000,
       "m2_construccion": 40000,
       "banos": null,
@@ -248564,12 +248578,12 @@
       "tipo": "Bodega",
       "operacion": "Renta",
       "op_key": "renta",
-      "precio": "85,000 MXN Renta",
-      "precio_num": 85000.0,
+      "precio": "80,000 MXN Renta",
+      "precio_num": 80000.0,
       "superficie": "1,331 m²",
       "area_num": 1331.0,
-      "precio_m2": "$63.9/m²",
-      "pm2_num": 63.86,
+      "precio_m2": "$60.1/m²",
+      "pm2_num": 60.11,
       "ubicacion": "La Concha, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -248592,6 +248606,11 @@
           "date": "2026-10-13",
           "precio_num": 85000.0,
           "precio": "85,000 MXN Renta"
+        },
+        {
+          "date": "2026-12-14",
+          "precio_num": 80000.0,
+          "precio": "80,000 MXN Renta"
         }
       ],
       "m2_terreno": 1727,
@@ -250283,9 +250302,9 @@
       ],
       "first_seen": "2026-10-19",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 25,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 56,
       "precio_history": [
         {
           "date": "2026-10-19",
@@ -250293,7 +250312,7 @@
           "precio": "1,800,000 MXN Venta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": null,
       "m2_construccion": 30,
       "banos": null,
@@ -256164,7 +256183,7 @@
     "ddd999b5-8c1e-4a67-a0fb-01a1a775cc12": {
       "id": "ddd999b5-8c1e-4a67-a0fb-01a1a775cc12",
       "code": "NN-HIA028",
-      "title": "••Local a pie de calle en Saltillo 400••",
+      "title": "Local en Renta en Ex Hacienda Antigua los Ángeles, Torreón, Coahuila de Zaragoza",
       "categoria": "Comercial",
       "tipo": "Local",
       "operacion": "Renta",
@@ -256359,9 +256378,9 @@
       ],
       "first_seen": "2026-11-04",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 40,
       "precio_history": [
         {
           "date": "2026-11-04",
@@ -256372,7 +256391,8 @@
       "m2_terreno": 81,
       "m2_construccion": 81,
       "banos": 1,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "c4b07d5f-cdf6-4b68-b501-01a1a76f95ba": {
       "id": "c4b07d5f-cdf6-4b68-b501-01a1a76f95ba",
@@ -258494,9 +258514,9 @@
       ],
       "first_seen": "2026-11-09",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 35,
       "precio_history": [
         {
           "date": "2026-11-09",
@@ -258507,7 +258527,8 @@
       "m2_terreno": null,
       "m2_construccion": 72,
       "banos": 1,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "subscription_lapse"
     },
     "f9c7ddf8-0eae-4dd1-a0de-01a1c1c6e80c": {
       "id": "f9c7ddf8-0eae-4dd1-a0de-01a1c1c6e80c",
@@ -262422,7 +262443,7 @@
     "df52419a-225a-4d7a-a859-01a1daae5157": {
       "id": "df52419a-225a-4d7a-a859-01a1daae5157",
       "code": "NN-HIL379",
-      "title": "•••Local planta baja en plaza comercial céntrica•••",
+      "title": "Local en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
       "categoria": "Comercial",
       "tipo": "Local",
       "operacion": "Renta",
@@ -263219,16 +263240,17 @@
       ],
       "first_seen": "2026-11-17",
       "last_seen": "2026-12-14",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-14",
+      "days_listed": 27,
       "precio_history": [
         {
           "date": "2026-11-17",
           "precio_num": 20000.0,
           "precio": "20,000 MXN Renta"
         }
-      ]
+      ],
+      "delisted_reason": "subscription_lapse"
     },
     "3c5fecd1-2e43-4c76-bad8-01a1ec64de12": {
       "id": "3c5fecd1-2e43-4c76-bad8-01a1ec64de12",
@@ -263492,7 +263514,7 @@
     "cc6a33d4-c0bb-45db-a181-01a1ef204a35": {
       "id": "cc6a33d4-c0bb-45db-a181-01a1ef204a35",
       "code": "NN-HIO815",
-      "title": "•••Terreno en renta cerca de aeropuerto de Torreón•••",
+      "title": "Terreno en Renta en Ejido Ignacio Allende, Torreón, Coahuila de Zaragoza",
       "categoria": "Comercial",
       "tipo": "Terreno",
       "operacion": "Renta",
@@ -263962,7 +263984,7 @@
     "6f834be8-fd84-41d1-b67b-01a1dab03be4": {
       "id": "6f834be8-fd84-41d1-b67b-01a1dab03be4",
       "code": "NN-HIL380",
-      "title": "•••Local planta alta en plaza comercial céntrica•••",
+      "title": "Local en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
       "categoria": "Comercial",
       "tipo": "Local",
       "operacion": "Renta",
