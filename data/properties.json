@@ -1,8 +1,39 @@
 {
-  "run_at": "2026-12-16 03:24:21",
-  "total": 4721,
-  "new_count": 2,
+  "run_at": "2026-12-16 09:43:27",
+  "total": 4720,
+  "new_count": 1,
   "properties": [
+    {
+      "id": "0f4efa39-1b32-4891-90ae-01a27f82d584",
+      "code": "NN-HKH506",
+      "title": "Terreno en Renta en Ex Hacienda los Angeles, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "48,000 MXN Renta",
+      "precio_num": 48000.0,
+      "superficie": "1,600 m²",
+      "area_num": 1600.0,
+      "m2_terreno": 1600,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$30.0/m²",
+      "pm2_num": 30.0,
+      "ubicacion": "Ex Hacienda los Angeles, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Bienes Raices",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/0f4efa39-1b32-4891-90ae-01a27f82d584",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216094010-a3d3e4d17ca340e3a86b1c5af7212d3bs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216094010-69108370d14a4e45b47d864f848d1a54s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216094010-0329ab8bd1da40a7bd7ae4431757f6d4s.webp"
+      ]
+    },
     {
       "id": "6b2a0139-f2ab-4e0e-ac25-01a27a9fbd9e",
       "code": "NN-HKH142",
@@ -49265,37 +49296,6 @@
       ]
     },
     {
-      "id": "b151c831-bd82-4f02-bc45-019c260df1ff",
-      "code": "NN-GSY467",
-      "title": "SE RENTA LOFT- OFICINA MULTIFUNCIONAL",
-      "categoria": "Comercial",
-      "tipo": "Oficina",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "6,500 MXN Renta",
-      "precio_num": 6500.0,
-      "superficie": "36 m²",
-      "area_num": 36.0,
-      "m2_terreno": 30,
-      "m2_construccion": 36,
-      "banos": 1,
-      "estacionamientos": 1,
-      "precio_m2": "$180.6/m²",
-      "pm2_num": 180.56,
-      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "LIDIA  RAMOS RIOS",
-      "fecha_publicacion": "2026-06-15",
-      "days_on_market": 184,
-      "link": "https://app.nocnok.com/crm/154940/properties/b151c831-bd82-4f02-bc45-019c260df1ff",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-260203183101-d1749ddb193841a09438da2d62d75282s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260203183101-a2fd75c6ddbe4076b190c67a63a94f90s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260203183100-006c62109b594b61a75796bef0c6f3aas.webp"
-      ]
-    },
-    {
       "id": "e7a8c94f-d835-4d48-8fbb-018e42607832",
       "code": "MX24-QB2799",
       "title": "Oficina en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
@@ -49571,37 +49571,6 @@
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260615190525-7308827822d246c2a41c570b99a94988s.webp",
         "https://s3.amazonaws.com/nocnok-img/pp-260615190525-aeeb6d78957e4b5fb048a0700f3362b8s.webp"
-      ]
-    },
-    {
-      "id": "16834c2b-3b67-49b0-9456-018b292b0a07",
-      "code": "MX23-PB1894",
-      "title": "Bodega en Venta en Moctezuma, Torreón, Coahuila de Zaragoza",
-      "categoria": "Comercial",
-      "tipo": "Bodega",
-      "operacion": "Venta",
-      "op_key": "venta",
-      "precio": "2,450,000 MXN Venta",
-      "precio_num": 2450000.0,
-      "superficie": "277 m²",
-      "area_num": 277.0,
-      "m2_terreno": 310,
-      "m2_construccion": 277,
-      "banos": 2,
-      "estacionamientos": 2,
-      "precio_m2": "$8,845/m²",
-      "pm2_num": 8844.77,
-      "ubicacion": "Moctezuma, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "LIDIA  RAMOS RIOS",
-      "fecha_publicacion": "2026-06-15",
-      "days_on_market": 184,
-      "link": "https://app.nocnok.com/crm/154940/properties/16834c2b-3b67-49b0-9456-018b292b0a07",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/230724155340-92eb796f2a304d4a842aded1fd2dee65.jpg",
-        "https://s3.amazonaws.com/nocnok-img/230724155341-e1247d2572b242baa4e85f9409570f26.jpg",
-        "https://s3.amazonaws.com/nocnok-img/230724155342-c949ec5b95434a0a82b1b2a0323e8b69.jpg"
       ]
     },
     {

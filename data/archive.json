@@ -134609,9 +134609,9 @@
       ],
       "first_seen": "2026-06-17",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 9,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 182,
       "precio_history": [
         {
           "date": "2026-06-17",
@@ -134619,7 +134619,7 @@
           "precio": "2,450,000 MXN Venta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 310,
       "m2_construccion": 277,
       "banos": 2,
@@ -134653,9 +134653,9 @@
       ],
       "first_seen": "2026-06-17",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 9,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 182,
       "precio_history": [
         {
           "date": "2026-06-17",
@@ -134663,7 +134663,7 @@
           "precio": "6,500 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "subscription_lapse",
       "m2_terreno": 30,
       "m2_construccion": 36,
       "banos": 1,
@@ -277914,6 +277914,49 @@
           "date": "2026-12-16",
           "precio_num": 147000.0,
           "precio": "147,000 MXN Renta"
+        }
+      ]
+    },
+    "0f4efa39-1b32-4891-90ae-01a27f82d584": {
+      "id": "0f4efa39-1b32-4891-90ae-01a27f82d584",
+      "code": "NN-HKH506",
+      "title": "Terreno en Renta en Ex Hacienda los Angeles, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "48,000 MXN Renta",
+      "precio_num": 48000.0,
+      "superficie": "1,600 m²",
+      "area_num": 1600.0,
+      "m2_terreno": 1600,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$30.0/m²",
+      "pm2_num": 30.0,
+      "ubicacion": "Ex Hacienda los Angeles, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Bienes Raices",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/0f4efa39-1b32-4891-90ae-01a27f82d584",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216094010-a3d3e4d17ca340e3a86b1c5af7212d3bs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216094010-69108370d14a4e45b47d864f848d1a54s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216094010-0329ab8bd1da40a7bd7ae4431757f6d4s.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 48000.0,
+          "precio": "48,000 MXN Renta"
         }
       ]
     }
