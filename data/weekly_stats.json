@@ -8054,22 +8054,22 @@
     },
     "2026-W51": {
       "week": "2026-W51",
-      "total": 8,
+      "total": 10,
       "cities": {
         "Torreón": {
-          "total": 8,
+          "total": 10,
           "tipos_m2": {
             "Bodega": {
-              "sum": 240.3125,
-              "count": 3
+              "sum": 321.43832781456956,
+              "count": 4
             },
             "Oficina": {
               "sum": 495.960660344222,
               "count": 3
             },
             "Local": {
-              "sum": 17627.96945372418,
-              "count": 2
+              "sum": 17898.802787057513,
+              "count": 3
             }
           }
         }
