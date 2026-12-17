@@ -22917,12 +22917,12 @@
       "tipo": "Consultorio",
       "operacion": "Renta",
       "op_key": "renta",
-      "precio": "49,000 MXN Renta",
-      "precio_num": 49000.0,
+      "precio": "70,000 MXN Renta",
+      "precio_num": 70000.0,
       "superficie": "800 m²",
       "area_num": 800.0,
-      "precio_m2": "$61.2/m²",
-      "pm2_num": 61.25,
+      "precio_m2": "$87.5/m²",
+      "pm2_num": 87.5,
       "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -33654,9 +33654,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 40,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 198,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -33664,7 +33664,7 @@
           "precio": "4,662,000 MXN Venta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 1740,
       "m2_construccion": null,
       "banos": null,
@@ -49016,9 +49016,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 21,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 198,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -49026,7 +49026,7 @@
           "precio": "20,000 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 300,
       "m2_construccion": 300,
       "banos": 3,
@@ -75414,9 +75414,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 46,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 198,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -75424,7 +75424,7 @@
           "precio": "49,000 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 700,
       "m2_construccion": 700,
       "banos": 3,
@@ -78646,9 +78646,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 46,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 198,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -78656,7 +78656,7 @@
           "precio": "115,935 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 1770,
       "m2_construccion": 1770,
       "banos": 2,
@@ -149053,9 +149053,9 @@
       ],
       "first_seen": "2026-07-10",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 159,
       "precio_history": [
         {
           "date": "2026-07-10",
@@ -149066,7 +149066,8 @@
       "m2_terreno": 300,
       "m2_construccion": 300,
       "banos": null,
-      "estacionamientos": 7
+      "estacionamientos": 7,
+      "delisted_reason": "sold"
     },
     "ebadfe3b-ebce-42d1-9a89-019f4857466e": {
       "id": "ebadfe3b-ebce-42d1-9a89-019f4857466e",
@@ -150838,9 +150839,9 @@
       ],
       "first_seen": "2026-07-11",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 158,
       "precio_history": [
         {
           "date": "2026-07-11",
@@ -150856,7 +150857,8 @@
       "m2_terreno": 4000,
       "m2_construccion": 3200,
       "banos": 4,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "1d40e233-ffb3-4099-9daf-019f4ded778a": {
       "id": "1d40e233-ffb3-4099-9daf-019f4ded778a",
@@ -154031,9 +154033,9 @@
       ],
       "first_seen": "2026-07-17",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 152,
       "precio_history": [
         {
           "date": "2026-07-17",
@@ -154044,7 +154046,8 @@
       "m2_terreno": 1912,
       "m2_construccion": 1500,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "c25fd97b-d360-426a-a040-019f61b7f3b4": {
       "id": "c25fd97b-d360-426a-a040-019f61b7f3b4",
@@ -154074,9 +154077,9 @@
       ],
       "first_seen": "2026-07-17",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 152,
       "precio_history": [
         {
           "date": "2026-07-17",
@@ -154087,7 +154090,8 @@
       "m2_terreno": 1789,
       "m2_construccion": 1375,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "7ce9ee6e-bf74-4c31-bcfc-019f6db77593": {
       "id": "7ce9ee6e-bf74-4c31-bcfc-019f6db77593",
@@ -154642,9 +154646,9 @@
       ],
       "first_seen": "2026-07-18",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 151,
       "precio_history": [
         {
           "date": "2026-07-18",
@@ -154655,7 +154659,8 @@
       "m2_terreno": 3693,
       "m2_construccion": 3000,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "d920f2d1-6af7-41e2-a4c2-019f70d51646": {
       "id": "d920f2d1-6af7-41e2-a4c2-019f70d51646",
@@ -154685,9 +154690,9 @@
       ],
       "first_seen": "2026-07-18",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 151,
       "precio_history": [
         {
           "date": "2026-07-18",
@@ -154698,7 +154703,8 @@
       "m2_terreno": 4340,
       "m2_construccion": 3030,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "6dc981c2-bc48-4e3d-b3f1-019f780fe099": {
       "id": "6dc981c2-bc48-4e3d-b3f1-019f780fe099",
@@ -169052,12 +169058,12 @@
       "tipo": "Terreno",
       "operacion": "Venta",
       "op_key": "venta",
-      "precio": "6,000,000 MXN Venta",
-      "precio_num": 6000000.0,
+      "precio": "7,000,000 MXN Venta",
+      "precio_num": 7000000.0,
       "superficie": "1,638 m²",
       "area_num": 1638.0,
-      "precio_m2": "$3,663/m²",
-      "pm2_num": 3663.0,
+      "precio_m2": "$4,274/m²",
+      "pm2_num": 4273.5,
       "ubicacion": "Villas de la Joya, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -205496,9 +205502,9 @@
       ],
       "first_seen": "2026-08-04",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 134,
       "precio_history": [
         {
           "date": "2026-08-04",
@@ -205509,7 +205515,8 @@
       "m2_terreno": 3480,
       "m2_construccion": 3210,
       "banos": 2,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "f03b9070-7a4e-4745-b07f-01910ac69424": {
       "id": "f03b9070-7a4e-4745-b07f-01910ac69424",
@@ -209976,9 +209983,9 @@
       ],
       "first_seen": "2026-08-04",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 134,
       "precio_history": [
         {
           "date": "2026-08-04",
@@ -209989,7 +209996,8 @@
       "m2_terreno": 3505,
       "m2_construccion": null,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "ae179c79-d748-4981-a68a-018e1061684e": {
       "id": "ae179c79-d748-4981-a68a-018e1061684e",
@@ -247667,9 +247675,9 @@
       ],
       "first_seen": "2026-10-09",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 68,
       "precio_history": [
         {
           "date": "2026-10-09",
@@ -247680,7 +247688,8 @@
       "m2_terreno": 571,
       "m2_construccion": 392,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "458ad8f3-d0cd-4e78-bb80-01a130d35448": {
       "id": "458ad8f3-d0cd-4e78-bb80-01a130d35448",
@@ -249515,9 +249524,9 @@
       ],
       "first_seen": "2026-10-15",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 62,
       "precio_history": [
         {
           "date": "2026-10-15",
@@ -249528,7 +249537,8 @@
       "m2_terreno": 1003.03,
       "m2_construccion": null,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "0b9b1104-44c0-4da6-9321-01a1408dd485": {
       "id": "0b9b1104-44c0-4da6-9321-01a1408dd485",
@@ -249558,9 +249568,9 @@
       ],
       "first_seen": "2026-10-15",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 62,
       "precio_history": [
         {
           "date": "2026-10-15",
@@ -249571,7 +249581,8 @@
       "m2_terreno": 1773.76,
       "m2_construccion": null,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "2e79135e-0832-4f88-9f8b-01a1408063e1": {
       "id": "2e79135e-0832-4f88-9f8b-01a1408063e1",
@@ -249601,9 +249612,9 @@
       ],
       "first_seen": "2026-10-15",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 62,
       "precio_history": [
         {
           "date": "2026-10-15",
@@ -249614,7 +249625,8 @@
       "m2_terreno": 1005.18,
       "m2_construccion": null,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "e5587846-8117-46ba-81cc-01a1409a5039": {
       "id": "e5587846-8117-46ba-81cc-01a1409a5039",
@@ -249644,9 +249656,9 @@
       ],
       "first_seen": "2026-10-15",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 62,
       "precio_history": [
         {
           "date": "2026-10-15",
@@ -249657,7 +249669,8 @@
       "m2_terreno": 5000,
       "m2_construccion": null,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "d10d22a3-a5ba-4dee-ba24-01a141260585": {
       "id": "d10d22a3-a5ba-4dee-ba24-01a141260585",
@@ -249895,9 +249908,9 @@
       ],
       "first_seen": "2026-10-16",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 61,
       "precio_history": [
         {
           "date": "2026-10-16",
@@ -249908,7 +249921,8 @@
       "m2_terreno": 2001.93,
       "m2_construccion": null,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "51ff6f1e-1eaf-47da-a61d-01a1421b8907": {
       "id": "51ff6f1e-1eaf-47da-a61d-01a1421b8907",
@@ -251131,12 +251145,12 @@
       "tipo": "Bodega",
       "operacion": "Renta",
       "op_key": "renta",
-      "precio": "15,500 MXN Renta",
-      "precio_num": 15500.0,
+      "precio": "16,500 MXN Renta",
+      "precio_num": 16500.0,
       "superficie": "196 m²",
       "area_num": 196.0,
-      "precio_m2": "$79.1/m²",
-      "pm2_num": 79.08,
+      "precio_m2": "$84.2/m²",
+      "pm2_num": 84.18,
       "ubicacion": "Nueva Laguna Norte, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -265353,16 +265367,17 @@
       ],
       "first_seen": "2026-11-20",
       "last_seen": "2026-12-16",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-16",
+      "days_listed": 26,
       "precio_history": [
         {
           "date": "2026-11-20",
           "precio_num": 13000.0,
           "precio": "13,000 MXN Renta"
         }
-      ]
+      ],
+      "delisted_reason": "sold"
     },
     "16ff9e67-23cf-4f62-8b9b-01a1fa1f184d": {
       "id": "16ff9e67-23cf-4f62-8b9b-01a1fa1f184d",
@@ -266749,7 +266764,7 @@
     "13bd777c-18cb-41b1-9f94-01a20a215de6": {
       "id": "13bd777c-18cb-41b1-9f94-01a20a215de6",
       "code": "NN-HIX212",
-      "title": "Local en renta en Torreón",
+      "title": "Local en Venta y renta, Av. Morelos, Torreon Centro, Torreón COAH",
       "categoria": "Comercial",
       "tipo": "Local",
       "operacion": "Venta y Renta",
@@ -271408,16 +271423,16 @@
       "tipo": "Local",
       "operacion": "Renta",
       "op_key": "renta",
-      "precio": "22,000 MXN Renta",
-      "precio_num": 22000.0,
+      "precio": "18,000 MXN Renta",
+      "precio_num": 18000.0,
       "superficie": "103 m²",
       "area_num": 103.0,
       "m2_terreno": 103,
       "m2_construccion": 103,
       "banos": 1,
       "estacionamientos": null,
-      "precio_m2": "$213.6/m²",
-      "pm2_num": 213.59,
+      "precio_m2": "$174.8/m²",
+      "pm2_num": 174.76,
       "ubicacion": "Division del Norte, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -271440,6 +271455,11 @@
           "date": "2026-12-03",
           "precio_num": 22000.0,
           "precio": "22,000 MXN Renta"
+        },
+        {
+          "date": "2026-12-16",
+          "precio_num": 18000.0,
+          "precio": "18,000 MXN Renta"
         }
       ]
     },
@@ -277957,6 +277977,985 @@
           "date": "2026-12-16",
           "precio_num": 48000.0,
           "precio": "48,000 MXN Renta"
+        }
+      ]
+    },
+    "538394e8-d930-4c1f-b76b-01a280a02356": {
+      "id": "538394e8-d930-4c1f-b76b-01a280a02356",
+      "code": "NN-HKH713",
+      "title": "Terreno en Venta en Plan de San Luis, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "35,353,650 MXN Venta",
+      "precio_num": 35353650.0,
+      "superficie": "13,341 m²",
+      "area_num": 13341.0,
+      "m2_terreno": 13341,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$2,650/m²",
+      "pm2_num": 2650.0,
+      "ubicacion": "Plan de San Luis, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "GRACE BRECEDA REAL ESTATE",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/538394e8-d930-4c1f-b76b-01a280a02356",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216145148-87228b7db4db4f4bb7c7619a89627dees.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 35353650.0,
+          "precio": "35,353,650 MXN Venta"
+        }
+      ]
+    },
+    "cb282144-a690-48c8-9903-01a280a10551": {
+      "id": "cb282144-a690-48c8-9903-01a280a10551",
+      "code": "NN-HKH716",
+      "title": "Terreno en Venta en Campiñas de Iberia, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "9,075,300 MXN Venta",
+      "precio_num": 9075300.0,
+      "superficie": "1,396.2 m²",
+      "area_num": 1396.2,
+      "m2_terreno": 1396.2,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$6,500/m²",
+      "pm2_num": 6500.0,
+      "ubicacion": "Campiñas de Iberia, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "GRACE BRECEDA REAL ESTATE",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/cb282144-a690-48c8-9903-01a280a10551",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216145246-d0af7867122c4f5891c6cfbcd8fcba8cs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216145246-774ebbb630954a6daadd6d9c4ce5faccs.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 9075300.0,
+          "precio": "9,075,300 MXN Venta"
+        }
+      ]
+    },
+    "5ce1c7d7-5a58-468a-b414-01a27fe24e93": {
+      "id": "5ce1c7d7-5a58-468a-b414-01a27fe24e93",
+      "code": "NN-HKH548",
+      "title": "Oficina en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "12,000 MXN Renta",
+      "precio_num": 12000.0,
+      "superficie": "68 m²",
+      "area_num": 68.0,
+      "m2_terreno": null,
+      "m2_construccion": 68,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$176.5/m²",
+      "pm2_num": 176.47,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Kali Bienes Raíces",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/5ce1c7d7-5a58-468a-b414-01a27fe24e93",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216112535-8057dccd6e8a484bb5ea7c382f7f8415s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216112532-59a955197c2e48b49b4ee91f61dcea92s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216112537-421f4157b70a41458f6056f5ada4ebd9s.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 12000.0,
+          "precio": "12,000 MXN Renta"
+        }
+      ]
+    },
+    "641a4560-d71e-4f40-98bc-01a28091b64c": {
+      "id": "641a4560-d71e-4f40-98bc-01a28091b64c",
+      "code": "NN-HKH703",
+      "title": "LOCAL COMERCIAL EN COLONIA ESTRELLA",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "25,000 MXN Renta",
+      "precio_num": 25000.0,
+      "superficie": "200 m²",
+      "area_num": 200.0,
+      "m2_terreno": 200,
+      "m2_construccion": 200,
+      "banos": 2,
+      "estacionamientos": null,
+      "precio_m2": "$125.0/m²",
+      "pm2_num": 125.0,
+      "ubicacion": "Estrella, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "San Angel Asesores Inmobiliarios S.C",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/641a4560-d71e-4f40-98bc-01a28091b64c",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216150147-5af6b864a9c84045928604a6777346fbs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216151128-a410129ea0fb4e578009a9cfa8990027s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216151136-35fee01a24a94bf093cbd9f03ada5589s.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 25000.0,
+          "precio": "25,000 MXN Renta"
+        }
+      ]
+    },
+    "a0b27097-d8e7-441d-a999-01a2813c3d78": {
+      "id": "a0b27097-d8e7-441d-a999-01a2813c3d78",
+      "code": "NN-HKH826",
+      "title": "Terreno en Venta en Nuevo Mieleras (La Tres), Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "10,200,000 MXN Venta",
+      "precio_num": 10200000.0,
+      "superficie": "22,580 m²",
+      "area_num": 22580.0,
+      "m2_terreno": 22580,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$451.7/m²",
+      "pm2_num": 451.73,
+      "ubicacion": "Nuevo Mieleras (La Tres), Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Gerardo Martínez Guerra",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/a0b27097-d8e7-441d-a999-01a2813c3d78",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216174315-55f2eef5067c492cb78c051f5dd72c27s.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 10200000.0,
+          "precio": "10,200,000 MXN Venta"
+        }
+      ]
+    },
+    "d7cf703b-eb66-4810-acec-01a28156cacd": {
+      "id": "d7cf703b-eb66-4810-acec-01a28156cacd",
+      "code": "NN-HKH866",
+      "title": "Oficina en Renta en Residencial los Fresnos, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "120,000 MXN Renta",
+      "precio_num": 120000.0,
+      "superficie": "600 m²",
+      "area_num": 600.0,
+      "m2_terreno": null,
+      "m2_construccion": 600,
+      "banos": 10,
+      "estacionamientos": 15,
+      "precio_m2": "$200.0/m²",
+      "pm2_num": 200.0,
+      "ubicacion": "Residencial los Fresnos, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Kali Bienes Raíces",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/d7cf703b-eb66-4810-acec-01a28156cacd",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216181349-24c2432162524877870ff580f17d4921s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216181352-11f74a0a2e204e439d5bc6e9d4fcdbfcs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216181350-9ddf81c405a549368c785bf95555ea9fs.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 120000.0,
+          "precio": "120,000 MXN Renta"
+        }
+      ]
+    },
+    "9e2469a1-ddbc-4a06-bcdb-01a280a0c3f6": {
+      "id": "9e2469a1-ddbc-4a06-bcdb-01a280a0c3f6",
+      "code": "NN-HKH715",
+      "title": "Terreno en Venta en El Pacifico, Torreón, Coahuila de Zaragoza",
+      "categoria": "Industrial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "24,225,000 MXN Venta",
+      "precio_num": 24225000.0,
+      "superficie": "48,450 m²",
+      "area_num": 48450.0,
+      "m2_terreno": 48450,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$500.0/m²",
+      "pm2_num": 500.0,
+      "ubicacion": "El Pacifico, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "GRACE BRECEDA REAL ESTATE",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/9e2469a1-ddbc-4a06-bcdb-01a280a0c3f6",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216145229-99c1cda6e310410d9be445dc60bfd076s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216145229-a8c099039de64967b91c8d4f12f6382es.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 24225000.0,
+          "precio": "24,225,000 MXN Venta"
+        }
+      ]
+    },
+    "fbe24105-2f9c-4403-8725-01a2809fcd77": {
+      "id": "fbe24105-2f9c-4403-8725-01a2809fcd77",
+      "code": "NN-HKH711",
+      "title": "Terreno Industrial- Comercial en Venta en Carretera Antigua a San Pedro, Torreón Coahuila.",
+      "categoria": "Industrial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "52,500,000 MXN Venta",
+      "precio_num": 52500000.0,
+      "superficie": "15,000 m²",
+      "area_num": 15000.0,
+      "m2_terreno": 15000,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$3,500/m²",
+      "pm2_num": 3500.0,
+      "ubicacion": "Ejido Ana, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "GRACE BRECEDA REAL ESTATE",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/fbe24105-2f9c-4403-8725-01a2809fcd77",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216145126-328b05cb83cf416eaf9e1a53a2d1ae89s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216145126-76b212d22a5146048168d298dea92d25s.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 52500000.0,
+          "precio": "52,500,000 MXN Venta"
+        }
+      ]
+    },
+    "fb7718b2-b9c4-4b96-9ec8-01a281489af3": {
+      "id": "fb7718b2-b9c4-4b96-9ec8-01a281489af3",
+      "code": "NN-HKH848",
+      "title": "Terrenos Industriales en Venta | Parque Industrial San Francisco | Desde 1,003.03m² | $4,300/m",
+      "categoria": "Industrial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "4,313,029 MXN Venta",
+      "precio_num": 4313029.0,
+      "superficie": "1,003.03 m²",
+      "area_num": 1003.03,
+      "m2_terreno": 1003.03,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$4,300/m²",
+      "pm2_num": 4300.0,
+      "ubicacion": "Ejido Ana, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "ROMLO",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/fb7718b2-b9c4-4b96-9ec8-01a281489af3",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175548-75c2e638317142fbb3cb642fab6d0872s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175549-7defaf0d19a84d07a43c105f5fcc1040s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175549-8d443399a8254853bad14345ba20f8e2s.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 4313029.0,
+          "precio": "4,313,029 MXN Venta"
+        }
+      ]
+    },
+    "6d25b296-18b4-4ee5-96b0-01a2814869cc": {
+      "id": "6d25b296-18b4-4ee5-96b0-01a2814869cc",
+      "code": "NN-HKH847",
+      "title": "Terrenos Industriales en Venta | Parque Industrial San Francisco | Desde 1,005.18 m² | $4,300/m",
+      "categoria": "Industrial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "4,322,274 MXN Venta",
+      "precio_num": 4322274.0,
+      "superficie": "1,005.18 m²",
+      "area_num": 1005.18,
+      "m2_terreno": 1005.18,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$4,300/m²",
+      "pm2_num": 4300.0,
+      "ubicacion": "Ejido Ana, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "ROMLO",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/6d25b296-18b4-4ee5-96b0-01a2814869cc",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175536-36528bcbe8964c189a8a0c6db8a6090fs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175536-36d19381f18d49c697b3489e0af89304s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175536-a4974b20501c4d569ba4c2e6c78d8643s.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 4322274.0,
+          "precio": "4,322,274 MXN Venta"
+        }
+      ]
+    },
+    "e0e11735-4146-427b-832e-01a28149555b": {
+      "id": "e0e11735-4146-427b-832e-01a28149555b",
+      "code": "NN-HKH849",
+      "title": "Terrenos Industriales en Venta | Parque Industrial San Francisco",
+      "categoria": "Industrial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "6,208,160 MXN Venta",
+      "precio_num": 6208160.0,
+      "superficie": "1,773.76 m²",
+      "area_num": 1773.76,
+      "m2_terreno": 1773.76,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$3,500/m²",
+      "pm2_num": 3500.0,
+      "ubicacion": "Ejido Ana, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "ROMLO",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/e0e11735-4146-427b-832e-01a28149555b",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175636-031b9dba3d8443d7904f3fcf787093f6s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175636-9e4f6f91f40045928a35f38c699f040as.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175637-5c224ffe21cb4908b9a525abd487d19cs.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 6208160.0,
+          "precio": "6,208,160 MXN Venta"
+        }
+      ]
+    },
+    "6af9481d-e507-4606-9c61-01a281497b9d": {
+      "id": "6af9481d-e507-4606-9c61-01a281497b9d",
+      "code": "NN-HKH850",
+      "title": "Terrenos Industriales en Venta | Parque Industrial San Francisco",
+      "categoria": "Industrial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "7,006,755 MXN Venta",
+      "precio_num": 7006755.0,
+      "superficie": "2,001.93 m²",
+      "area_num": 2001.93,
+      "m2_terreno": 2001.93,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$3,500/m²",
+      "pm2_num": 3500.0,
+      "ubicacion": "Ejido Ana, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "ROMLO",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/6af9481d-e507-4606-9c61-01a281497b9d",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175646-60157256779d40d78d6bed65ac847b33s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175646-5b69e1e4a46e4c2db0004e078378d8bds.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175646-7e6ba76a995e4a99a4b6299ccf1bac90s.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 7006755.0,
+          "precio": "7,006,755 MXN Venta"
+        }
+      ]
+    },
+    "9b53ca9d-f345-43bc-bca9-01a28149a07d": {
+      "id": "9b53ca9d-f345-43bc-bca9-01a28149a07d",
+      "code": "NN-HKH851",
+      "title": "Terrenos Industriales en Venta | Parque Industrial San Francisco",
+      "categoria": "Industrial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "6,208,160 MXN Venta",
+      "precio_num": 6208160.0,
+      "superficie": "1,773.76 m²",
+      "area_num": 1773.76,
+      "m2_terreno": 1773.76,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$3,500/m²",
+      "pm2_num": 3500.0,
+      "ubicacion": "Ejido Ana, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "ROMLO",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/9b53ca9d-f345-43bc-bca9-01a28149a07d",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175655-f269858fdd9a408bbf0e397ec72cac7es.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175656-4f83fe7c21e740b6930f532d3405a3f2s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175656-a6366d59857041e4bcfe6fa78df5ae8fs.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 6208160.0,
+          "precio": "6,208,160 MXN Venta"
+        }
+      ]
+    },
+    "ae7435bc-e5d1-4780-93ab-018b2687af0f": {
+      "id": "ae7435bc-e5d1-4780-93ab-018b2687af0f",
+      "code": "MX20-JP6403",
+      "title": "Oficina en Renta en Parque Industrial Carlos A Herrera Araluce, Gómez Palacio, Durango",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "4,200 MXN Renta",
+      "precio_num": 4200.0,
+      "superficie": "65 m²",
+      "area_num": 65.0,
+      "m2_terreno": 65,
+      "m2_construccion": 65,
+      "banos": 1,
+      "estacionamientos": null,
+      "precio_m2": "$64.6/m²",
+      "pm2_num": 64.62,
+      "ubicacion": "Parque Industrial Carlos A Herrera Araluce, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "Noher Solución Inmobiliaria",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/ae7435bc-e5d1-4780-93ab-018b2687af0f",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/201211004322-b0e8e501210344d99a2112cc6bce7947.jpg",
+        "https://s3.amazonaws.com/nocnok-img/201211004908-c495e7487ce642008fc106c4871fa7e1.jpg",
+        "https://s3.amazonaws.com/nocnok-img/201211004917-51109546851a4e9eaf27f1ade9193a0d.jpg"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 4200.0,
+          "precio": "4,200 MXN Renta"
+        }
+      ]
+    },
+    "d9573603-8a56-4c65-8f1c-018b24cceed5": {
+      "id": "d9573603-8a56-4c65-8f1c-018b24cceed5",
+      "code": "MX18-FO8538",
+      "title": "Bodega en Renta en Parque Industrial Carlos A Herrera Araluce, Gómez Palacio, Durango",
+      "categoria": "Industrial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "240,000 MXN Renta",
+      "precio_num": 240000.0,
+      "superficie": "2,200 m²",
+      "area_num": 2200.0,
+      "m2_terreno": 3200,
+      "m2_construccion": 2200,
+      "banos": 3,
+      "estacionamientos": null,
+      "precio_m2": "$109.1/m²",
+      "pm2_num": 109.09,
+      "ubicacion": "Parque Industrial Carlos A Herrera Araluce, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "ANA TINOCO BIENES RAICES",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/d9573603-8a56-4c65-8f1c-018b24cceed5",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/181219144428-604c7cb99d1444d1b48cb5ae3574372f.jpg",
+        "https://s3.amazonaws.com/nocnok-img/181219144432-4460ad9c71124eff8fbe33a4afcd1427.jpg",
+        "https://s3.amazonaws.com/nocnok-img/181219144344-84686e110af649d4b201e9daab4b6608.jpg"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 240000.0,
+          "precio": "240,000 MXN Renta"
+        }
+      ]
+    },
+    "6b9cf98b-2371-4480-9c0e-01a280a13e91": {
+      "id": "6b9cf98b-2371-4480-9c0e-01a280a13e91",
+      "code": "NN-HKH717",
+      "title": "Terreno Industrial en Venta en Gómez Palacio, Durango.",
+      "categoria": "Industrial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "7,600,000 MXN Venta",
+      "precio_num": 7600000.0,
+      "superficie": "4,000 m²",
+      "area_num": 4000.0,
+      "m2_terreno": 4000,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$1,900/m²",
+      "pm2_num": 1900.0,
+      "ubicacion": "El Vergel, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "GRACE BRECEDA REAL ESTATE",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/6b9cf98b-2371-4480-9c0e-01a280a13e91",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216145300-29cb277039354dfda3eb4b1092ebadd0s.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 7600000.0,
+          "precio": "7,600,000 MXN Venta"
+        }
+      ]
+    },
+    "98d1a4e6-6948-490d-83e1-01a2812f2252": {
+      "id": "98d1a4e6-6948-490d-83e1-01a2812f2252",
+      "code": "NN-HKH802",
+      "title": "Bodega Industrial en Renta | Ideal para CEDIS, Logística, Almacenaje y Distribución",
+      "categoria": "Industrial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "225,000 MXN Renta",
+      "precio_num": 225000.0,
+      "superficie": "3,200 m²",
+      "area_num": 3200.0,
+      "m2_terreno": 4000,
+      "m2_construccion": 3200,
+      "banos": 4,
+      "estacionamientos": null,
+      "precio_m2": "$70.3/m²",
+      "pm2_num": 70.31,
+      "ubicacion": "Santa Teresa, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "ROMLO",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/98d1a4e6-6948-490d-83e1-01a2812f2252",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216172759-251c1e01e5a146dab8cdf2be3a807f16s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216172759-356e76c36f6e4241a261ff4c9673417cs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216172800-dc7d33b18c1745ac86a36fd470ceda2cs.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 225000.0,
+          "precio": "225,000 MXN Renta"
+        }
+      ]
+    },
+    "42e19042-321f-457b-a3da-01a28130c1c4": {
+      "id": "42e19042-321f-457b-a3da-01a28130c1c4",
+      "code": "NN-HKH807",
+      "title": "Bodega Industrial Nueva en Renta - Carretera Torreón–Gómez Palacio (Carretera Federal 40)",
+      "categoria": "Industrial",
+      "tipo": "Nave",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "116,875 MXN Renta",
+      "precio_num": 116875.0,
+      "superficie": "1,375 m²",
+      "area_num": 1375.0,
+      "m2_terreno": 1789,
+      "m2_construccion": 1375,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$85.0/m²",
+      "pm2_num": 85.0,
+      "ubicacion": "Jabonoso, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "ROMLO",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/42e19042-321f-457b-a3da-01a28130c1c4",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216172945-532cff9c1a9145488d0e1e1666a7e83as.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216172946-3fd4eee2d6d949a4b7c1499c3d281be0s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216172946-3d69d907aea74bf6ad06f09a509a61dds.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 116875.0,
+          "precio": "116,875 MXN Renta"
+        }
+      ]
+    },
+    "ec787179-98df-4bc6-a159-01a28130d8ab": {
+      "id": "ec787179-98df-4bc6-a159-01a28130d8ab",
+      "code": "NN-HKH808",
+      "title": "Bodega Industrial Nueva en Renta | Excelente Ubicación en Gómez Palacio, Dgo.",
+      "categoria": "Industrial",
+      "tipo": "Nave",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "127,500 MXN Renta",
+      "precio_num": 127500.0,
+      "superficie": "1,500 m²",
+      "area_num": 1500.0,
+      "m2_terreno": 1912,
+      "m2_construccion": 1500,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$85.0/m²",
+      "pm2_num": 85.0,
+      "ubicacion": "Jabonoso, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "ROMLO",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/ec787179-98df-4bc6-a159-01a28130d8ab",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216172951-298dbfa2ed3048cdb0d7e283fea754ccs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216172951-8503defeadf7491b8c6950e2a91bd72fs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216172952-1c79d337e4244c7a86619c92d0c3ba47s.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 127500.0,
+          "precio": "127,500 MXN Renta"
+        }
+      ]
+    },
+    "da79c6c0-fc33-4ca5-a730-01a28130f529": {
+      "id": "da79c6c0-fc33-4ca5-a730-01a28130f529",
+      "code": "NN-HKH811",
+      "title": "Nave Industrial AAA en Renta | Corredor Industrial Gómez Palacio",
+      "categoria": "Industrial",
+      "tipo": "Nave",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "255,000 MXN Renta",
+      "precio_num": 255000.0,
+      "superficie": "3,000 m²",
+      "area_num": 3000.0,
+      "m2_terreno": 3693,
+      "m2_construccion": 3000,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$85.0/m²",
+      "pm2_num": 85.0,
+      "ubicacion": "Jabonoso, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "ROMLO",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/da79c6c0-fc33-4ca5-a730-01a28130f529",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216172959-9cc7ba4d4bf8465ba16a1f8880cfc05bs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216172959-e92ba3e5691e430f8b8c9fb62c40229cs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216172959-91c9399505db47f6a66f40776d9e9502s.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 255000.0,
+          "precio": "255,000 MXN Renta"
+        }
+      ]
+    },
+    "07abc825-870c-45c6-b24b-01a28138fbc1": {
+      "id": "07abc825-870c-45c6-b24b-01a28138fbc1",
+      "code": "NN-HKH819",
+      "title": "Bodega Industrial en Gómez Palacio en Renta",
+      "categoria": "Industrial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "175,000 MXN Renta",
+      "precio_num": 175000.0,
+      "superficie": "3,030 m²",
+      "area_num": 3030.0,
+      "m2_terreno": 4340,
+      "m2_construccion": 3030,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$57.8/m²",
+      "pm2_num": 57.76,
+      "ubicacion": "Parque Industrial Carlos A Herrera Araluce, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "ROMLO",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/07abc825-870c-45c6-b24b-01a28138fbc1",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216173845-fd4018964cbd4c52b6fa9b82e04ce4b1s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216173845-c8d97843d8614eb8bf384a357db6a0a4s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216173845-a5e4530fad9f4a7996ba6fbdc544e801s.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 175000.0,
+          "precio": "175,000 MXN Renta"
+        }
+      ]
+    },
+    "f849bbfb-00c8-4577-b76e-01a280a057c9": {
+      "id": "f849bbfb-00c8-4577-b76e-01a280a057c9",
+      "code": "NN-HKH714",
+      "title": "Terreno en Venta en Andalucía, Matamoros, Coahuila de Zaragoza",
+      "categoria": "Industrial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "11,827,385 MXN Venta",
+      "precio_num": 11827385.0,
+      "superficie": "33,792 m²",
+      "area_num": 33792.0,
+      "m2_terreno": 33792,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$350.0/m²",
+      "pm2_num": 350.01,
+      "ubicacion": "Andalucía, Matamoros, Coahuila de Zaragoza",
+      "municipio": "Matamoros",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "GRACE BRECEDA REAL ESTATE",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/f849bbfb-00c8-4577-b76e-01a280a057c9",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216145201-c8dab675da0941b98a9ce6751c272b3as.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216145201-63dc87aab0df4f73a278aac4414d2e67s.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 11827385.0,
+          "precio": "11,827,385 MXN Venta"
+        }
+      ]
+    },
+    "4318f431-a18c-4e5f-b03a-01a281483595": {
+      "id": "4318f431-a18c-4e5f-b03a-01a281483595",
+      "code": "NN-HKH846",
+      "title": "Bodega en Venta | Amplia Área de Maniobras | Excelente Ubicación",
+      "categoria": "Industrial",
+      "tipo": "Bodega",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "4,000,000 MXN Venta",
+      "precio_num": 4000000.0,
+      "superficie": "392 m²",
+      "area_num": 392.0,
+      "m2_terreno": 571,
+      "m2_construccion": 392,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$10,204/m²",
+      "pm2_num": 10204.08,
+      "ubicacion": "El Cambio, Matamoros, Coahuila de Zaragoza",
+      "municipio": "Matamoros",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "ROMLO",
+      "fecha_publicacion": "2026-12-16",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/4318f431-a18c-4e5f-b03a-01a281483595",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175522-62c0b1ee987f4c7785b858375bd4ee07s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175523-ea11224e843e4e4eb7af0e9f35f2d365s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261216175523-b9c14cf2c4dd4b748c14b5d85dcd0d7es.webp"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-16",
+          "precio_num": 4000000.0,
+          "precio": "4,000,000 MXN Venta"
         }
       ]
     }
