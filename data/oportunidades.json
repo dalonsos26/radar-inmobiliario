@@ -1,6 +1,94 @@
 {
   "delisted": [
     {
+      "id": "cb129931-5025-4246-9715-01a1b24a113f",
+      "code": "NN-HIF324",
+      "title": "Local en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "110,000 MXN Renta",
+      "precio_num": 110000.0,
+      "superficie": "633 m²",
+      "area_num": 633.0,
+      "precio_m2": "$173.8/m²",
+      "pm2_num": 173.78,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Kali Bienes Raíces",
+      "fecha_publicacion": "2026-11-06",
+      "days_on_market": 41,
+      "link": "https://app.nocnok.com/crm/154940/properties/cb129931-5025-4246-9715-01a1b24a113f",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261106131641-5014f9b2c63441a498bf7f37a6c6c79bs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261106131641-669a4c237f16445bba47a27393720ac1s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261106131642-4a4adb5dcdba4c44bb48dfe753481a9bs.webp"
+      ],
+      "first_seen": "2026-11-06",
+      "last_seen": "2026-12-17",
+      "status": "delisted",
+      "delisted_at": "2026-12-17",
+      "days_listed": 41,
+      "precio_history": [
+        {
+          "date": "2026-11-06",
+          "precio_num": 110000.0,
+          "precio": "110,000 MXN Renta"
+        }
+      ],
+      "m2_terreno": null,
+      "m2_construccion": 633,
+      "banos": 3,
+      "estacionamientos": null,
+      "delisted_reason": "sold"
+    },
+    {
+      "id": "4bc2a2c3-ea71-4019-a263-01a237ca8e84",
+      "code": "NN-HJP593",
+      "title": "Renta de Bodega Comercial en Torreón, Nueva Laguna Norte",
+      "categoria": "Comercial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "13,000 MXN Renta",
+      "precio_num": 13000.0,
+      "superficie": "105 m²",
+      "area_num": 105.0,
+      "m2_terreno": 105,
+      "m2_construccion": 105,
+      "banos": 1,
+      "estacionamientos": 3,
+      "precio_m2": "$123.8/m²",
+      "pm2_num": 123.81,
+      "ubicacion": "Nueva Laguna Norte, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "ARA INMOBILIARIA",
+      "fecha_publicacion": "2026-12-02",
+      "days_on_market": 15,
+      "link": "https://app.nocnok.com/crm/154940/properties/4bc2a2c3-ea71-4019-a263-01a237ca8e84",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261202112607-d9693a18062547758e63591c464e5a75s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261202112607-3b0a16139e1a4b17a77592151524936as.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261202112607-59ade30d17a046f985b1ad016d788e10s.webp"
+      ],
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-17",
+      "status": "delisted",
+      "delisted_at": "2026-12-17",
+      "days_listed": 14,
+      "precio_history": [
+        {
+          "date": "2026-12-03",
+          "precio_num": 13000.0,
+          "precio": "13,000 MXN Renta"
+        }
+      ],
+      "delisted_reason": "sold"
+    },
+    {
       "id": "0f2acab3-b162-48eb-a536-01994032d49d",
       "code": "NN-SW1000350",
       "title": "CONSULTORIO / OFICINA EN RENTA ZONA NORTE TORREON COAH.",
@@ -35503,46 +35591,6 @@
           "date": "2026-06-01",
           "precio_num": 21000.0,
           "precio": "21,000 MXN Renta"
-        }
-      ],
-      "delisted_reason": "sold"
-    },
-    {
-      "id": "7558b95b-c9ce-4f6a-8922-019f2006d9a7",
-      "code": "NN-HBA268",
-      "title": "Bodega en Renta en Lagos, Torreón, Coahuila de Zaragoza",
-      "categoria": "Comercial",
-      "tipo": "Bodega",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "20,500 MXN Renta",
-      "precio_num": 20500.0,
-      "superficie": "300 m²",
-      "area_num": 300.0,
-      "precio_m2": "$68.3/m²",
-      "pm2_num": 68.33,
-      "ubicacion": "Lagos, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "RE/MAX LAGUNA",
-      "fecha_publicacion": "2026-07-01",
-      "days_on_market": 63,
-      "link": "https://app.nocnok.com/crm/154940/properties/7558b95b-c9ce-4f6a-8922-019f2006d9a7",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-260701174747-677f35a00a9d4999ad74f6c7bb6d731es.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260701174748-cbd0d4319c564baaa084e992a570cc55s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-260701174747-7e8a41b0f3a44b05a1009aeb16aee9cbs.webp"
-      ],
-      "first_seen": "2026-07-02",
-      "last_seen": "2026-09-02",
-      "status": "delisted",
-      "delisted_at": "2026-09-03",
-      "days_listed": 63,
-      "precio_history": [
-        {
-          "date": "2026-07-02",
-          "precio_num": 20500.0,
-          "precio": "20,500 MXN Renta"
         }
       ],
       "delisted_reason": "sold"

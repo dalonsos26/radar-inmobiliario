@@ -8054,31 +8054,31 @@
     },
     "2026-W51": {
       "week": "2026-W51",
-      "total": 36,
+      "total": 42,
       "cities": {
         "Torreón": {
-          "total": 26,
+          "total": 30,
           "tipos_m2": {
             "Bodega": {
-              "sum": 321.43832781456956,
-              "count": 4
+              "sum": 477.2858072384379,
+              "count": 6
             },
             "Oficina": {
               "sum": 872.4312485795161,
               "count": 5
             },
             "Local": {
-              "sum": 18312.737213287022,
-              "count": 6
+              "sum": 31949.10084965066,
+              "count": 7
             },
             "Terreno": {
-              "sum": 32731.727192205493,
-              "count": 11
+              "sum": 34431.72719220549,
+              "count": 12
             }
           }
         },
         "Gómez Palacio": {
-          "total": 8,
+          "total": 9,
           "tipos_m2": {
             "Oficina": {
               "sum": 64.61538461538461,
@@ -8093,17 +8093,17 @@
               "count": 1
             },
             "Nave": {
-              "sum": 255.0,
-              "count": 3
+              "sum": 7451.315486470927,
+              "count": 4
             }
           }
         },
         "Matamoros": {
-          "total": 2,
+          "total": 3,
           "tipos_m2": {
             "Terreno": {
-              "sum": 350.0054746685606,
-              "count": 1
+              "sum": 10350.00547466856,
+              "count": 2
             },
             "Bodega": {
               "sum": 10204.081632653062,

@@ -145336,18 +145336,18 @@
       "tipo": "Bodega",
       "operacion": "Renta",
       "op_key": "renta",
-      "precio": "20,500 MXN Renta",
-      "precio_num": 20500.0,
+      "precio": "20,900 MXN Renta",
+      "precio_num": 20900.0,
       "superficie": "300 m²",
       "area_num": 300.0,
-      "precio_m2": "$68.3/m²",
-      "pm2_num": 68.33,
+      "precio_m2": "$65.3/m²",
+      "pm2_num": 65.31,
       "ubicacion": "Lagos, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
       "broker": "RE/MAX LAGUNA",
       "fecha_publicacion": "2026-07-01",
-      "days_on_market": 63,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/7558b95b-c9ce-4f6a-8922-019f2006d9a7",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260701174747-677f35a00a9d4999ad74f6c7bb6d731es.webp",
@@ -145355,9 +145355,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260701174747-7e8a41b0f3a44b05a1009aeb16aee9cbs.webp"
       ],
       "first_seen": "2026-07-02",
-      "last_seen": "2026-09-02",
-      "status": "delisted",
-      "delisted_at": "2026-09-03",
+      "last_seen": "2026-12-17",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 63,
       "precio_history": [
         {
@@ -145366,7 +145366,11 @@
           "precio": "20,500 MXN Renta"
         }
       ],
-      "delisted_reason": "sold"
+      "delisted_reason": null,
+      "m2_terreno": 320,
+      "m2_construccion": 320,
+      "banos": 1,
+      "estacionamientos": null
     },
     "734f0004-ac3f-45f5-b2ca-019f20fe5999": {
       "id": "734f0004-ac3f-45f5-b2ca-019f20fe5999",
@@ -188616,12 +188620,12 @@
       "tipo": "Consultorio",
       "operacion": "Venta",
       "op_key": "venta",
-      "precio": "1,300,000 MXN Venta",
-      "precio_num": 1300000.0,
+      "precio": "1,380,000 MXN Venta",
+      "precio_num": 1380000.0,
       "superficie": "26 m²",
       "area_num": 26.0,
-      "precio_m2": "$50,000/m²",
-      "pm2_num": 50000.0,
+      "precio_m2": "$53,077/m²",
+      "pm2_num": 53076.92,
       "ubicacion": "Santa Bárbara, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -257614,9 +257618,9 @@
       ],
       "first_seen": "2026-11-06",
       "last_seen": "2026-12-17",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-17",
+      "days_listed": 41,
       "precio_history": [
         {
           "date": "2026-11-06",
@@ -257627,7 +257631,8 @@
       "m2_terreno": null,
       "m2_construccion": 633,
       "banos": 3,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "042a5c33-e3ad-4745-9f34-01a1b267b1e0": {
       "id": "042a5c33-e3ad-4745-9f34-01a1b267b1e0",
@@ -271318,16 +271323,17 @@
       ],
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-17",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-17",
+      "days_listed": 14,
       "precio_history": [
         {
           "date": "2026-12-03",
           "precio_num": 13000.0,
           "precio": "13,000 MXN Renta"
         }
-      ]
+      ],
+      "delisted_reason": "sold"
     },
     "c963e401-546f-4eba-97ad-01a2382c0a77": {
       "id": "c963e401-546f-4eba-97ad-01a2382c0a77",
@@ -277945,11 +277951,11 @@
       "tipo": "Terreno",
       "operacion": "Renta",
       "op_key": "renta",
-      "precio": "48,000 MXN Renta",
-      "precio_num": 48000.0,
+      "precio": "96,000 MXN Renta",
+      "precio_num": 96000.0,
       "superficie": "1,600 m²",
       "area_num": 1600.0,
-      "m2_terreno": 1600,
+      "m2_terreno": 3200,
       "m2_construccion": null,
       "banos": null,
       "estacionamientos": null,
@@ -279042,6 +279048,221 @@
           "date": "2026-12-17",
           "precio_num": 25000.0,
           "precio": "25,000 MXN Renta"
+        }
+      ]
+    },
+    "29a3a253-3b46-4e4a-8975-01a285877121": {
+      "id": "29a3a253-3b46-4e4a-8975-01a285877121",
+      "code": "NN-HKI275",
+      "title": "TERRENO EN VENTA , Ejido La Concha , Torreón Coahuila de Zaragoza.",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "2,363,000 MXN Venta",
+      "precio_num": 2363000.0,
+      "superficie": "1,390 m²",
+      "area_num": 1390.0,
+      "m2_terreno": 1390,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$1,700/m²",
+      "pm2_num": 1700.0,
+      "ubicacion": "La Concha, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Andrea Landeros",
+      "fecha_publicacion": "2026-12-17",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/29a3a253-3b46-4e4a-8975-01a285877121",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261217134434-771daf414d864031b81d356062e966eas.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261217134434-045161d3640c49a6b17daf165359f538s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261217134435-d176afafc01d4848acb5db828867df38s.webp"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-17",
+          "precio_num": 2363000.0,
+          "precio": "2,363,000 MXN Venta"
+        }
+      ]
+    },
+    "98108469-5e24-44fb-b308-01a286450f3c": {
+      "id": "98108469-5e24-44fb-b308-01a286450f3c",
+      "code": "NN-HKI480",
+      "title": "Local comercial",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Venta y Renta",
+      "op_key": "venta",
+      "precio": "3,000,000 MXN Venta | 20,000 MXN Renta",
+      "precio_num": 3000000.0,
+      "superficie": "220 m²",
+      "area_num": 220.0,
+      "m2_terreno": 240,
+      "m2_construccion": 220,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$13,636/m²",
+      "pm2_num": 13636.36,
+      "ubicacion": "Estrella, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Gaby Belmont Asesor inmobiliario",
+      "fecha_publicacion": "2026-12-17",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/98108469-5e24-44fb-b308-01a286450f3c",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261217171036-6e2db2c46c3e4862bf342c3a6b493b7cs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261217171035-48d86753e4db42b98bb55bdb39fb11e2s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261217171036-44146d3487b74cc4801a2734e04309ebs.webp"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-17",
+          "precio_num": 3000000.0,
+          "precio": "3,000,000 MXN Venta | 20,000 MXN Renta"
+        }
+      ]
+    },
+    "fb8dac28-b0bc-48b7-8521-01a28564701f": {
+      "id": "fb8dac28-b0bc-48b7-8521-01a28564701f",
+      "code": "NN-HKI246",
+      "title": "Bodega en Renta en Nueva California, Torreón, Coahuila de Zaragoza",
+      "categoria": "Industrial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "22,000 MXN Renta",
+      "precio_num": 22000.0,
+      "superficie": "243 m²",
+      "area_num": 243.0,
+      "m2_terreno": 243,
+      "m2_construccion": 243,
+      "banos": 2,
+      "estacionamientos": 4,
+      "precio_m2": "$90.5/m²",
+      "pm2_num": 90.53,
+      "ubicacion": "Nueva California, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Avante Bienes Raices",
+      "fecha_publicacion": "2026-12-17",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/fb8dac28-b0bc-48b7-8521-01a28564701f",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261217130441-198117d4bb874b3f8b01fc0467a3cf58s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261217130442-0c200b29e7614205812297254a631ed1s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261217130442-b04278ef860244ca95bc61686a5f7e9cs.webp"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-17",
+          "precio_num": 22000.0,
+          "precio": "22,000 MXN Renta"
+        }
+      ]
+    },
+    "85db7354-abf5-4531-9569-01a2862393da": {
+      "id": "85db7354-abf5-4531-9569-01a2862393da",
+      "code": "NN-HKI448",
+      "title": "Nave en Venta y Renta en Parque Industrial Carlos A Herrera Araluce, Gómez Palacio, Durango",
+      "categoria": "Industrial",
+      "tipo": "Nave",
+      "operacion": "Venta y Renta",
+      "op_key": "venta",
+      "precio": "25,000,000 MXN Venta | 170,000 MXN Renta",
+      "precio_num": 25000000.0,
+      "superficie": "3,474 m²",
+      "area_num": 3474.0,
+      "m2_terreno": 3240,
+      "m2_construccion": 3474,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$7,196/m²",
+      "pm2_num": 7196.32,
+      "ubicacion": "Parque Industrial Carlos A Herrera Araluce, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "Tokë Inmobiliaria",
+      "fecha_publicacion": "2026-12-17",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/85db7354-abf5-4531-9569-01a2862393da",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261217163800-a23d5f2470a44a6fbef4c86950ae1670s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261217163437-035f4e7bae9a4452bc3b8c5e1916ec14s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261217163446-c4149683edce4ca68c342fb3c7aa55b5s.webp"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-17",
+          "precio_num": 25000000.0,
+          "precio": "25,000,000 MXN Venta | 170,000 MXN Renta"
+        }
+      ]
+    },
+    "701a3623-ebc7-4a6d-8a68-01a2865779b9": {
+      "id": "701a3623-ebc7-4a6d-8a68-01a2865779b9",
+      "code": "NN-HKI504",
+      "title": "TERRENO / FINCA  Ejido El Olivo",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "12,500,000 MXN Venta",
+      "precio_num": 12500000.0,
+      "superficie": "1,250 m²",
+      "area_num": 1250.0,
+      "m2_terreno": 1250,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$10,000/m²",
+      "pm2_num": 10000.0,
+      "ubicacion": "El Olivo, Matamoros, Coahuila de Zaragoza",
+      "municipio": "Matamoros",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Mayela Macias",
+      "fecha_publicacion": "2026-12-17",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/701a3623-ebc7-4a6d-8a68-01a2865779b9",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261217173135-ac7e45c601c4403896b005867a547131s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261217173219-fb4baac02d6f482d861f6d7f936d741es.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261217173328-60307b470731440297ebe6acbd2629a3s.webp"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-17",
+          "precio_num": 12500000.0,
+          "precio": "12,500,000 MXN Venta"
         }
       ]
     }
