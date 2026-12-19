@@ -168461,12 +168461,12 @@
       "tipo": "Oficina",
       "operacion": "Renta",
       "op_key": "renta",
-      "precio": "12,500 MXN Renta",
-      "precio_num": 12500.0,
+      "precio": "11,000 MXN Renta",
+      "precio_num": 11000.0,
       "superficie": "150 m²",
       "area_num": 150.0,
-      "precio_m2": "$83.3/m²",
-      "pm2_num": 83.33,
+      "precio_m2": "$73.3/m²",
+      "pm2_num": 73.33,
       "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -168489,6 +168489,11 @@
           "date": "2026-08-04",
           "precio_num": 12500.0,
           "precio": "12,500 MXN Renta"
+        },
+        {
+          "date": "2026-12-18",
+          "precio_num": 11000.0,
+          "precio": "11,000 MXN Renta"
         }
       ],
       "m2_terreno": 150,
@@ -236070,12 +236075,12 @@
       "tipo": "Oficina",
       "operacion": "Renta",
       "op_key": "renta",
-      "precio": "17,000 MXN Renta",
-      "precio_num": 17000.0,
+      "precio": "15,000 MXN Renta",
+      "precio_num": 15000.0,
       "superficie": "120 m²",
       "area_num": 120.0,
-      "precio_m2": "$141.7/m²",
-      "pm2_num": 141.67,
+      "precio_m2": "$125.0/m²",
+      "pm2_num": 125.0,
       "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -236098,6 +236103,11 @@
           "date": "2026-09-10",
           "precio_num": 17000.0,
           "precio": "17,000 MXN Renta"
+        },
+        {
+          "date": "2026-12-18",
+          "precio_num": 15000.0,
+          "precio": "15,000 MXN Renta"
         }
       ],
       "m2_terreno": 120,
@@ -237250,9 +237260,9 @@
       ],
       "first_seen": "2026-09-11",
       "last_seen": "2026-12-18",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-18",
+      "days_listed": 98,
       "precio_history": [
         {
           "date": "2026-09-11",
@@ -237268,7 +237278,8 @@
       "m2_terreno": 380,
       "m2_construccion": 350,
       "banos": 2,
-      "estacionamientos": 1
+      "estacionamientos": 1,
+      "delisted_reason": "sold"
     },
     "2f9302f2-3e1b-468e-9815-01a091879fca": {
       "id": "2f9302f2-3e1b-468e-9815-01a091879fca",
@@ -257135,12 +257146,12 @@
       "tipo": "Oficina",
       "operacion": "Venta",
       "op_key": "venta",
-      "precio": "8,950,000 MXN Venta",
-      "precio_num": 8950000.0,
+      "precio": "8,300,000 MXN Venta",
+      "precio_num": 8300000.0,
       "superficie": "665 m²",
       "area_num": 665.0,
-      "precio_m2": "$13,459/m²",
-      "pm2_num": 13458.65,
+      "precio_m2": "$12,481/m²",
+      "pm2_num": 12481.2,
       "ubicacion": "San Isidro, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -257163,6 +257174,11 @@
           "date": "2026-11-05",
           "precio_num": 8950000.0,
           "precio": "8,950,000 MXN Venta"
+        },
+        {
+          "date": "2026-12-18",
+          "precio_num": 8300000.0,
+          "precio": "8,300,000 MXN Venta"
         }
       ],
       "m2_terreno": 638,
@@ -262155,12 +262171,12 @@
       "tipo": "Oficina",
       "operacion": "Renta",
       "op_key": "renta",
-      "precio": "50,000 MXN Renta",
-      "precio_num": 50000.0,
+      "precio": "55,000 MXN Renta",
+      "precio_num": 55000.0,
       "superficie": "190 m²",
       "area_num": 190.0,
-      "precio_m2": "$263.2/m²",
-      "pm2_num": 263.16,
+      "precio_m2": "$268.3/m²",
+      "pm2_num": 268.29,
       "ubicacion": "Las Quintas, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -262186,7 +262202,7 @@
         }
       ],
       "m2_terreno": null,
-      "m2_construccion": 190,
+      "m2_construccion": 205,
       "banos": null,
       "estacionamientos": null
     },
@@ -279316,6 +279332,262 @@
           "date": "2026-12-18",
           "precio_num": 25000.0,
           "precio": "25,000 MXN Renta"
+        }
+      ]
+    },
+    "1c331447-1a62-4c6f-b394-01a289dbfa96": {
+      "id": "1c331447-1a62-4c6f-b394-01a289dbfa96",
+      "code": "NN-HKI673",
+      "title": "Terreno Comercial en Venta en Carretera Torreón San Pedro, Villas del Renacimiento",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "46,053,336 MXN Venta",
+      "precio_num": 46053336.0,
+      "superficie": "19,188.89 m²",
+      "area_num": 19188.89,
+      "m2_terreno": 19188.89,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$2,400/m²",
+      "pm2_num": 2400.0,
+      "ubicacion": "Albia, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Murra Realty",
+      "fecha_publicacion": "2026-12-18",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/1c331447-1a62-4c6f-b394-01a289dbfa96",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261218110254-52e6fd91ee7d4bc8bd7b0cbc5ba87c5cs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261218110402-55739020146646a292c2a67fc30536f9s.webp"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-18",
+          "precio_num": 46053336.0,
+          "precio": "46,053,336 MXN Venta"
+        }
+      ]
+    },
+    "c51c8bbb-8f0f-464d-ab79-01a28a514ce3": {
+      "id": "c51c8bbb-8f0f-464d-ab79-01a28a514ce3",
+      "code": "NN-HKI932",
+      "title": "Edificio Comercial en Venta en Torreón Centro, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Edificio",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "10,000,000 MXN Venta",
+      "precio_num": 10000000.0,
+      "superficie": "524 m²",
+      "area_num": 524.0,
+      "m2_terreno": 878,
+      "m2_construccion": 524,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$19,084/m²",
+      "pm2_num": 19083.97,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "CRECIENDO BIENES RAICES",
+      "fecha_publicacion": "2026-12-18",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/c51c8bbb-8f0f-464d-ab79-01a28a514ce3",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261218120410-0ae92ee67ad34cf0b2119fa828f6c07fs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261218120606-c720e348e02440d7adf3ca8ffe0a3d53s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261218120835-522216c1341d4814b776b4cb433dbf1bs.webp"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-18",
+          "precio_num": 10000000.0,
+          "precio": "10,000,000 MXN Venta"
+        }
+      ]
+    },
+    "3cc77f14-5160-484b-8896-01a28aa7fbca": {
+      "id": "3cc77f14-5160-484b-8896-01a28aa7fbca",
+      "code": "NN-HKI975",
+      "title": "Macro lote para bodegas, comercio, industria acceso a periférico nuevo",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "32,766,299 MXN Venta",
+      "precio_num": 32766299.0,
+      "superficie": "56,493 m²",
+      "area_num": 56493.0,
+      "m2_terreno": 56493,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$580.0/m²",
+      "pm2_num": 580.01,
+      "ubicacion": "La Partida, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Hartwell MX",
+      "fecha_publicacion": "2026-12-18",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/3cc77f14-5160-484b-8896-01a28aa7fbca",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261218133759-907bed81a851464d822d06efd3e6e24fs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261218133758-f6a35575e49f416a9b618cac0fa587e3s.webp"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-18",
+          "precio_num": 32766299.0,
+          "precio": "32,766,299 MXN Venta"
+        }
+      ]
+    },
+    "50e50676-7da4-4bd7-a0b6-01a28b5cd3fe": {
+      "id": "50e50676-7da4-4bd7-a0b6-01a28b5cd3fe",
+      "code": "NN-HKJ041",
+      "title": "Oficina en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "4,500 MXN Renta",
+      "precio_num": 4500.0,
+      "superficie": "25 m²",
+      "area_num": 25.0,
+      "m2_terreno": 25,
+      "m2_construccion": 25,
+      "banos": 1,
+      "estacionamientos": null,
+      "precio_m2": "$180.0/m²",
+      "pm2_num": 180.0,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RE/MAX LAGUNA",
+      "fecha_publicacion": "2026-12-18",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/50e50676-7da4-4bd7-a0b6-01a28b5cd3fe",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261218165745-e7a0df6e36d443e18290731b70380bf9s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261218165745-0067b091f20c4ab9aa40ad9bf90f1289s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261218165741-7e48f01b101d4106a1c50f74fabbfb82s.webp"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-18",
+          "precio_num": 4500.0,
+          "precio": "4,500 MXN Renta"
+        }
+      ]
+    },
+    "29edfc88-eec1-4b10-8d37-01a28b7dd734": {
+      "id": "29edfc88-eec1-4b10-8d37-01a28b7dd734",
+      "code": "NN-HKJ050",
+      "title": "LOCAL EN VENTA, COLONIA CENTRO",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "2,000,000 MXN Venta",
+      "precio_num": 2000000.0,
+      "superficie": "80 m²",
+      "area_num": 80.0,
+      "m2_terreno": 248.63,
+      "m2_construccion": 80,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$25,000/m²",
+      "pm2_num": 25000.0,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "ORDUÑA Y ASOCIADOS",
+      "fecha_publicacion": "2026-12-18",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/29edfc88-eec1-4b10-8d37-01a28b7dd734",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261218173115-786e110c21264faf9551c42189e86a0cs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261218173115-8698b6fa912e4886b36357670cf2147bs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261218173115-836a6ae34373451db80dd552415155b2s.webp"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-18",
+          "precio_num": 2000000.0,
+          "precio": "2,000,000 MXN Venta"
+        }
+      ]
+    },
+    "224a07e1-55bb-4648-927f-01a28acfd428": {
+      "id": "224a07e1-55bb-4648-927f-01a28acfd428",
+      "code": "NN-HKI992",
+      "title": "Terreno en Venta en Ejido El Cariño",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "900,000 MXN Venta",
+      "precio_num": 900000.0,
+      "superficie": "2,724 m²",
+      "area_num": 2724.0,
+      "m2_terreno": 2724,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$330.4/m²",
+      "pm2_num": 330.4,
+      "ubicacion": "El Cariño, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "COFRADÍA",
+      "fecha_publicacion": "2026-12-18",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/224a07e1-55bb-4648-927f-01a28acfd428",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261218142019-790588c84e974604b8f3551729bb810cs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261218142019-591ac0d11fc848c0be7f281ad88aac26s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261218142019-3687e5596dd046378cab23094eddb324s.webp"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-18",
+          "precio_num": 900000.0,
+          "precio": "900,000 MXN Venta"
         }
       ]
     }

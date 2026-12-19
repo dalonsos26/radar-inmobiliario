@@ -177,6 +177,55 @@
       "estacionamientos": 4
     },
     {
+      "id": "0a00bab4-43e5-45a8-be67-01a09164c641",
+      "code": "NN-HFD595",
+      "title": "Oficina en Renta en Nuevo San Isidro, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "13,500 MXN Renta",
+      "precio_num": 13500.0,
+      "superficie": "350 m²",
+      "area_num": 350.0,
+      "precio_m2": "$38.6/m²",
+      "pm2_num": 38.57,
+      "ubicacion": "Nuevo San Isidro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RED Bienes Raíces",
+      "fecha_publicacion": "2026-09-11",
+      "days_on_market": 98,
+      "link": "https://app.nocnok.com/crm/154940/properties/0a00bab4-43e5-45a8-be67-01a09164c641",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-260911105708-22193399e2334231a1ef0f7984fb6835s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260911105708-779398ff8ef1473ea45cf4a25e591dbas.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260911105706-b4ad996804294f98829cf8ad53239220s.webp"
+      ],
+      "first_seen": "2026-09-11",
+      "last_seen": "2026-12-18",
+      "status": "delisted",
+      "delisted_at": "2026-12-18",
+      "days_listed": 98,
+      "precio_history": [
+        {
+          "date": "2026-09-11",
+          "precio_num": 15000.0,
+          "precio": "15,000 MXN Renta"
+        },
+        {
+          "date": "2026-12-04",
+          "precio_num": 13500.0,
+          "precio": "13,500 MXN Renta"
+        }
+      ],
+      "m2_terreno": 380,
+      "m2_construccion": 350,
+      "banos": 2,
+      "estacionamientos": 1,
+      "delisted_reason": "sold"
+    },
+    {
       "id": "6ec5b393-c35e-466e-a025-01a1ac0873f3",
       "code": "NN-HIB013",
       "title": "Renta de Local Comercial en Blvd las Quintas, Torreón",
@@ -75513,6 +75562,60 @@
       "last_drop_date": "2026-06-02"
     },
     {
+      "id": "9ee7f209-2106-47c6-8e41-018c93ef980f",
+      "code": "MX23-PT1095",
+      "title": "Oficina en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "11,000 MXN Renta",
+      "precio_num": 11000.0,
+      "superficie": "150 m²",
+      "area_num": 150.0,
+      "precio_m2": "$73.3/m²",
+      "pm2_num": 73.33,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RE/MAX LAGUNA",
+      "fecha_publicacion": "2026-01-24",
+      "days_on_market": 116,
+      "link": "https://app.nocnok.com/crm/154940/properties/9ee7f209-2106-47c6-8e41-018c93ef980f",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-260310162829-11d809c9479a42349a86021dc86d75cas.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260310162831-a925f24a448c48618fe8938f8874f543s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260310162828-6212a58ffde4412c9bf0a0e66d9f2f38s.webp"
+      ],
+      "first_seen": "2026-08-04",
+      "last_seen": "2026-12-18",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-08-04",
+          "precio_num": 12500.0,
+          "precio": "12,500 MXN Renta"
+        },
+        {
+          "date": "2026-12-18",
+          "precio_num": 11000.0,
+          "precio": "11,000 MXN Renta"
+        }
+      ],
+      "m2_terreno": 150,
+      "m2_construccion": 150,
+      "banos": 2,
+      "estacionamientos": null,
+      "original_precio": "12,500 MXN Renta",
+      "original_precio_num": 12500.0,
+      "current_precio": "11,000 MXN Renta",
+      "current_precio_num": 11000.0,
+      "total_drop_pct": 12.0,
+      "last_drop_date": "2026-12-18"
+    },
+    {
       "id": "2e3a5a65-0bda-4f9d-97fd-01a1d7ad1e46",
       "code": "NN-HIL305",
       "title": "Oficina en Renta en Ciudad Industrial, Torreón, Coahuila de Zaragoza",
@@ -75779,6 +75882,60 @@
       "current_precio_num": 75000.0,
       "total_drop_pct": 11.8,
       "last_drop_date": "2026-09-04"
+    },
+    {
+      "id": "fb8c323a-8bde-4430-86f5-0190c26a0d33",
+      "code": "MX24-GA5612",
+      "title": "Oficina en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "15,000 MXN Renta",
+      "precio_num": 15000.0,
+      "superficie": "120 m²",
+      "area_num": 120.0,
+      "precio_m2": "$125.0/m²",
+      "pm2_num": 125.0,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RE/MAX LAGUNA",
+      "fecha_publicacion": "2026-09-09",
+      "days_on_market": 100,
+      "link": "https://app.nocnok.com/crm/154940/properties/fb8c323a-8bde-4430-86f5-0190c26a0d33",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-240717144156-9ab5a996a1744f7fac7b8a569939b983s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-240717144204-3c22b83ea5244d66bcd04f79b52a62bbs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-240717144211-43e351ba8fbd44c586a200e91f06d61es.webp"
+      ],
+      "first_seen": "2026-09-10",
+      "last_seen": "2026-12-18",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-09-10",
+          "precio_num": 17000.0,
+          "precio": "17,000 MXN Renta"
+        },
+        {
+          "date": "2026-12-18",
+          "precio_num": 15000.0,
+          "precio": "15,000 MXN Renta"
+        }
+      ],
+      "m2_terreno": 120,
+      "m2_construccion": 120,
+      "banos": 2,
+      "estacionamientos": null,
+      "original_precio": "17,000 MXN Renta",
+      "original_precio_num": 17000.0,
+      "current_precio": "15,000 MXN Renta",
+      "current_precio_num": 15000.0,
+      "total_drop_pct": 11.8,
+      "last_drop_date": "2026-12-18"
     },
     {
       "id": "fe8f9e8e-5d99-47ff-afdb-019fa176fa83",
@@ -77350,9 +77507,9 @@
       ],
       "first_seen": "2026-09-11",
       "last_seen": "2026-12-18",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-18",
+      "days_listed": 98,
       "precio_history": [
         {
           "date": "2026-09-11",
@@ -77369,6 +77526,7 @@
       "m2_construccion": 350,
       "banos": 2,
       "estacionamientos": 1,
+      "delisted_reason": "sold",
       "original_precio": "15,000 MXN Renta",
       "original_precio_num": 15000.0,
       "current_precio": "13,500 MXN Renta",
@@ -79267,6 +79425,60 @@
       "current_precio_num": 88000.0,
       "total_drop_pct": 7.4,
       "last_drop_date": "2026-09-25"
+    },
+    {
+      "id": "06bb7181-7712-477d-ad23-01a1add431e3",
+      "code": "NN-HIB686",
+      "title": "Oficina en Venta en San Isidro, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "8,300,000 MXN Venta",
+      "precio_num": 8300000.0,
+      "superficie": "665 m²",
+      "area_num": 665.0,
+      "precio_m2": "$12,481/m²",
+      "pm2_num": 12481.2,
+      "ubicacion": "San Isidro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RE/MAX LAGUNA",
+      "fecha_publicacion": "2026-11-05",
+      "days_on_market": 43,
+      "link": "https://app.nocnok.com/crm/154940/properties/06bb7181-7712-477d-ad23-01a1add431e3",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261105163021-559aaa470dfb45c384ef6fa44da30454s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261105163035-c5eaaffa154c4dcc9ce0805da1352fcas.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261105163033-3cb4ae7de2d149f782f90ef7788af962s.webp"
+      ],
+      "first_seen": "2026-11-05",
+      "last_seen": "2026-12-18",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-11-05",
+          "precio_num": 8950000.0,
+          "precio": "8,950,000 MXN Venta"
+        },
+        {
+          "date": "2026-12-18",
+          "precio_num": 8300000.0,
+          "precio": "8,300,000 MXN Venta"
+        }
+      ],
+      "m2_terreno": 638,
+      "m2_construccion": 665,
+      "banos": 4,
+      "estacionamientos": 6,
+      "original_precio": "8,950,000 MXN Venta",
+      "original_precio_num": 8950000.0,
+      "current_precio": "8,300,000 MXN Venta",
+      "current_precio_num": 8300000.0,
+      "total_drop_pct": 7.3,
+      "last_drop_date": "2026-12-18"
     },
     {
       "id": "df0a6db7-ad59-4076-9128-018b25e352da",
