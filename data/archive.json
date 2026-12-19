@@ -245673,9 +245673,9 @@
       ],
       "first_seen": "2026-10-05",
       "last_seen": "2026-12-19",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-19",
+      "days_listed": 75,
       "precio_history": [
         {
           "date": "2026-10-05",
@@ -245686,7 +245686,8 @@
       "m2_terreno": 700,
       "m2_construccion": 220,
       "banos": 4,
-      "estacionamientos": 8
+      "estacionamientos": 8,
+      "delisted_reason": "sold"
     },
     "e9e8c0b4-127a-4adf-9612-018b276699a7": {
       "id": "e9e8c0b4-127a-4adf-9612-018b276699a7",
@@ -279594,6 +279595,91 @@
           "date": "2026-12-18",
           "precio_num": 900000.0,
           "precio": "900,000 MXN Venta"
+        }
+      ]
+    },
+    "67dce2c5-5d23-47b4-a465-01a28f22214c": {
+      "id": "67dce2c5-5d23-47b4-a465-01a28f22214c",
+      "code": "NN-HKJ182",
+      "title": "Oficina en Renta en Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "7,500 MXN Renta",
+      "precio_num": 7500.0,
+      "superficie": "70 m²",
+      "area_num": 70.0,
+      "m2_terreno": 70,
+      "m2_construccion": 70,
+      "banos": 1,
+      "estacionamientos": null,
+      "precio_m2": "$107.1/m²",
+      "pm2_num": 107.14,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RE/MAX LAGUNA",
+      "fecha_publicacion": "2026-12-19",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/67dce2c5-5d23-47b4-a465-01a28f22214c",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261219102934-b4a11ad7ab844aa99c8ca415607b50cds.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261219102932-3f59eec368b14a058ef9fdda3184ca2as.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261219102928-12f4457a5a644d38815b44db89641bfds.webp"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-19",
+          "precio_num": 7500.0,
+          "precio": "7,500 MXN Renta"
+        }
+      ]
+    },
+    "4d1c990f-5a9e-436d-bda3-01a2907f0c19": {
+      "id": "4d1c990f-5a9e-436d-bda3-01a2907f0c19",
+      "code": "NN-HKJ273",
+      "title": "Terreno en Renta en Residencial el Secreto, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "215,900 MXN Renta",
+      "precio_num": 215900.0,
+      "superficie": "8,639 m²",
+      "area_num": 8639.0,
+      "m2_terreno": 8639,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$25.0/m²",
+      "pm2_num": 24.99,
+      "ubicacion": "Residencial el Secreto, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "FIRMEZA",
+      "fecha_publicacion": "2026-12-19",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/4d1c990f-5a9e-436d-bda3-01a2907f0c19",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261219165142-66c8ce32007b462885355e4c5054bcads.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261219165142-70679c96d95840459e6d1a035311bbd6s.webp"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-19",
+          "precio_num": 215900.0,
+          "precio": "215,900 MXN Renta"
         }
       ]
     }

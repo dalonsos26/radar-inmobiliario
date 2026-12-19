@@ -531,6 +531,50 @@
       "estacionamientos": 2
     },
     {
+      "id": "843a8eaa-3e07-4825-a082-01a10a02f453",
+      "code": "NN-HGF551",
+      "title": "Oficina en Renta en Nueva los Angeles, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "55,000 MXN Renta",
+      "precio_num": 55000.0,
+      "superficie": "220 m²",
+      "area_num": 220.0,
+      "precio_m2": "$250.0/m²",
+      "pm2_num": 250.0,
+      "ubicacion": "Nueva los Angeles, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RE/MAX LAGUNA",
+      "fecha_publicacion": "2026-10-04",
+      "days_on_market": 76,
+      "link": "https://app.nocnok.com/crm/154940/properties/843a8eaa-3e07-4825-a082-01a10a02f453",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261004210208-716a5a8099634cccbb7bfc3f0a3c1c88s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261004210208-8e47c6f741364d4f94e9568e8b6bb991s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261004210208-1dec8c5a9c3b4a928804cfc858aee49ds.webp"
+      ],
+      "first_seen": "2026-10-05",
+      "last_seen": "2026-12-19",
+      "status": "delisted",
+      "delisted_at": "2026-12-19",
+      "days_listed": 75,
+      "precio_history": [
+        {
+          "date": "2026-10-05",
+          "precio_num": 55000.0,
+          "precio": "55,000 MXN Renta"
+        }
+      ],
+      "m2_terreno": 700,
+      "m2_construccion": 220,
+      "banos": 4,
+      "estacionamientos": 8,
+      "delisted_reason": "sold"
+    },
+    {
       "id": "bfd31dda-94df-444b-a6ee-01a21e44276f",
       "code": "NN-HJJ454",
       "title": "OFICINAS EN RENTA CERCA DEL AEROPUERTO  | ESPACIO CORPORATIVO CON MÚLTIPLES POSIBILIDADES",
