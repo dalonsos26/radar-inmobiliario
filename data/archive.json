@@ -31079,7 +31079,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Jasa Bienes Raices",
       "fecha_publicacion": "2026-04-13",
-      "days_on_market": 30,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/7dd2d289-6da9-4969-8164-01999c4951b7",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250930142214-14220519bc284a4ea38234b3c9a022f7s.webp",
@@ -31087,9 +31087,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250930142212-138c6dc5f37d4e19a841f5ec69d327ccs.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-17",
-      "status": "delisted",
-      "delisted_at": "2026-12-18",
+      "last_seen": "2026-12-20",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 200,
       "precio_history": [
         {
@@ -31098,7 +31098,7 @@
           "precio": "75,000 MXN Renta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 224,
       "m2_construccion": 224,
       "banos": null,
@@ -31123,7 +31123,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Jasa Bienes Raices",
       "fecha_publicacion": "2026-04-13",
-      "days_on_market": 30,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/e2a15f5d-4b13-4a3e-b8bc-01999c524a99",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250930143150-6a670ad6c063481d8be4295d58d531c8s.webp",
@@ -31131,9 +31131,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250930143152-2b854d67b57641f98d65d39a7d3cffc6s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-17",
-      "status": "delisted",
-      "delisted_at": "2026-12-18",
+      "last_seen": "2026-12-20",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 200,
       "precio_history": [
         {
@@ -31142,7 +31142,7 @@
           "precio": "80,000 MXN Renta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 224,
       "m2_construccion": 224,
       "banos": null,
@@ -31167,7 +31167,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Jasa Bienes Raices",
       "fecha_publicacion": "2026-04-13",
-      "days_on_market": 30,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/31225487-2e3a-487d-9742-01999c707a78",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250930150504-daa42f3fbe304cdabc2507285e20f2d7s.webp",
@@ -31175,9 +31175,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250930150506-6b95df8918424c05acccc2f55ac4a686s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-17",
-      "status": "delisted",
-      "delisted_at": "2026-12-18",
+      "last_seen": "2026-12-20",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 200,
       "precio_history": [
         {
@@ -31186,7 +31186,7 @@
           "precio": "170,000 MXN Renta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 1100,
       "m2_construccion": 1100,
       "banos": null,
@@ -247358,9 +247358,9 @@
       ],
       "first_seen": "2026-10-08",
       "last_seen": "2026-12-20",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-20",
+      "days_listed": 73,
       "precio_history": [
         {
           "date": "2026-10-08",
@@ -247371,7 +247371,8 @@
       "m2_terreno": 134,
       "m2_construccion": 293,
       "banos": 4,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "6a48851a-b963-4ccb-bf60-01a121c70ee4": {
       "id": "6a48851a-b963-4ccb-bf60-01a121c70ee4",
@@ -256902,7 +256903,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Jasa Bienes Raices",
       "fecha_publicacion": "2026-11-05",
-      "days_on_market": 42,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/6ec5b393-c35e-466e-a025-01a1ac0873f3",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-261105081444-56ebc94c9253462f9a86464ce69c53b7s.webp",
@@ -256910,9 +256911,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-261105081443-d2f0b01145c6431bba53966e4a4123fas.webp"
       ],
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-17",
-      "status": "delisted",
-      "delisted_at": "2026-12-18",
+      "last_seen": "2026-12-20",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 43,
       "precio_history": [
         {
@@ -256925,7 +256926,7 @@
       "m2_construccion": 48.48,
       "banos": 1,
       "estacionamientos": null,
-      "delisted_reason": "sold"
+      "delisted_reason": null
     },
     "89fcf6c9-d0d1-4a76-9ab6-01a1ac8b2b79": {
       "id": "89fcf6c9-d0d1-4a76-9ab6-01a1ac8b2b79",
@@ -276306,7 +276307,7 @@
     "553f6149-cad7-4878-9321-01a25bcbfcc2": {
       "id": "553f6149-cad7-4878-9321-01a25bcbfcc2",
       "code": "NN-HJZ839",
-      "title": "Local en Venta en Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "title": "Edificio comercial en venta  en el centro de Torreón",
       "categoria": "Comercial",
       "tipo": "Local",
       "operacion": "Venta",
@@ -279680,6 +279681,92 @@
           "date": "2026-12-19",
           "precio_num": 215900.0,
           "precio": "215,900 MXN Renta"
+        }
+      ]
+    },
+    "d720a6c7-b864-4c9e-a3c3-01a2957e7ff2": {
+      "id": "d720a6c7-b864-4c9e-a3c3-01a2957e7ff2",
+      "code": "NN-HKJ369",
+      "title": "Terreno en Renta en Paseo Aurea, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "450,000 MXN Renta",
+      "precio_num": 450000.0,
+      "superficie": "10,000 m²",
+      "area_num": 10000.0,
+      "m2_terreno": 10000,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$45.0/m²",
+      "pm2_num": 45.0,
+      "ubicacion": "Paseo Aurea, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Mercado Inmobiliario",
+      "fecha_publicacion": "2026-12-20",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/d720a6c7-b864-4c9e-a3c3-01a2957e7ff2",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261220160705-4f8a9077eb0146918abcc331b36776f6s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261220160705-85da6ef6d12a45bf9142e8e5ec4e3a18s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261220160705-71f2d1462c5c4ce28deabce3a88ba1bcs.webp"
+      ],
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-20",
+          "precio_num": 450000.0,
+          "precio": "450,000 MXN Renta"
+        }
+      ]
+    },
+    "9cb175a2-10e3-4a4d-a3cd-01a290d0ef9b": {
+      "id": "9cb175a2-10e3-4a4d-a3cd-01a290d0ef9b",
+      "code": "NN-HKJ279",
+      "title": "Terreno en Venta en Paseo Aurea, Torreón, Coahuila - Excelente Ubicación Residencial y comercial.",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "45,000,000 MXN Venta",
+      "precio_num": 45000000.0,
+      "superficie": "10,000 m²",
+      "area_num": 10000.0,
+      "m2_terreno": 10000,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$4,500/m²",
+      "pm2_num": 4500.0,
+      "ubicacion": "Paseo Aurea, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "SANDRA EDITH LEYVA SIGALA",
+      "fecha_publicacion": "2026-12-19",
+      "days_on_market": 1,
+      "link": "https://app.nocnok.com/crm/154940/properties/9cb175a2-10e3-4a4d-a3cd-01a290d0ef9b",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261219183641-1fa1333fbfad4322a842db125223ddd3s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261219183707-5b345c203af841c8919e532ea8b905b7s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261219183713-d386a1c3e62a4bc5b5ab76c08a74069es.webp"
+      ],
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-20",
+          "precio_num": 45000000.0,
+          "precio": "45,000,000 MXN Venta"
         }
       ]
     }

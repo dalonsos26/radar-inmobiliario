@@ -89,6 +89,48 @@
       "estacionamientos": null
     },
     {
+      "id": "22af62d7-c0c5-42ec-b481-01a11d316908",
+      "code": "NN-HGN076",
+      "title": "¡OPORTUNIDAD DE INVERSIÓN EN EL CENTRO DE GÓMEZ PALACIO! Edificio con 2 departamentos y 2 locales",
+      "categoria": "Comercial",
+      "tipo": "Edificio",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "2,197,000 MXN Venta",
+      "precio_num": 2197000.0,
+      "superficie": "293 m²",
+      "area_num": 293.0,
+      "precio_m2": "$7,498/m²",
+      "pm2_num": 7498.29,
+      "ubicacion": "Gomez Palacio Centro, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "Punto UNO",
+      "fecha_publicacion": "2026-10-08",
+      "days_on_market": 73,
+      "link": "https://app.nocnok.com/crm/154940/properties/22af62d7-c0c5-42ec-b481-01a11d316908",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261008142555-a3465031ea6b45e7a48e8af329af04fes.webp"
+      ],
+      "first_seen": "2026-10-08",
+      "last_seen": "2026-12-20",
+      "status": "delisted",
+      "delisted_at": "2026-12-20",
+      "days_listed": 73,
+      "precio_history": [
+        {
+          "date": "2026-10-08",
+          "precio_num": 2197000.0,
+          "precio": "2,197,000 MXN Venta"
+        }
+      ],
+      "m2_terreno": 134,
+      "m2_construccion": 293,
+      "banos": 4,
+      "estacionamientos": null,
+      "delisted_reason": "sold"
+    },
+    {
       "id": "b20d6b9c-89be-445f-8152-019790ee236b",
       "code": "MX25-BW10084",
       "title": "Local Comercial en Renta en Boulevard Independencia, Torreón Coahuila",
@@ -707,138 +749,6 @@
       "delisted_reason": "sold"
     },
     {
-      "id": "7dd2d289-6da9-4969-8164-01999c4951b7",
-      "code": "NN-QS1000140",
-      "title": "Local en Renta en Plaza Comercial",
-      "categoria": "Comercial",
-      "tipo": "Local",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "75,000 MXN Renta",
-      "precio_num": 75000.0,
-      "superficie": "224 m²",
-      "area_num": 224.0,
-      "precio_m2": "$334.8/m²",
-      "pm2_num": 334.82,
-      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "Jasa Bienes Raices",
-      "fecha_publicacion": "2026-04-13",
-      "days_on_market": 30,
-      "link": "https://app.nocnok.com/crm/154940/properties/7dd2d289-6da9-4969-8164-01999c4951b7",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-250930142214-14220519bc284a4ea38234b3c9a022f7s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-250930142217-46bd02e9b9ec47f78309648d0d6f3647s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-250930142212-138c6dc5f37d4e19a841f5ec69d327ccs.webp"
-      ],
-      "first_seen": "2026-06-01",
-      "last_seen": "2026-12-17",
-      "status": "delisted",
-      "delisted_at": "2026-12-18",
-      "days_listed": 200,
-      "precio_history": [
-        {
-          "date": "2026-06-01",
-          "precio_num": 75000.0,
-          "precio": "75,000 MXN Renta"
-        }
-      ],
-      "delisted_reason": "sold",
-      "m2_terreno": 224,
-      "m2_construccion": 224,
-      "banos": null,
-      "estacionamientos": 4
-    },
-    {
-      "id": "e2a15f5d-4b13-4a3e-b8bc-01999c524a99",
-      "code": "NN-QS1000248",
-      "title": "Local comercial en renta en el centro de Torreón",
-      "categoria": "Comercial",
-      "tipo": "Local",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "80,000 MXN Renta",
-      "precio_num": 80000.0,
-      "superficie": "224 m²",
-      "area_num": 224.0,
-      "precio_m2": "$357.1/m²",
-      "pm2_num": 357.14,
-      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "Jasa Bienes Raices",
-      "fecha_publicacion": "2026-04-13",
-      "days_on_market": 30,
-      "link": "https://app.nocnok.com/crm/154940/properties/e2a15f5d-4b13-4a3e-b8bc-01999c524a99",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-250930143150-6a670ad6c063481d8be4295d58d531c8s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-250930143157-0ac211c7dacc4976a987108619f900f7s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-250930143152-2b854d67b57641f98d65d39a7d3cffc6s.webp"
-      ],
-      "first_seen": "2026-06-01",
-      "last_seen": "2026-12-17",
-      "status": "delisted",
-      "delisted_at": "2026-12-18",
-      "days_listed": 200,
-      "precio_history": [
-        {
-          "date": "2026-06-01",
-          "precio_num": 80000.0,
-          "precio": "80,000 MXN Renta"
-        }
-      ],
-      "delisted_reason": "sold",
-      "m2_terreno": 224,
-      "m2_construccion": 224,
-      "banos": null,
-      "estacionamientos": 4
-    },
-    {
-      "id": "31225487-2e3a-487d-9742-01999c707a78",
-      "code": "NN-QS1000103",
-      "title": "Local comercial en Renta en el centro de Torreón",
-      "categoria": "Comercial",
-      "tipo": "Local",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "170,000 MXN Renta",
-      "precio_num": 170000.0,
-      "superficie": "1,100 m²",
-      "area_num": 1100.0,
-      "precio_m2": "$154.5/m²",
-      "pm2_num": 154.55,
-      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "Jasa Bienes Raices",
-      "fecha_publicacion": "2026-04-13",
-      "days_on_market": 30,
-      "link": "https://app.nocnok.com/crm/154940/properties/31225487-2e3a-487d-9742-01999c707a78",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-250930150504-daa42f3fbe304cdabc2507285e20f2d7s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-250930150502-5b1489eaa9f548a18727e28e38d31815s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-250930150506-6b95df8918424c05acccc2f55ac4a686s.webp"
-      ],
-      "first_seen": "2026-06-01",
-      "last_seen": "2026-12-17",
-      "status": "delisted",
-      "delisted_at": "2026-12-18",
-      "days_listed": 200,
-      "precio_history": [
-        {
-          "date": "2026-06-01",
-          "precio_num": 170000.0,
-          "precio": "170,000 MXN Renta"
-        }
-      ],
-      "delisted_reason": "sold",
-      "m2_terreno": 1100,
-      "m2_construccion": 1100,
-      "banos": null,
-      "estacionamientos": 8
-    },
-    {
       "id": "03d28f92-22c7-403a-a368-018e1fd4781e",
       "code": "MX24-QA6030",
       "title": "Bodega en Renta en Ciudad Industrial, Torreón, Coahuila de Zaragoza",
@@ -929,50 +839,6 @@
       "m2_construccion": 350,
       "banos": 2,
       "estacionamientos": 1,
-      "delisted_reason": "sold"
-    },
-    {
-      "id": "6ec5b393-c35e-466e-a025-01a1ac0873f3",
-      "code": "NN-HIB013",
-      "title": "Renta de Local Comercial en Blvd las Quintas, Torreón",
-      "categoria": "Comercial",
-      "tipo": "Local",
-      "operacion": "Renta",
-      "op_key": "renta",
-      "precio": "10,600 MXN Renta",
-      "precio_num": 10600.0,
-      "superficie": "48.48 m²",
-      "area_num": 48.48,
-      "precio_m2": "$218.6/m²",
-      "pm2_num": 218.65,
-      "ubicacion": "Quintas San Isidro, Torreón, Coahuila de Zaragoza",
-      "municipio": "Torreón",
-      "estado": "Coahuila de Zaragoza",
-      "broker": "Jasa Bienes Raices",
-      "fecha_publicacion": "2026-11-05",
-      "days_on_market": 42,
-      "link": "https://app.nocnok.com/crm/154940/properties/6ec5b393-c35e-466e-a025-01a1ac0873f3",
-      "fotos_local": [
-        "https://s3.amazonaws.com/nocnok-img/pp-261105081444-56ebc94c9253462f9a86464ce69c53b7s.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261105081444-1ffcafd9c03d4217bbdc208cf328324ds.webp",
-        "https://s3.amazonaws.com/nocnok-img/pp-261105081443-d2f0b01145c6431bba53966e4a4123fas.webp"
-      ],
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-12-17",
-      "status": "delisted",
-      "delisted_at": "2026-12-18",
-      "days_listed": 43,
-      "precio_history": [
-        {
-          "date": "2026-11-05",
-          "precio_num": 10600.0,
-          "precio": "10,600 MXN Renta"
-        }
-      ],
-      "m2_terreno": 48.48,
-      "m2_construccion": 48.48,
-      "banos": 1,
-      "estacionamientos": null,
       "delisted_reason": "sold"
     },
     {
