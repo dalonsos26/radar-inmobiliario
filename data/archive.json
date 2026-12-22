@@ -14266,7 +14266,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "KV Bienes Raices ",
       "fecha_publicacion": "2026-05-14",
-      "days_on_market": 30,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/0c85774b-283f-4acb-90e5-019e2cd2f836",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260515120823-204c502e0d60497c9f37fb02928843abs.webp",
@@ -14274,9 +14274,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260515120823-c67cb5de05164a98b83b6331c5a28e7as.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -14285,7 +14285,7 @@
           "precio": "27,600 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 230,
       "m2_construccion": 230,
       "banos": 1,
@@ -26152,7 +26152,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "PEPE PROPIEDADES",
       "fecha_publicacion": "2026-04-23",
-      "days_on_market": 61,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/849161d2-e39d-42ed-b5ca-0198a9c03fa9",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250814120708-c6a935a234c94623b0925f6cbf92c5c2s.webp",
@@ -26160,9 +26160,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250927125345-35801f1e9854447384c1dab3f1f02d18s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-19",
-      "status": "delisted",
-      "delisted_at": "2026-12-20",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 202,
       "precio_history": [
         {
@@ -26171,7 +26171,7 @@
           "precio": "25,220,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 21016,
       "m2_construccion": null,
       "banos": null,
@@ -26196,7 +26196,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "PEPE PROPIEDADES",
       "fecha_publicacion": "2026-04-23",
-      "days_on_market": 61,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/2c3807b9-c437-4608-bb53-0198aa49fdfa",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250814145447-837fb4e2db44493595ad388d5d32622es.webp",
@@ -26204,9 +26204,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250814145448-e59f43498df940cc9d6ff5104edbe25fs.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-19",
-      "status": "delisted",
-      "delisted_at": "2026-12-20",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 202,
       "precio_history": [
         {
@@ -26215,7 +26215,7 @@
           "precio": "26,500,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 25000,
       "m2_construccion": null,
       "banos": null,
@@ -30167,7 +30167,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "KV Bienes Raices ",
       "fecha_publicacion": "2026-04-17",
-      "days_on_market": 30,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/3ac94ed5-1a2e-4378-bbd1-0195cb72cc19",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250324215919-d1913c79a8d84719b8749e439180b952s.webp",
@@ -30175,9 +30175,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250324215948-fcc38bf415134c13a7d9d82b05873754s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -30186,7 +30186,7 @@
           "precio": "20,000 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 298,
       "m2_construccion": 298,
       "banos": 2,
@@ -30211,7 +30211,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "KV Bienes Raices ",
       "fecha_publicacion": "2026-04-17",
-      "days_on_market": 30,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/60bb7232-d6d0-4847-9826-0198c5063892",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250819191038-0392c164357f497dbbbae2978b2db52cs.webp",
@@ -30219,9 +30219,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250819191056-cbe28ff4e9a74f9cb34f808003f8fa5ds.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -30230,7 +30230,7 @@
           "precio": "516,000 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 2582,
       "m2_construccion": null,
       "banos": null,
@@ -30255,7 +30255,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "KV Bienes Raices ",
       "fecha_publicacion": "2026-04-17",
-      "days_on_market": 30,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/fb43578d-d9c0-4da7-92b0-019b85405c19",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260103130634-1e228acf96924505aef040417e92e493s.webp",
@@ -30263,9 +30263,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260103130634-4a206207b543414b9341ac95a6bbd363s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -30274,7 +30274,7 @@
           "precio": "30,000 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 316,
       "m2_construccion": 160,
       "banos": 3,
@@ -30299,7 +30299,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "KV Bienes Raices ",
       "fecha_publicacion": "2026-04-17",
-      "days_on_market": 30,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/95dd8bca-8955-4354-8d9f-018bb722ed13",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/231109200304-156f51bbe81c402ab91e9c195e27de47.jpg",
@@ -30307,9 +30307,9 @@
         "https://s3.amazonaws.com/nocnok-img/231109200314-702d5f9880df40d89ab61388dc2b135c.jpg"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -30318,7 +30318,7 @@
           "precio": "1,830,000 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 219,
       "m2_construccion": 108,
       "banos": 2,
@@ -41117,7 +41117,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-03-22",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/1542bf15-fbfa-47e4-b9fe-019d1c5858cd",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260323141814-775bcd70ddf04d48a8c1ed3230880c60s.webp",
@@ -41125,9 +41125,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260323141805-0a4e941481b343b2a2c50a5d3ae9b5eas.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -41136,7 +41136,7 @@
           "precio": "25,200 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": null,
       "m2_construccion": 72,
       "banos": null,
@@ -43115,7 +43115,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-03-17",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/964c7d58-af7d-46a5-a733-019d031270f4",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260318163112-7a1873b3c113476987abdd9cfbc94b65s.webp",
@@ -43123,9 +43123,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260318163109-5a237e01e30e4ea5a033c43faa381183s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -43134,7 +43134,7 @@
           "precio": "15,000 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": null,
       "m2_construccion": 27,
       "banos": 1,
@@ -44214,7 +44214,7 @@
     "a46afcfd-8cd9-49fb-9fc5-019ce9d2d4e5": {
       "id": "a46afcfd-8cd9-49fb-9fc5-019ce9d2d4e5",
       "code": "NN-GWG081",
-      "title": "Terreno en Venta en Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "title": "Terreno Comercial en Venta Cerca de Clínica 71 IMSS en Torreón Centro",
       "categoria": "Comercial",
       "tipo": "Terreno",
       "operacion": "Venta",
@@ -46119,9 +46119,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-21",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 25,
+      "status": "delisted",
+      "delisted_at": "2026-12-21",
+      "days_listed": 203,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -46129,7 +46129,7 @@
           "precio": "65,000 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 434,
       "m2_construccion": 434,
       "banos": null,
@@ -46731,9 +46731,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-21",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 23,
+      "status": "delisted",
+      "delisted_at": "2026-12-21",
+      "days_listed": 203,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -46741,7 +46741,7 @@
           "precio": "10,000 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 24,
       "m2_construccion": 24,
       "banos": null,
@@ -46775,9 +46775,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-21",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 23,
+      "status": "delisted",
+      "delisted_at": "2026-12-21",
+      "days_listed": 203,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -46785,7 +46785,7 @@
           "precio": "7,500 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 12,
       "m2_construccion": 12,
       "banos": null,
@@ -55268,7 +55268,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-02-24",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/509c494d-4ffa-4396-a0d4-019c963c8281",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260225133914-ed2e5a29a28940839ed4f16bfe3776eds.webp",
@@ -55276,9 +55276,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260225132748-6fd2e998e58f45058d07ba2d4b726899s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -55287,7 +55287,7 @@
           "precio": "30 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 14602,
       "m2_construccion": 4280,
       "banos": null,
@@ -58859,7 +58859,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-05-17",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/a70e2615-44a9-4f1c-82c9-019e3c7ad059",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260518130918-22e595b34b4e462c8042457b8c086227s.webp",
@@ -58867,9 +58867,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260518130918-b6e7b7cdb0d94b6bb1b9aab1a230cbees.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -58878,7 +58878,7 @@
           "precio": "25,000,000 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 3469,
       "m2_construccion": 3973,
       "banos": 8,
@@ -65546,7 +65546,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-04-09",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/cafce5c9-5064-4589-a5ba-019d78e8c27c",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260410134108-1fac7b91ad364f079a37429cf0365d85s.webp",
@@ -65554,9 +65554,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260410134106-88f695bef96e41af88bca327a0cc997ds.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -65565,7 +65565,7 @@
           "precio": "210,000 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 30000,
       "m2_construccion": 2650,
       "banos": null,
@@ -67953,7 +67953,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-03-18",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/4fb2ba0f-fedb-4831-a797-019d0893c7d6",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260319181014-b153a18c609249d5a6fa0d3abc3d657es.webp",
@@ -67961,9 +67961,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260319181010-1898e8606efd4dac875dd8df929b4359s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -67972,7 +67972,7 @@
           "precio": "4,100 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 728,
       "m2_construccion": null,
       "banos": null,
@@ -70467,7 +70467,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-03-02",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/46027db5-f0fd-4d65-af99-019cb6021d7f",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260303173622-f9df425648604d27af9cce553467fc33s.webp",
@@ -70475,9 +70475,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260303173621-1f684a94fb6d46119abc807131262751s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -70486,7 +70486,7 @@
           "precio": "5,380,034 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 532,
       "m2_construccion": 414,
       "banos": 1,
@@ -71032,7 +71032,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-02-24",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/e2b799c1-b944-44c1-9caa-019c95f22578",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260225115711-5bb2c6431e9b4eb9bf40d91c5d6973a8s.webp",
@@ -71040,9 +71040,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260225115911-22ce953f3b824c47b0a36c314108b09fs.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -71051,7 +71051,7 @@
           "precio": "30 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 14602,
       "m2_construccion": 4280,
       "banos": null,
@@ -71164,7 +71164,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-02-24",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/7e3b9f43-d64d-4ea3-b71d-019c9662ff54",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260225140155-d8bd94b699284b098f932155af48f5bcs.webp",
@@ -71172,9 +71172,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260225140211-c2199f3518154627a015b2efbe0b0c7bs.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -71183,7 +71183,7 @@
           "precio": "30 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 14602,
       "m2_construccion": null,
       "banos": null,
@@ -72224,7 +72224,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-02-17",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/9d99364c-41be-480a-a53b-019c733fbcc7",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260218181557-5e391b470fb1404987fde7694b56d504s.webp",
@@ -72232,9 +72232,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260218181554-9269e7c955e949ac8271d1e8ad70b07bs.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -72243,7 +72243,7 @@
           "precio": "3,900,000 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 1000,
       "m2_construccion": null,
       "banos": null,
@@ -75130,12 +75130,12 @@
       "tipo": "Terreno",
       "operacion": "Venta",
       "op_key": "venta",
-      "precio": "16,587,450 MXN Venta",
-      "precio_num": 16587450.0,
+      "precio": "17,760,300 MXN Venta",
+      "precio_num": 17760300.0,
       "superficie": "3,351 m²",
       "area_num": 3351.0,
-      "precio_m2": "$4,950/m²",
-      "pm2_num": 4950.0,
+      "precio_m2": "$5,300/m²",
+      "pm2_num": 5300.0,
       "ubicacion": "San Felipe, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -93421,7 +93421,7 @@
       "estado": "Durango",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-03-18",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/1910bd25-77a7-4368-bb2e-019d085a7b70",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260319170821-5fb7ce1a97834bceb6aac1ada22be764s.webp",
@@ -93429,9 +93429,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260319170827-ec99aea6dbf3477ea99230a92f71402ds.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -93440,7 +93440,7 @@
           "precio": "317,775 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 423,
       "m2_construccion": null,
       "banos": null,
@@ -95816,7 +95816,7 @@
       "estado": "Durango",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-02-11",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/5aba00c4-39d2-4a89-958f-019c53611667",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260212134413-39afdaeea5ad4f54952edc99aa71ea6fs.webp",
@@ -95824,9 +95824,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260212134405-c7646d9f19a047d88616b2a1a9a5d53as.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -95835,7 +95835,7 @@
           "precio": "856,845 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 571,
       "m2_construccion": null,
       "banos": null,
@@ -95904,7 +95904,7 @@
       "estado": "Durango",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-02-09",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/01b752b2-bcdb-4650-9930-019c49e6eed6",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260210173433-13b352e1778d4e5a91e92e77cb3261b1s.webp",
@@ -95912,9 +95912,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260210173431-2c3aeaa0d8f24c7db34a95f4c41336e7s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 203,
       "precio_history": [
         {
@@ -95923,7 +95923,7 @@
           "precio": "7,000,000 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 896,
       "m2_construccion": 896,
       "banos": null,
@@ -105058,7 +105058,7 @@
       "estado": "Durango",
       "broker": "AL INMOBILIARIA",
       "fecha_publicacion": "2026-05-28",
-      "days_on_market": 189,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/a68502be-4537-4900-9b59-019e7581a6ea",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260529145234-6ba7b55c0c094114ae5e6f2bafe587aas.webp",
@@ -105066,9 +105066,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260529145242-c02057fda7d24fd08a9ae4121ec4d405s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-04",
-      "status": "delisted",
-      "delisted_at": "2026-12-04",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 186,
       "precio_history": [
         {
@@ -105077,7 +105077,7 @@
           "precio": "1,500,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 750,
       "m2_construccion": null,
       "banos": null,
@@ -110719,7 +110719,7 @@
       "estado": "Durango",
       "broker": "AL INMOBILIARIA",
       "fecha_publicacion": "2026-01-26",
-      "days_on_market": 311,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/cf6e2ac9-7947-470c-a121-019c00a55945",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260127130901-3b68714ad34f4f66a7d459ea3e1397a3s.webp",
@@ -110727,9 +110727,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260127130859-556dff30465a4c1f855ca9766ef74a64s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-04",
-      "status": "delisted",
-      "delisted_at": "2026-12-04",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 186,
       "precio_history": [
         {
@@ -110738,7 +110738,7 @@
           "precio": "6,680,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 442,
       "m2_construccion": 776,
       "banos": 5,
@@ -124078,7 +124078,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "AL INMOBILIARIA",
       "fecha_publicacion": "2026-05-31",
-      "days_on_market": 186,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/6064b670-bf5e-444b-805e-019e843524a3",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260601112238-fbbcc58adab64ff79364e058f197c50ds.webp",
@@ -124086,9 +124086,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260601112237-8cdb00d93ce84a56bcb407ac2c81db63s.webp"
       ],
       "first_seen": "2026-06-02",
-      "last_seen": "2026-12-04",
-      "status": "delisted",
-      "delisted_at": "2026-12-04",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 185,
       "precio_history": [
         {
@@ -124097,7 +124097,7 @@
           "precio": "59,355 MXN Renta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 692,
       "m2_construccion": 692,
       "banos": 2,
@@ -126343,7 +126343,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-02",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/1b9f171a-c31b-43c6-8b63-019e8eaed557",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260603121157-7ec08b1f0eb34c0bb92ab22940ea248bs.webp",
@@ -126351,9 +126351,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260603121157-9f7d746537ff4e1dba1b597339245566s.webp"
       ],
       "first_seen": "2026-06-04",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 200,
       "precio_history": [
         {
@@ -126362,7 +126362,7 @@
           "precio": "59,355 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 816,
       "m2_construccion": 698,
       "banos": 1,
@@ -127670,7 +127670,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-04",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/f8764b8b-86af-4385-bf15-019e958858e1",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260604200717-25a6d7af784c478abdf49225faba0d82s.webp",
@@ -127678,9 +127678,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260604200717-d6f4b251724a46d394a4df992a23e0bfs.webp"
       ],
       "first_seen": "2026-06-05",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 199,
       "precio_history": [
         {
@@ -127689,7 +127689,7 @@
           "precio": "7,350 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": null,
       "m2_construccion": 40,
       "banos": 1,
@@ -130614,7 +130614,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "KV Bienes Raices ",
       "fecha_publicacion": "2026-06-09",
-      "days_on_market": 30,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/54e9d016-6d10-4f66-95a5-019eae896087",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260609163840-a26b20a927614a2888fe44be9832f158s.webp",
@@ -130622,9 +130622,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260609163841-913440c1a3d540ab9bd83e72976ff50bs.webp"
       ],
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 193,
       "precio_history": [
         {
@@ -130633,7 +130633,7 @@
           "precio": "20,000 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 230,
       "m2_construccion": 230,
       "banos": 3,
@@ -131307,7 +131307,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-10",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/e110d9bd-d8c7-42bb-b763-019eb2b20779",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260610121856-c262ef71d6f346c3900cb26bd243304bs.webp",
@@ -131315,9 +131315,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260610121856-bc03fa20b99f4e6cb5d5a47278dd1876s.webp"
       ],
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 193,
       "precio_history": [
         {
@@ -131326,7 +131326,7 @@
           "precio": "5,228,640 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 506,
       "m2_construccion": 435,
       "banos": null,
@@ -136555,7 +136555,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-17",
-      "days_on_market": 186,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/2054c4d7-2f51-4163-9fd2-019ed6d228c2",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260617122318-2a12b92a0f7845ab85f425c815f50be1s.webp",
@@ -136563,9 +136563,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260617122317-4ca5c6cf9dc14300a5412f38eae9af4cs.webp"
       ],
       "first_seen": "2026-06-18",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 186,
       "precio_history": [
         {
@@ -136574,7 +136574,7 @@
           "precio": "100,000 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 1400,
       "m2_construccion": 1600,
       "banos": null,
@@ -138730,7 +138730,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-20",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/614dac77-e71f-4a9e-9405-0197a82ae3af",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250625113752-055aad81f72244cb9902a5dd3c414923s.webp",
@@ -138738,9 +138738,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250625113753-afbf5891e90f4e0fa3f14bfa9c8f9d6ds.webp"
       ],
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 182,
       "precio_history": [
         {
@@ -138753,7 +138753,7 @@
       "m2_construccion": 25,
       "banos": 2,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "8345af64-cbfe-40dd-a9f1-01978fc033cf": {
       "id": "8345af64-cbfe-40dd-a9f1-01978fc033cf",
@@ -138774,7 +138774,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-20",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/8345af64-cbfe-40dd-a9f1-01978fc033cf",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250620175027-297e768fad80453eb8487be2c80bad82s.webp",
@@ -138782,9 +138782,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250620175028-76c207509b6d455d9377a13d9ce51962s.webp"
       ],
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 182,
       "precio_history": [
         {
@@ -138797,7 +138797,7 @@
       "m2_construccion": 1300,
       "banos": null,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "acc074ec-85b7-4dbf-bd1f-0198533aa487": {
       "id": "acc074ec-85b7-4dbf-bd1f-0198533aa487",
@@ -138858,16 +138858,16 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-20",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/d239605c-ea22-4fe2-bfcf-018be01ede10",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/231117195338-0bc2a086a574455dafa5b837dee1743e.jpg",
         "https://s3.amazonaws.com/nocnok-img/231117195340-117f3ad19aff4a649beec8145f08900b.jpg"
       ],
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 182,
       "precio_history": [
         {
@@ -138880,7 +138880,7 @@
       "m2_construccion": 1300,
       "banos": 1,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "9c5098dc-6a1c-45fc-b553-0198e74179a1": {
       "id": "9c5098dc-6a1c-45fc-b553-0198e74179a1",
@@ -138901,7 +138901,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-20",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/9c5098dc-6a1c-45fc-b553-0198e74179a1",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250826104157-8a45523dd3ff4ee1b84f33715143fbf7s.webp",
@@ -138909,9 +138909,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250826104158-9b70b12ba044431484dcef0e28db0d3cs.webp"
       ],
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 182,
       "precio_history": [
         {
@@ -138924,7 +138924,7 @@
       "m2_construccion": 400,
       "banos": 1,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "d144c726-069e-4c96-a995-018d43aca126": {
       "id": "d144c726-069e-4c96-a995-018d43aca126",
@@ -138945,7 +138945,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-20",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/d144c726-069e-4c96-a995-018d43aca126",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/240125195630-43e07f3979704f5b9a450f534ca72b4d.jpg",
@@ -138953,9 +138953,9 @@
         "https://s3.amazonaws.com/nocnok-img/240125195632-4995bb7f55504619a757ae4fbaa495cf.jpg"
       ],
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 182,
       "precio_history": [
         {
@@ -138968,7 +138968,7 @@
       "m2_construccion": 68,
       "banos": 1,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "9f3250bf-cf53-4213-964b-01978fc40746": {
       "id": "9f3250bf-cf53-4213-964b-01978fc40746",
@@ -138989,7 +138989,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-20",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/9f3250bf-cf53-4213-964b-01978fc40746",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250620175438-eced7f4460d7463c9dae89929a2bc2afs.webp",
@@ -138997,9 +138997,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250620175438-629fe5e0e2b64c539989f98cc8553773s.webp"
       ],
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 182,
       "precio_history": [
         {
@@ -139012,7 +139012,7 @@
       "m2_construccion": 45,
       "banos": 1,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "efc2d286-e32e-4d01-9e96-0192c0bec0ca": {
       "id": "efc2d286-e32e-4d01-9e96-0192c0bec0ca",
@@ -139073,7 +139073,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-20",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/afb6c040-1838-4217-81d6-019c8201afb9",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260221150248-e8b4460728d048a5ac398c4a979fa482s.webp",
@@ -139081,9 +139081,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260221150300-13fee564e5434d6f9b151d72c6a57774s.webp"
       ],
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 182,
       "precio_history": [
         {
@@ -139101,7 +139101,7 @@
       "m2_construccion": 33,
       "banos": null,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "e0bcf05e-3047-47c1-937e-01980bbf0497": {
       "id": "e0bcf05e-3047-47c1-937e-01980bbf0497",
@@ -139122,7 +139122,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-20",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/e0bcf05e-3047-47c1-937e-01980bbf0497",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250714194511-f623482363d641848824df2390c2d357s.webp",
@@ -139130,9 +139130,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250714194507-d9b13d48a4984b24ab694031343e43efs.webp"
       ],
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 182,
       "precio_history": [
         {
@@ -139145,7 +139145,7 @@
       "m2_construccion": 57,
       "banos": 1,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "1fba318a-edbb-4dca-906f-019906860675": {
       "id": "1fba318a-edbb-4dca-906f-019906860675",
@@ -139166,7 +139166,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-20",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/1fba318a-edbb-4dca-906f-019906860675",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250901122507-917abefc2c4e4fa68c8d70e95fe96d6ds.webp",
@@ -139174,9 +139174,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250901122504-c1e8d0bf0890403a8e5c181e367b7a20s.webp"
       ],
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 182,
       "precio_history": [
         {
@@ -139189,7 +139189,7 @@
       "m2_construccion": 150,
       "banos": 3,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "76b62961-4e55-4581-a21d-0199c5a2b416": {
       "id": "76b62961-4e55-4581-a21d-0199c5a2b416",
@@ -139210,7 +139210,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-20",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/76b62961-4e55-4581-a21d-0199c5a2b416",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-251008150645-2d546001b7d94b95a472b2e17b74a745s.webp",
@@ -139218,9 +139218,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-251008150635-da8e59b92b6e47b0af1c92e8642a67c5s.webp"
       ],
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 182,
       "precio_history": [
         {
@@ -139233,7 +139233,7 @@
       "m2_construccion": 800,
       "banos": 9,
       "estacionamientos": 25,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "63f79d6c-48a7-4a04-9b70-019c2f672f0e": {
       "id": "63f79d6c-48a7-4a04-9b70-019c2f672f0e",
@@ -139254,7 +139254,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-20",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/63f79d6c-48a7-4a04-9b70-019c2f672f0e",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260205140414-d9592f097c424bb2ab97acfe14708be3s.webp",
@@ -139262,9 +139262,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260205140414-b69560ba27fc4e00b931839b785d0083s.webp"
       ],
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 182,
       "precio_history": [
         {
@@ -139277,7 +139277,7 @@
       "m2_construccion": null,
       "banos": null,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "0a46c3aa-8da4-40ad-89d8-01979f6c2db7": {
       "id": "0a46c3aa-8da4-40ad-89d8-01979f6c2db7",
@@ -139298,7 +139298,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-20",
-      "days_on_market": 183,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/0a46c3aa-8da4-40ad-89d8-01979f6c2db7",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250623185236-bac93ae141dd4ee5ba8ee3bfd9b4b085s.webp",
@@ -139306,9 +139306,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250623185237-853a2784dce4450493b108d96d7467a5s.webp"
       ],
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 182,
       "precio_history": [
         {
@@ -139321,7 +139321,7 @@
       "m2_construccion": null,
       "banos": null,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "8b5cc064-320a-4861-8860-0198aaef7302": {
       "id": "8b5cc064-320a-4861-8860-0198aaef7302",
@@ -140181,7 +140181,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "AL INMOBILIARIA",
       "fecha_publicacion": "2026-06-22",
-      "days_on_market": 165,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/596b3e01-ca98-4d23-ad3c-019ef19a3495",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260622171135-211b9e31b0fe40ec83be1ec3c0e9f929s.webp",
@@ -140189,9 +140189,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260622171228-084055f2283a4617827123488e0c2f06s.webp"
       ],
       "first_seen": "2026-06-23",
-      "last_seen": "2026-12-04",
-      "status": "delisted",
-      "delisted_at": "2026-12-04",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 164,
       "precio_history": [
         {
@@ -140204,7 +140204,7 @@
       "m2_construccion": 943,
       "banos": null,
       "estacionamientos": null,
-      "delisted_reason": "sold"
+      "delisted_reason": null
     },
     "90654b30-fe4c-4cb3-97b3-019ef1e5597e": {
       "id": "90654b30-fe4c-4cb3-97b3-019ef1e5597e",
@@ -142061,7 +142061,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-06-23",
-      "days_on_market": 180,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/6a58fdbf-aaf1-4672-91e9-019ef5eedb52",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260623132308-e34355fd76d340f48bf521c962c52d42s.webp",
@@ -142069,9 +142069,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260623132311-a7f9b02f0dea4caca63f7e6d178e7895s.webp"
       ],
       "first_seen": "2026-06-24",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -142080,7 +142080,7 @@
           "precio": "100,000 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 1727,
       "m2_construccion": 1331,
       "banos": null,
@@ -157182,7 +157182,7 @@
       "estado": "Durango",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-07-23",
-      "days_on_market": 150,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/365ee264-1c3c-462b-b131-019f91b1a546",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260723191630-e185c38a5ce240559c5c3821395246c8s.webp",
@@ -157190,9 +157190,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260723191630-b745b682d33d4f47a28b5de9ecddc1cbs.webp"
       ],
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 150,
       "precio_history": [
         {
@@ -157205,7 +157205,7 @@
       "m2_construccion": null,
       "banos": null,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "731f1c33-7f74-43f9-8818-019f904907e5": {
       "id": "731f1c33-7f74-43f9-8818-019f904907e5",
@@ -161004,7 +161004,7 @@
       "estado": "Durango",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-07-30",
-      "days_on_market": 143,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/1cd81e69-fca7-4053-9b70-019fb560da7e",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260730173556-9b0d005a5af94c4d8ff7e3910194ba76s.webp",
@@ -161012,9 +161012,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260730173514-8a02a9dbde1a4be5a3707b5f9bbd9303s.webp"
       ],
       "first_seen": "2026-08-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 142,
       "precio_history": [
         {
@@ -161027,7 +161027,7 @@
       "m2_construccion": 822,
       "banos": 1,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "62f635af-a2eb-42f6-8dfd-019fb570fd1d": {
       "id": "62f635af-a2eb-42f6-8dfd-019fb570fd1d",
@@ -161048,7 +161048,7 @@
       "estado": "Durango",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-07-30",
-      "days_on_market": 143,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/62f635af-a2eb-42f6-8dfd-019fb570fd1d",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260730175425-14eb54436de44253b3cbac8e3cc2364bs.webp",
@@ -161056,9 +161056,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260730175423-beac7ed0945b4cf591e820886baad5c3s.webp"
       ],
       "first_seen": "2026-08-01",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 142,
       "precio_history": [
         {
@@ -161071,7 +161071,7 @@
       "m2_construccion": 793,
       "banos": null,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "772200c7-740c-45d3-90c4-019fbb8a37ab": {
       "id": "772200c7-740c-45d3-90c4-019fbb8a37ab",
@@ -220378,8 +220378,8 @@
       "precio_num": 5000.0,
       "superficie": "35 m²",
       "area_num": 35.0,
-      "precio_m2": "$142.9/m²",
-      "pm2_num": 142.86,
+      "precio_m2": "$277.8/m²",
+      "pm2_num": 277.78,
       "ubicacion": "Residencial el Fresno, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -220405,8 +220405,8 @@
         }
       ],
       "delisted_reason": null,
-      "m2_terreno": 35,
-      "m2_construccion": 35,
+      "m2_terreno": 160,
+      "m2_construccion": 18,
       "banos": 1,
       "estacionamientos": null
     },
@@ -226238,7 +226238,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-08-21",
-      "days_on_market": 121,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/0a9caf82-dad3-48fc-8ea8-01a026a161f4",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260821173748-e4f8567162724197b04ccfc6d1352645s.webp",
@@ -226246,9 +226246,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260821174020-0b390c46aa714f529ea5bd60e386829as.webp"
       ],
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 121,
       "precio_history": [
         {
@@ -226261,7 +226261,7 @@
       "m2_construccion": 80,
       "banos": 1,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "96103101-9ce2-4849-a743-01a026d5586d": {
       "id": "96103101-9ce2-4849-a743-01a026d5586d",
@@ -227432,7 +227432,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-08-25",
-      "days_on_market": 117,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/5547531f-2d2f-4251-a87f-01a03ab995ec",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260825150113-f5637899d0a24411a8f7c0dbc0434f32s.webp",
@@ -227440,9 +227440,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260825150113-333dc46a86044e56a9da881d377945d2s.webp"
       ],
       "first_seen": "2026-08-26",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 117,
       "precio_history": [
         {
@@ -227455,7 +227455,7 @@
       "m2_construccion": 75,
       "banos": 1,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "1612e81e-06a8-4446-be74-01a03ad55a5e": {
       "id": "1612e81e-06a8-4446-be74-01a03ad55a5e",
@@ -233068,7 +233068,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-09-02",
-      "days_on_market": 109,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/86fac64d-d1d3-4c30-9e65-01a064ba084a",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260902184605-c14945d6d6f24ca9a4539575c91c6e8ds.webp",
@@ -233076,9 +233076,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260902184605-addf869059b3422b90eccf7fd29d4fa4s.webp"
       ],
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 109,
       "precio_history": [
         {
@@ -233096,7 +233096,7 @@
       "m2_construccion": 92,
       "banos": 4,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "7ca8db01-163a-479f-acb8-01a0651471f1": {
       "id": "7ca8db01-163a-479f-acb8-01a0651471f1",
@@ -233326,7 +233326,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-09-03",
-      "days_on_market": 108,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/382d3dc8-eb81-4b9d-8aa1-01a067debcf8",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260903092500-65b66c38b5694e44a08dd6751c4c2baes.webp",
@@ -233334,9 +233334,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260903092500-33128164147948809860fc51a1ef532bs.webp"
       ],
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 109,
       "precio_history": [
         {
@@ -233349,7 +233349,7 @@
       "m2_construccion": 939,
       "banos": null,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "b0bee60c-4bbc-4606-be44-01a067fb2bb2": {
       "id": "b0bee60c-4bbc-4606-be44-01a067fb2bb2",
@@ -257367,15 +257367,15 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "KV Bienes Raices ",
       "fecha_publicacion": "2026-11-06",
-      "days_on_market": 44,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/8df44221-111a-491d-9d1c-01a1b121aab1",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-261106075231-5502229231934c08a9e12630563205bas.webp"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 45,
       "precio_history": [
         {
@@ -257388,7 +257388,7 @@
       "m2_construccion": 297,
       "banos": 6,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "4c02a690-505a-4769-b89f-01a1b127ce7d": {
       "id": "4c02a690-505a-4769-b89f-01a1b127ce7d",
@@ -257409,15 +257409,15 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "KV Bienes Raices ",
       "fecha_publicacion": "2026-11-06",
-      "days_on_market": 44,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/4c02a690-505a-4769-b89f-01a1b127ce7d",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-261106075938-bf30062602e74c4e8b205e48009ef13as.webp"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 45,
       "precio_history": [
         {
@@ -257430,7 +257430,7 @@
       "m2_construccion": 297,
       "banos": 6,
       "estacionamientos": null,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "17071034-7757-48d2-8309-01a1b1807b8c": {
       "id": "17071034-7757-48d2-8309-01a1b1807b8c",
@@ -269499,7 +269499,7 @@
     "4f823bb5-f440-4aa1-9411-01a22e17a65f": {
       "id": "4f823bb5-f440-4aa1-9411-01a22e17a65f",
       "code": "NN-HJL340",
-      "title": "Terreno en Renta en Los Ciruelos, Torreón, Coahuila de Zaragoza",
+      "title": "Renta de Terreno Comercial en Los Ciruelos, Torreón",
       "categoria": "Comercial",
       "tipo": "Terreno",
       "operacion": "Renta",
@@ -275706,7 +275706,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-12-08",
-      "days_on_market": 12,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/e858b426-da81-4736-8bbd-01a2571a6156",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-261208132253-b0375efdf08e4f538fec164cf2f0dadas.webp",
@@ -275714,9 +275714,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-261208132253-86756377115c46dba0c358002fc45f52s.webp"
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 13,
       "precio_history": [
         {
@@ -275725,7 +275725,7 @@
           "precio": "30,000 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "0731476a-c0d1-4ae2-8953-01a2573386ca": {
       "id": "0731476a-c0d1-4ae2-8953-01a2573386ca",
@@ -276136,7 +276136,7 @@
       "estado": "Durango",
       "broker": "Sofía Medinilla Bienes Raíces",
       "fecha_publicacion": "2026-12-08",
-      "days_on_market": 12,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/fe946dde-1215-4191-9a99-01a2582689bf",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-261208181432-51774c0fb0da466a82790f38a1373dfds.webp",
@@ -276144,9 +276144,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-261208181432-962e56d4697d487a8f75a475c003fa9cs.webp"
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-20",
-      "status": "delisted",
-      "delisted_at": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 13,
       "precio_history": [
         {
@@ -276155,7 +276155,7 @@
           "precio": "7,000,000 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "a83d4f4d-61e9-47a0-a812-01a25bccae8b": {
       "id": "a83d4f4d-61e9-47a0-a812-01a25bccae8b",
@@ -279835,6 +279835,307 @@
           "date": "2026-12-21",
           "precio_num": 450000.0,
           "precio": "450,000 MXN Renta"
+        }
+      ]
+    },
+    "75a8ab93-89e5-4d2b-bac3-01a29a36720b": {
+      "id": "75a8ab93-89e5-4d2b-bac3-01a29a36720b",
+      "code": "NN-HKJ644",
+      "title": "Local en Renta en Ampliación la Rosita, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "28,000 MXN Renta",
+      "precio_num": 28000.0,
+      "superficie": "230 m²",
+      "area_num": 230.0,
+      "m2_terreno": 230,
+      "m2_construccion": 230,
+      "banos": 1,
+      "estacionamientos": null,
+      "precio_m2": "$121.7/m²",
+      "pm2_num": 121.74,
+      "ubicacion": "Ampliación la Rosita, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RE/MAX LAGUNA",
+      "fecha_publicacion": "2026-12-21",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/75a8ab93-89e5-4d2b-bac3-01a29a36720b",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261221140828-90c26e3e59b342a6bfe321bcfad9f70ds.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261221140829-a4796662c1604a1180a8028e0d3a647es.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261221140829-a6e9070705cd4c0a97f12fe9ddb3c95ds.webp"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-21",
+          "precio_num": 28000.0,
+          "precio": "28,000 MXN Renta"
+        }
+      ]
+    },
+    "9b956588-939b-4a1d-b0d1-01a299c7e416": {
+      "id": "9b956588-939b-4a1d-b0d1-01a299c7e416",
+      "code": "NN-HKJ577",
+      "title": "OPORTUNIDAD DE EDIFICIO EN BLVD INDEPENDENCIA",
+      "categoria": "Comercial",
+      "tipo": "Edificio",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "30,000,000 MXN Venta",
+      "precio_num": 30000000.0,
+      "superficie": "1,312 m²",
+      "area_num": 1312.0,
+      "m2_terreno": 324,
+      "m2_construccion": 1312,
+      "banos": 4,
+      "estacionamientos": null,
+      "precio_m2": "$22,866/m²",
+      "pm2_num": 22865.85,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Bienes Raices",
+      "fecha_publicacion": "2026-12-21",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/9b956588-939b-4a1d-b0d1-01a299c7e416",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261221120625-1e1631ba00ec4397abf58b73f81871b3s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261221120619-5309b07e4c7b45eb9a595abaf51de298s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261221120622-c22f7b9c2b5246819d868955b77dfeebs.webp"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-21",
+          "precio_num": 30000000.0,
+          "precio": "30,000,000 MXN Venta"
+        }
+      ]
+    },
+    "a43d9ae4-bf65-4f54-8d94-01a29a0bab9d": {
+      "id": "a43d9ae4-bf65-4f54-8d94-01a29a0bab9d",
+      "code": "NN-HKJ625",
+      "title": "Oficina en Renta en Los Viñedos, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "30,000 MXN Renta",
+      "precio_num": 30000.0,
+      "superficie": "200 m²",
+      "area_num": 200.0,
+      "m2_terreno": 250,
+      "m2_construccion": 200,
+      "banos": 4,
+      "estacionamientos": null,
+      "precio_m2": "$150.0/m²",
+      "pm2_num": 150.0,
+      "ubicacion": "Los Viñedos, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "AL INMOBILIARIA",
+      "fecha_publicacion": "2026-12-21",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/a43d9ae4-bf65-4f54-8d94-01a29a0bab9d",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261221131945-70ffa665ed4c4a23a1e959128017d8b3s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261221131946-8f5f138797b94c098fb9f32e52552fefs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261221131946-a71ba4b8dc6745c09ff1e482e9bd3fcas.webp"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-21",
+          "precio_num": 30000.0,
+          "precio": "30,000 MXN Renta"
+        }
+      ]
+    },
+    "e6c27969-85c4-415b-9cad-01a29af75268": {
+      "id": "e6c27969-85c4-415b-9cad-01a29af75268",
+      "code": "NN-HKN286",
+      "title": "BODEGA COMERCIAL EN RENTA EN LAS CAROLINAS, TORREON, COAH",
+      "categoria": "Comercial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "45,000 MXN Renta",
+      "precio_num": 45000.0,
+      "superficie": "480 m²",
+      "area_num": 480.0,
+      "m2_terreno": 480,
+      "m2_construccion": 480,
+      "banos": 1,
+      "estacionamientos": null,
+      "precio_m2": "$93.8/m²",
+      "pm2_num": 93.75,
+      "ubicacion": "Carolinas, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "ARA INMOBILIARIA",
+      "fecha_publicacion": "2026-12-21",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/e6c27969-85c4-415b-9cad-01a29af75268",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261221173945-84846dffa73446d1a7178b78c8d359acs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261221173945-bfef2f35808341c9b32458888877852es.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261221174001-d876f274864141f88c1ee547d60da144s.webp"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-21",
+          "precio_num": 45000.0,
+          "precio": "45,000 MXN Renta"
+        }
+      ]
+    },
+    "75bc54f4-4b8c-4698-9ac9-019220551cf4": {
+      "id": "75bc54f4-4b8c-4698-9ac9-019220551cf4",
+      "code": "MX24-JN7129",
+      "title": "¡CONSULTORIO MÉDICO EN RENTA!",
+      "categoria": "Comercial",
+      "tipo": "Consultorio",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "7,850 MXN Renta",
+      "precio_num": 7850.0,
+      "superficie": "16 m²",
+      "area_num": 16.0,
+      "m2_terreno": 20,
+      "m2_construccion": 16,
+      "banos": 1,
+      "estacionamientos": null,
+      "precio_m2": "$490.6/m²",
+      "pm2_num": 490.62,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "San Angel Asesores Inmobiliarios S.C",
+      "fecha_publicacion": "2026-12-21",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/75bc54f4-4b8c-4698-9ac9-019220551cf4",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-240923132206-88ad72a809b845fb9433604fa325ee2ds.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261221174732-15560f7355be4bf58ec8c32915203545s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261221175000-ae9c553adfb44cd9be0eca0a9f63a23ds.webp"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-21",
+          "precio_num": 7850.0,
+          "precio": "7,850 MXN Renta"
+        }
+      ]
+    },
+    "0f486755-312f-48f2-a901-01a29b09c727": {
+      "id": "0f486755-312f-48f2-a901-01a29b09c727",
+      "code": "NN-HKN313",
+      "title": "Consultorio en renta",
+      "categoria": "Comercial",
+      "tipo": "Consultorio",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "8,950 MXN Renta",
+      "precio_num": 8950.0,
+      "superficie": "22 m²",
+      "area_num": 22.0,
+      "m2_terreno": 22,
+      "m2_construccion": 22,
+      "banos": 1,
+      "estacionamientos": null,
+      "precio_m2": "$406.8/m²",
+      "pm2_num": 406.82,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "San Angel Asesores Inmobiliarios S.C",
+      "fecha_publicacion": "2026-12-21",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/0f486755-312f-48f2-a901-01a29b09c727",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261221175733-88ccaa408cfb4b90bcb30fd9bc70174cs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261221175801-6fb6fdec84f542028bae698eff28b327s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261221175801-cb1bd480bfd740029ff1d21364d46453s.webp"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-21",
+          "precio_num": 8950.0,
+          "precio": "8,950 MXN Renta"
+        }
+      ]
+    },
+    "c828ef8a-7ce9-4326-838b-01a299d10082": {
+      "id": "c828ef8a-7ce9-4326-838b-01a299d10082",
+      "code": "NN-HKJ583",
+      "title": "Bodega en Renta en Pequeña Zona Industrial, Torreón, Coahuila de Zaragoza",
+      "categoria": "Industrial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "60,480 MXN Renta",
+      "precio_num": 60480.0,
+      "superficie": "840 m²",
+      "area_num": 840.0,
+      "m2_terreno": 840,
+      "m2_construccion": 840,
+      "banos": 2,
+      "estacionamientos": null,
+      "precio_m2": "$72.0/m²",
+      "pm2_num": 72.0,
+      "ubicacion": "Pequeña Zona Industrial, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RE/MAX LAGUNA",
+      "fecha_publicacion": "2026-12-21",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/c828ef8a-7ce9-4326-838b-01a299d10082",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261221121628-dfb98a79887f422a831fdcd88a78ad21s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261221121628-7be65c831b16425798986cf7f844d199s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261221121626-12d64af051ec4e859a12f382c43d848cs.webp"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-21",
+          "precio_num": 60480.0,
+          "precio": "60,480 MXN Renta"
         }
       ]
     }
