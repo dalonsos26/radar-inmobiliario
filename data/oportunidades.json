@@ -1,6 +1,52 @@
 {
   "delisted": [
     {
+      "id": "d98847de-3a99-4c8b-b5ef-018b291bbb40",
+      "code": "MX23-ON7121",
+      "title": "Casa en Renta en Nuevo San Isidro, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Casa",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "19,000 MXN Renta",
+      "precio_num": 19000.0,
+      "superficie": "229 m²",
+      "area_num": 229.0,
+      "precio_m2": "$83.0/m²",
+      "pm2_num": 82.97,
+      "ubicacion": "Nuevo San Isidro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "AG LAGUNA RESIDENCIAL",
+      "fecha_publicacion": "2026-05-18",
+      "days_on_market": 29,
+      "link": "https://app.nocnok.com/crm/154940/properties/d98847de-3a99-4c8b-b5ef-018b291bbb40",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/230420120123-bbac3827f2ee42d99f133743545daeb5.jpg",
+        "https://s3.amazonaws.com/nocnok-img/230420120128-b5e5d02b3b95425da8654a9dc8064e8b.jpg",
+        "https://s3.amazonaws.com/nocnok-img/230420120132-1a4f952508d84bbbbd5a0306ea33476d.jpg"
+      ],
+      "first_seen": "2026-06-01",
+      "last_seen": "2026-12-22",
+      "status": "delisted",
+      "delisted_at": "2026-12-22",
+      "days_listed": 204,
+      "precio_history": [
+        {
+          "date": "2026-06-01",
+          "precio_num": 19000.0,
+          "precio": "19,000 MXN Renta"
+        }
+      ],
+      "lat": null,
+      "lng": null,
+      "delisted_reason": "sold",
+      "m2_terreno": 279,
+      "m2_construccion": 229,
+      "banos": 3,
+      "estacionamientos": 5
+    },
+    {
       "id": "aad4965e-106c-4cfd-8ef8-019e1c5c1ebd",
       "code": "NN-GYV741",
       "title": "Terreno para plaza comercial o bodegas la Joya",
@@ -85,6 +131,55 @@
       "m2_construccion": null,
       "banos": null,
       "estacionamientos": null
+    },
+    {
+      "id": "c1b2f116-6d8d-46f6-ad10-01a1c6912d0f",
+      "code": "NN-HIH126",
+      "title": "Casa u Oficina en Renta en Estrella, Torreón - Espaciosa y Funcional",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "12,000 MXN Renta",
+      "precio_num": 12000.0,
+      "superficie": "400 m²",
+      "area_num": 400.0,
+      "precio_m2": "$30.0/m²",
+      "pm2_num": 30.0,
+      "ubicacion": "Estrella, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "CRECIENDO BIENES RAICES",
+      "fecha_publicacion": "2026-11-10",
+      "days_on_market": 42,
+      "link": "https://app.nocnok.com/crm/154940/properties/c1b2f116-6d8d-46f6-ad10-01a1c6912d0f",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261110114844-c74b99a5175f4568ab0d63564c9c983bs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261110114844-adc8c1db0a8b4417b815fcb892255532s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261110114845-a45eb7bd7abb4db99f6c8370a0e8a5a2s.webp"
+      ],
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-12-22",
+      "status": "delisted",
+      "delisted_at": "2026-12-22",
+      "days_listed": 42,
+      "precio_history": [
+        {
+          "date": "2026-11-10",
+          "precio_num": 14000.0,
+          "precio": "14,000 MXN Renta"
+        },
+        {
+          "date": "2026-12-08",
+          "precio_num": 12000.0,
+          "precio": "12,000 MXN Renta"
+        }
+      ],
+      "m2_terreno": 400,
+      "m2_construccion": 400,
+      "banos": 2,
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     {
       "id": "a37a1de2-1f30-418e-ae40-018b2618243e",
@@ -74420,9 +74515,9 @@
       ],
       "first_seen": "2026-11-10",
       "last_seen": "2026-12-22",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-22",
+      "days_listed": 42,
       "precio_history": [
         {
           "date": "2026-11-10",
@@ -74439,6 +74534,7 @@
       "m2_construccion": 400,
       "banos": 2,
       "estacionamientos": null,
+      "delisted_reason": "sold",
       "original_precio": "14,000 MXN Renta",
       "original_precio_num": 14000.0,
       "current_precio": "12,000 MXN Renta",
