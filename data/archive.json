@@ -8989,7 +8989,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "CASALONSO BIENES RAICES",
       "fecha_publicacion": "2026-05-18",
-      "days_on_market": 163,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/642f7cad-be04-4740-8e8e-019ae4a555cc",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-251203084133-b519bb687a9647d0afcd5184a0fd4b7fs.webp",
@@ -8997,9 +8997,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-251203084133-68867c62bf734321be556409ffd19bbfs.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -9014,7 +9014,7 @@
       "m2_construccion": 402,
       "banos": 5,
       "estacionamientos": 4,
-      "delisted_reason": "subscription_lapse"
+      "delisted_reason": null
     },
     "7311a007-7ffa-47d0-a217-01913a5ad79d": {
       "id": "7311a007-7ffa-47d0-a217-01913a5ad79d",
@@ -13746,9 +13746,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-23",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 172,
+      "status": "delisted",
+      "delisted_at": "2026-12-23",
+      "days_listed": 205,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -13756,7 +13756,7 @@
           "precio": "2,000,000 MXN Venta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 186,
       "m2_construccion": 342,
       "banos": 3,
@@ -24907,7 +24907,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "CASALONSO BIENES RAICES",
       "fecha_publicacion": "2026-04-26",
-      "days_on_market": 214,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/91917265-f4a2-422b-9f8d-019797bb03fd",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-250622073545-7219c073e5194b3791a2d1f978f2f51cs.webp",
@@ -24915,9 +24915,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-250622073449-7a5924b74b5b411c9d6911d3cba1a597s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -24926,7 +24926,7 @@
           "precio": "50,000 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 300,
       "m2_construccion": 300,
       "banos": 4,
@@ -25075,7 +25075,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "CASALONSO BIENES RAICES",
       "fecha_publicacion": "2026-04-26",
-      "days_on_market": 214,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/659dce2b-5bf8-4b70-bb8a-019011dcd208",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/240613090244-69a2ce3c19af4424bfc721df7801f8e9.jpg",
@@ -25083,9 +25083,9 @@
         "https://s3.amazonaws.com/nocnok-img/240613072540-83192dc46cc34dcd9addf06a705f1937.jpg"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -25094,7 +25094,7 @@
           "precio": "1,580,000 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 126,
       "m2_construccion": 97,
       "banos": 3,
@@ -25119,7 +25119,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "CASALONSO BIENES RAICES",
       "fecha_publicacion": "2026-04-26",
-      "days_on_market": 214,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/d4410b8b-795d-4d78-9f3e-0190948044d2",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-240708164313-ec570ef7755f4af0bba8d60b6b7ab913s.webp",
@@ -25127,9 +25127,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-240708164508-36fe8b27d2584480a675d7021a8def51s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -25138,7 +25138,7 @@
           "precio": "21,500 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 21500,
       "m2_construccion": 61,
       "banos": 1,
@@ -25203,7 +25203,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "CASALONSO BIENES RAICES",
       "fecha_publicacion": "2026-04-26",
-      "days_on_market": 214,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/b9b35e15-381c-4b64-ac0f-019b9c1215b9",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260107232629-b439d5a7f0ad4986ad3ad46308f975aes.webp",
@@ -25211,9 +25211,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260107232630-cf27f8b829d7482291042820f55b4c16s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -25227,7 +25227,7 @@
           "precio": "6,200,000 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 958,
       "m2_construccion": 416,
       "banos": 4,
@@ -25252,7 +25252,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "CASALONSO BIENES RAICES",
       "fecha_publicacion": "2026-04-26",
-      "days_on_market": 214,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/025c6fdb-6109-487d-9296-018ecd353fef",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/240411062251-66f511b71e0d480a810c2bad4b0474d6.jpg",
@@ -25260,9 +25260,9 @@
         "https://s3.amazonaws.com/nocnok-img/240411062223-de4e25c5f60c42a5a56663e5d8f1faf1.jpg"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -25271,7 +25271,7 @@
           "precio": "45,000 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 435,
       "m2_construccion": 500,
       "banos": 4,
@@ -25296,7 +25296,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "CASALONSO BIENES RAICES",
       "fecha_publicacion": "2026-04-26",
-      "days_on_market": 214,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/73c60cd8-f4c9-4cbd-87ef-01907674e575",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-240702204622-10efe186ab704b50bcf46ab729c587bds.webp",
@@ -25304,9 +25304,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-240702204722-6d084a6990e14b6fb57ee338b3356e14s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -25315,7 +25315,7 @@
           "precio": "35,000 MXN Renta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 254,
       "m2_construccion": 172,
       "banos": 1,
@@ -25340,7 +25340,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "CASALONSO BIENES RAICES",
       "fecha_publicacion": "2026-04-26",
-      "days_on_market": 214,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/6e5aae36-cb21-4352-83fa-018f549b1741",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/240507142434-21200a5f25ab41568a4ff42cdc817877.jpg",
@@ -25348,9 +25348,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-251215220231-55bd8edf0b1c4472bb6de7c90f192f88s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -25359,7 +25359,7 @@
           "precio": "2,300,000 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 200,
       "m2_construccion": 260,
       "banos": 5,
@@ -25384,7 +25384,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "CASALONSO BIENES RAICES",
       "fecha_publicacion": "2026-04-26",
-      "days_on_market": 214,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/4b9bfcf5-298e-4d89-bb99-0191c46e8ec0",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-240905174355-d366c5bd5be84a9baf7eb76b20f5aa72s.webp",
@@ -25392,9 +25392,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-240905174355-808475c88c954ad999a47e894637fae7s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -25403,7 +25403,7 @@
           "precio": "17,122,212 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 4756,
       "m2_construccion": null,
       "banos": null,
@@ -61859,7 +61859,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "CASALONSO BIENES RAICES",
       "fecha_publicacion": "2026-04-26",
-      "days_on_market": 214,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/ba9f1e25-1e9c-4a65-831b-019b9c130213",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260107232730-007c7f69401f4932be3c3b74df036a2bs.webp",
@@ -61867,9 +61867,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260107232730-c6aeddfcf840445a8262a6b12ec07358s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -61878,7 +61878,7 @@
           "precio": "4,800,000 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 3000,
       "m2_construccion": null,
       "banos": null,
@@ -63640,9 +63640,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-23",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 46,
+      "status": "delisted",
+      "delisted_at": "2026-12-23",
+      "days_listed": 205,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -63650,7 +63650,7 @@
           "precio": "3,500,000 MXN Venta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 458,
       "m2_construccion": 285,
       "banos": 4,
@@ -63684,9 +63684,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-23",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 46,
+      "status": "delisted",
+      "delisted_at": "2026-12-23",
+      "days_listed": 205,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -63694,7 +63694,7 @@
           "precio": "22,000 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 458,
       "m2_construccion": 285,
       "banos": null,
@@ -106299,7 +106299,7 @@
       "estado": "Durango",
       "broker": "CASALONSO BIENES RAICES",
       "fecha_publicacion": "2026-05-13",
-      "days_on_market": 197,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/fd7d964d-c479-42d1-a35b-019dccd2eb1a",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260426204454-26c6e6d89c9d4944be5798bdbabfc39es.webp",
@@ -106307,9 +106307,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260426204455-b930c4fc4c5d4344bf4fbd484f69fc16s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-27",
-      "status": "delisted",
-      "delisted_at": "2026-11-28",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 180,
       "precio_history": [
         {
@@ -106318,7 +106318,7 @@
           "precio": "1,500,000 MXN Venta"
         }
       ],
-      "delisted_reason": "subscription_lapse",
+      "delisted_reason": null,
       "m2_terreno": 577,
       "m2_construccion": null,
       "banos": null,
@@ -133825,9 +133825,9 @@
       ],
       "first_seen": "2026-06-17",
       "last_seen": "2026-12-23",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-23",
+      "days_listed": 189,
       "precio_history": [
         {
           "date": "2026-06-17",
@@ -133843,7 +133843,8 @@
       "m2_terreno": 1100,
       "m2_construccion": null,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "63f0c78c-0938-4a11-b2f2-018b292986a4": {
       "id": "63f0c78c-0938-4a11-b2f2-018b292986a4",
@@ -149031,9 +149032,9 @@
       ],
       "first_seen": "2026-07-10",
       "last_seen": "2026-12-23",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-23",
+      "days_listed": 166,
       "precio_history": [
         {
           "date": "2026-07-10",
@@ -149044,7 +149045,8 @@
       "m2_terreno": 777,
       "m2_construccion": null,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "b5b5ba2e-2850-46fa-af64-019f4821bf69": {
       "id": "b5b5ba2e-2850-46fa-af64-019f4821bf69",
@@ -167553,9 +167555,9 @@
       ],
       "first_seen": "2026-08-04",
       "last_seen": "2026-12-23",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-23",
+      "days_listed": 141,
       "precio_history": [
         {
           "date": "2026-08-04",
@@ -167566,7 +167568,8 @@
       "m2_terreno": 388,
       "m2_construccion": 189,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "4566eb60-3a38-4164-aca9-019c066bb0f9": {
       "id": "4566eb60-3a38-4164-aca9-019c066bb0f9",
@@ -169196,9 +169199,9 @@
       ],
       "first_seen": "2026-08-04",
       "last_seen": "2026-12-23",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-23",
+      "days_listed": 141,
       "precio_history": [
         {
           "date": "2026-08-04",
@@ -169209,7 +169212,8 @@
       "m2_terreno": 1550,
       "m2_construccion": null,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "6337cc19-5c69-4f18-b7cb-019bd95234ca": {
       "id": "6337cc19-5c69-4f18-b7cb-019bd95234ca",
@@ -212626,9 +212630,9 @@
       ],
       "first_seen": "2026-08-04",
       "last_seen": "2026-12-23",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-23",
+      "days_listed": 141,
       "precio_history": [
         {
           "date": "2026-08-04",
@@ -212639,7 +212643,8 @@
       "m2_terreno": 9600,
       "m2_construccion": null,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "318429f0-9b18-4ac9-8a49-01922fd3b9dc": {
       "id": "318429f0-9b18-4ac9-8a49-01922fd3b9dc",
@@ -215190,9 +215195,9 @@
       ],
       "first_seen": "2026-08-04",
       "last_seen": "2026-12-23",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-23",
+      "days_listed": 141,
       "precio_history": [
         {
           "date": "2026-08-04",
@@ -215203,7 +215208,8 @@
       "m2_terreno": 27500,
       "m2_construccion": null,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "1812d201-de00-4aaf-93c4-018ff44042a5": {
       "id": "1812d201-de00-4aaf-93c4-018ff44042a5",
@@ -218684,9 +218690,9 @@
       ],
       "first_seen": "2026-08-04",
       "last_seen": "2026-12-23",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-23",
+      "days_listed": 141,
       "precio_history": [
         {
           "date": "2026-08-04",
@@ -218697,7 +218703,8 @@
       "m2_terreno": 236,
       "m2_construccion": 230,
       "banos": null,
-      "estacionamientos": null
+      "estacionamientos": null,
+      "delisted_reason": "sold"
     },
     "147ba2dc-6ba5-4fb4-9f2b-018b26f63d05": {
       "id": "147ba2dc-6ba5-4fb4-9f2b-018b26f63d05",
@@ -224862,9 +224869,9 @@
       ],
       "first_seen": "2026-08-19",
       "last_seen": "2026-12-23",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-23",
+      "days_listed": 126,
       "precio_history": [
         {
           "date": "2026-08-19",
@@ -224875,7 +224882,8 @@
       "m2_terreno": 1200,
       "m2_construccion": 1200,
       "banos": 2,
-      "estacionamientos": 5
+      "estacionamientos": 5,
+      "delisted_reason": "sold"
     },
     "1c316bca-476b-48ab-a359-01a0175ddd13": {
       "id": "1c316bca-476b-48ab-a359-01a0175ddd13",
@@ -267935,16 +267943,17 @@
       ],
       "first_seen": "2026-11-24",
       "last_seen": "2026-12-23",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-23",
+      "days_listed": 29,
       "precio_history": [
         {
           "date": "2026-11-24",
           "precio_num": 15000.0,
           "precio": "15,000 MXN Renta"
         }
-      ]
+      ],
+      "delisted_reason": "sold"
     },
     "7069b883-1404-43e9-93b7-01a20ea16029": {
       "id": "7069b883-1404-43e9-93b7-01a20ea16029",
@@ -280315,6 +280324,218 @@
           "date": "2026-12-22",
           "precio_num": 10500.0,
           "precio": "10,500 MXN Renta"
+        }
+      ]
+    },
+    "76647b25-73fa-483a-858b-01a2a4142112": {
+      "id": "76647b25-73fa-483a-858b-01a2a4142112",
+      "code": "NN-HKO320",
+      "title": "Terreno en Venta en Latinoamericano, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Terreno",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "8,500,000 MXN Venta",
+      "precio_num": 8500000.0,
+      "superficie": "9,600 m²",
+      "area_num": 9600.0,
+      "m2_terreno": 9600,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$885.4/m²",
+      "pm2_num": 885.42,
+      "ubicacion": "Latinoamericano, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "NATALIA GTZ & ASOC",
+      "fecha_publicacion": "2026-12-23",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/76647b25-73fa-483a-858b-01a2a4142112",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261223120512-d602fdc08b86451fbb1de2f687f1be89s.webp"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-23",
+          "precio_num": 8500000.0,
+          "precio": "8,500,000 MXN Venta"
+        }
+      ]
+    },
+    "239f05bc-9889-4699-b314-01a2a45d8923": {
+      "id": "239f05bc-9889-4699-b314-01a2a45d8923",
+      "code": "NN-HKO364",
+      "title": "Bodega en renta en parque industrial carretera la unión",
+      "categoria": "Comercial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "75,000 MXN Renta",
+      "precio_num": 75000.0,
+      "superficie": "1,000 m²",
+      "area_num": 1000.0,
+      "m2_terreno": 1000,
+      "m2_construccion": 1000,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$75.0/m²",
+      "pm2_num": 75.0,
+      "ubicacion": "La Union, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "KV Bienes Raices ",
+      "fecha_publicacion": "2026-12-23",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/239f05bc-9889-4699-b314-01a2a45d8923",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261223132542-bb8ba585ec7047d2add0b598a906185es.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261223132542-6353728310464bcfb552a0dbef14b455s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261223132542-960f3a209aa54773892af5cf20c0e829s.webp"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-23",
+          "precio_num": 75000.0,
+          "precio": "75,000 MXN Renta"
+        }
+      ]
+    },
+    "accf9daf-0e9c-44bc-914a-01a2a5051288": {
+      "id": "accf9daf-0e9c-44bc-914a-01a2a5051288",
+      "code": "NN-HKO444",
+      "title": "Local en Renta en Residencial Senderos, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "27,500 MXN Renta",
+      "precio_num": 27500.0,
+      "superficie": "110 m²",
+      "area_num": 110.0,
+      "m2_terreno": 110,
+      "m2_construccion": 110,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$250.0/m²",
+      "pm2_num": 250.0,
+      "ubicacion": "Residencial Senderos, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RED Bienes Raíces",
+      "fecha_publicacion": "2026-12-23",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/accf9daf-0e9c-44bc-914a-01a2a5051288",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261223162956-7c4ef4edf9a641709c5a6bf32fa6a372s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261223162956-e1c0552548e245f8992d5358b46bd096s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261223162955-0e7471220d9f48f888535784fa5ee00cs.webp"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-23",
+          "precio_num": 27500.0,
+          "precio": "27,500 MXN Renta"
+        }
+      ]
+    },
+    "571cdd08-a2c4-43e4-8433-01a2a588df56": {
+      "id": "571cdd08-a2c4-43e4-8433-01a2a588df56",
+      "code": "NN-HKO500",
+      "title": "LOCAL COMERCIAL EN RENTA EN LAS LOMAS EN TORREÓN, COAHUILA",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "26,000 MXN Renta",
+      "precio_num": 26000.0,
+      "superficie": "112.2 m²",
+      "area_num": 112.2,
+      "m2_terreno": null,
+      "m2_construccion": 112.2,
+      "banos": 1,
+      "estacionamientos": 3,
+      "precio_m2": "$231.7/m²",
+      "pm2_num": 231.73,
+      "ubicacion": "Las Lomas, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "API Inmobiliaria",
+      "fecha_publicacion": "2026-12-23",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/571cdd08-a2c4-43e4-8433-01a2a588df56",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261223185343-8341d31666b640199a553ea703aebcf3s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261223185343-d0d72c85624641749362325d74551791s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261223185343-3be2ccf269de4067b5731a09fd650cbbs.webp"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-23",
+          "precio_num": 26000.0,
+          "precio": "26,000 MXN Renta"
+        }
+      ]
+    },
+    "106b46ce-252a-47e6-b45c-01a2a404bc65": {
+      "id": "106b46ce-252a-47e6-b45c-01a2a404bc65",
+      "code": "NN-HKO315",
+      "title": "Terreno en renta en Parque Industrial Gómez Palacio",
+      "categoria": "Industrial",
+      "tipo": "Terreno",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "98,773 MXN Renta",
+      "precio_num": 98773.0,
+      "superficie": "4,938.67 m²",
+      "area_num": 4938.67,
+      "m2_terreno": 4938.67,
+      "m2_construccion": null,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$20.0/m²",
+      "pm2_num": 20.0,
+      "ubicacion": "Parque Industrial Carlos A Herrera Araluce, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "Punto Clave by Keller Williams",
+      "fecha_publicacion": "2026-12-23",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/106b46ce-252a-47e6-b45c-01a2a404bc65",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261223114859-c8188aec5a7c4107b87aa7ea2d4caa0as.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261223114859-2fff542bef6a40f2b339dadbc52f9787s.webp"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-23",
+          "precio_num": 98773.0,
+          "precio": "98,773 MXN Renta"
         }
       ]
     }
