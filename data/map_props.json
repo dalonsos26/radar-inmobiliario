@@ -92,7 +92,7 @@
     ],
     "lat": 25.5236037,
     "lng": -103.3315284,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "a5074fdf-99f1-447d-a6a5-019ac1713dee",
@@ -491,7 +491,7 @@
     ],
     "lat": 25.5426189,
     "lng": -103.4583872,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "024e237a-f60a-43a3-9410-019e7500a684",
@@ -1175,7 +1175,7 @@
     ],
     "lat": 25.5642818,
     "lng": -103.4357007,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "6cc2abc9-6739-42db-bb20-019e65ab65f5",
@@ -1213,7 +1213,7 @@
     ],
     "lat": 25.4872544,
     "lng": -103.3419495,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "c6f6c6e7-4d3d-4216-aaba-01920caa9185",
@@ -1612,7 +1612,7 @@
     ],
     "lat": 25.5426189,
     "lng": -103.4583872,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "c36980af-541f-449f-ab17-019ce05d73d6",
@@ -1631,7 +1631,7 @@
     ],
     "lat": 25.5549607,
     "lng": -103.3856114,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "3330110f-6fc5-439d-8606-018b2496f57f",
@@ -1650,7 +1650,7 @@
     ],
     "lat": 25.5752622,
     "lng": -103.4335239,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "456ea2cc-269d-45c2-ae4a-018b1d80b554",
@@ -1669,7 +1669,7 @@
     ],
     "lat": 25.5426189,
     "lng": -103.4583872,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "71708b2e-5c53-4dae-a2e3-01905bcef6fe",
@@ -1688,7 +1688,7 @@
     ],
     "lat": 25.5986164,
     "lng": -103.415279,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "36182305-7d12-42ff-a8e2-018b291ce843",
@@ -1707,7 +1707,7 @@
     ],
     "lat": 25.5501673,
     "lng": -103.4079169,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "007726bc-a1b7-4cec-8349-018b1d498409",
@@ -1726,7 +1726,7 @@
     ],
     "lat": 25.5426189,
     "lng": -103.4583872,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "b70678a9-cf13-4d46-b9cb-019cb0a4c585",
@@ -1745,7 +1745,7 @@
     ],
     "lat": 25.5426189,
     "lng": -103.4583872,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "4b274dd2-5283-425b-b591-019e57bb70f3",
@@ -1821,7 +1821,7 @@
     ],
     "lat": 25.5426189,
     "lng": -103.4583872,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "a47d9b35-490b-46dc-b589-0195aa7480cf",
@@ -1840,7 +1840,7 @@
     ],
     "lat": 25.4955178,
     "lng": -103.3807801,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "b78ccbe3-1f29-469f-a27b-019e51bf5326",
@@ -2543,7 +2543,7 @@
     ],
     "lat": 25.5752622,
     "lng": -103.4335239,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "305bf7e7-6b86-4051-adcf-019e469f12a0",
@@ -2562,7 +2562,7 @@
     ],
     "lat": 25.5846293,
     "lng": -103.371814,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "1fa4d615-fbda-410d-98e1-019e46a70239",
@@ -2581,7 +2581,7 @@
     ],
     "lat": 25.60179,
     "lng": -103.3806448,
-    "status": "active"
+    "status": "delisted"
   },
   {
     "id": "1203a8a0-ceee-4f3f-83ad-019e46d10205",
