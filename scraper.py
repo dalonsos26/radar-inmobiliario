@@ -132,7 +132,13 @@ async def login_and_get_session(username: str, password: str):
         await pg.wait_for_url("**app.nocnok**", timeout=20000)
     except Exception:
         pass
-    await pg.wait_for_load_state("networkidle", timeout=20000)
+    # Desde dic 2026 el tablero de Nocnok ya no queda "en silencio" de red, así
+    # que esperar networkidle tumbaba la corrida con el token ya capturado.
+    try:
+        await pg.wait_for_load_state("networkidle", timeout=20000)
+    except Exception as e:
+        log(f"  ⚠ La página no terminó de cargar ({type(e).__name__}); "
+            f"{'continuando con el token capturado' if token else 'sin token todavía'}")
     log(f"  Post-login: {pg.url}")
 
     # El clic en "Bolsa" solo calienta cookies; si algo lo tapa (overlays nuevos
@@ -337,6 +343,20 @@ def build_api_url(location: str, category: str, page: int) -> str:
 _api_keys_logged = False
 
 
+class ScrapeIncompleto(Exception):
+    """La descarga quedó a medias: no se debe guardar nada."""
+
+
+# Si el total baja más que esto contra la corrida anterior, no se guarda.
+MIN_RATIO_VS_ANTERIOR = 0.80
+
+
+def validar_total(props: list, anterior: int):
+    if not props or (anterior and len(props) < anterior * MIN_RATIO_VS_ANTERIOR):
+        raise ScrapeIncompleto(
+            f"{len(props)} propiedades contra {anterior} de la corrida anterior; no se guarda nada")
+
+
 def fetch_one_stream(location: str, category: str, token: str, cookies: str) -> list:
     # Nota: el pageCount de la API viene topado en 36, así que las páginas
     # reales se calculan desde totalItems (bug corregido: truncaba Torreón
@@ -347,8 +367,9 @@ def fetch_one_stream(location: str, category: str, token: str, cookies: str) -> 
         url  = build_api_url(location, category, page)
         data = api_get(url, token, cookies)
         if not data or not data.get("success"):
+            # Seguir a medias marcaría como deslistadas propiedades que sí existen.
             log(f"    ⚠ Respuesta inválida (pág {page})")
-            break
+            raise ScrapeIncompleto(f"{location} | {category}: falló la página {page}")
         items = data["data"].get("items", [])
         if total_pages is None:
             total_items = data["data"].get("totalItems", 0)
@@ -1711,6 +1732,7 @@ async def main(username: str, password: str):
         log("\n[2/5] Scraping (todas las activas)…")
         props = fetch_all_properties(token, cookies)
         log(f"\n  → {len(props)} propiedades extraídas")
+        validar_total(props, load_json(PROPERTIES_FILE, {}).get("total", 0))
 
         log("\n[3/5] Archivo histórico…")
         new_ids, price_drops, newly_delisted = update_archive(props, run_ts)
