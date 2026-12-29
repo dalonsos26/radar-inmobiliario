@@ -236,7 +236,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Firme Patrimonio Inmobiliaria",
       "fecha_publicacion": "2026-05-28",
-      "days_on_market": 127,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/096c1e59-b84b-4eb4-944a-019e75b9ef8a",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260529155431-397b0f23cd164de3aa11d32ead907420s.webp",
@@ -244,9 +244,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260529155431-dde7d8b0b8e745468bb3d345bcf687ebs.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-24",
-      "status": "delisted",
-      "delisted_at": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 210,
       "precio_history": [
         {
@@ -262,7 +262,7 @@
       ],
       "lat": 25.5236037,
       "lng": -103.3315284,
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 701,
       "m2_construccion": 120,
       "banos": 2,
@@ -3096,9 +3096,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-28",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 14,
+      "status": "delisted",
+      "delisted_at": "2026-12-28",
+      "days_listed": 210,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -3108,7 +3108,7 @@
       ],
       "lat": null,
       "lng": null,
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 340,
       "m2_construccion": 340,
       "banos": null,
@@ -4783,7 +4783,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Marilu Portilla Wolff",
       "fecha_publicacion": "2026-05-22",
-      "days_on_market": 121,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/23ff7766-1774-4529-af5f-019cfefa69dc",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260317212646-f5cdd873025947f996f9bf342efc8110s.webp",
@@ -4791,9 +4791,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260317212724-db526aa076694adba1744c02bcbca9c6s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-24",
-      "status": "delisted",
-      "delisted_at": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 210,
       "precio_history": [
         {
@@ -4804,7 +4804,7 @@
       ],
       "lat": 25.5426189,
       "lng": -103.4583872,
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 300,
       "m2_construccion": 300,
       "banos": 6,
@@ -4829,7 +4829,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Marilu Portilla Wolff",
       "fecha_publicacion": "2026-05-22",
-      "days_on_market": 121,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/c36980af-541f-449f-ab17-019ce05d73d6",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260311224627-efb4d327d40c4fd0bf3e6603fa923cd1s.webp",
@@ -4837,9 +4837,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260311224629-2f9b133899634cb3bbc67c44aca4cca9s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-24",
-      "status": "delisted",
-      "delisted_at": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 210,
       "precio_history": [
         {
@@ -4850,7 +4850,7 @@
       ],
       "lat": 25.5549607,
       "lng": -103.3856114,
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 200,
       "m2_construccion": null,
       "banos": null,
@@ -4875,7 +4875,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Marilu Portilla Wolff",
       "fecha_publicacion": "2026-05-22",
-      "days_on_market": 121,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/3330110f-6fc5-439d-8606-018b2496f57f",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/181001190024-2a31b36acc4244ad96178af8797affb6.jpg",
@@ -4883,9 +4883,9 @@
         "https://s3.amazonaws.com/nocnok-img/181001185930-b8f7f5ca574e49d483a432ec3a019444.jpg"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-24",
-      "status": "delisted",
-      "delisted_at": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 210,
       "precio_history": [
         {
@@ -4896,7 +4896,7 @@
       ],
       "lat": 25.5752622,
       "lng": -103.4335239,
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 995,
       "m2_construccion": null,
       "banos": null,
@@ -4921,7 +4921,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Marilu Portilla Wolff",
       "fecha_publicacion": "2026-05-22",
-      "days_on_market": 121,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/456ea2cc-269d-45c2-ae4a-018b1d80b554",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/151001125058-9026abb110e6415d88e84394751f4bfb.jpg",
@@ -4929,9 +4929,9 @@
         "https://s3.amazonaws.com/nocnok-img/151001125015-448d76d6c1824aa6a0ba3dd3c5f0773f.jpg"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-24",
-      "status": "delisted",
-      "delisted_at": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 210,
       "precio_history": [
         {
@@ -4942,7 +4942,7 @@
       ],
       "lat": 25.5426189,
       "lng": -103.4583872,
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 500,
       "m2_construccion": 500,
       "banos": null,
@@ -4967,7 +4967,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Marilu Portilla Wolff",
       "fecha_publicacion": "2026-05-22",
-      "days_on_market": 121,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/a045c43d-4b38-4c2c-b100-019cdf0060be",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260311162449-aaf871e4bc25463eae8cc516e1b4925es.webp",
@@ -4975,9 +4975,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260311162528-3cc69325395a4b18bce2b0044beba1dbs.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-24",
-      "status": "delisted",
-      "delisted_at": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 210,
       "precio_history": [
         {
@@ -4993,7 +4993,7 @@
       ],
       "lat": null,
       "lng": null,
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 137,
       "m2_construccion": 208,
       "banos": 1,
@@ -5018,7 +5018,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Marilu Portilla Wolff",
       "fecha_publicacion": "2026-05-22",
-      "days_on_market": 79,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/71708b2e-5c53-4dae-a2e3-01905bcef6fe",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-240627162903-5c06967e93b045ad9fc0bd8179dbd969s.webp",
@@ -5026,9 +5026,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-240627162742-59c79768196c4d2e8fc6ae98550055b5s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-24",
-      "status": "delisted",
-      "delisted_at": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 210,
       "precio_history": [
         {
@@ -5039,7 +5039,7 @@
       ],
       "lat": 25.5986164,
       "lng": -103.415279,
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 305,
       "m2_construccion": 305,
       "banos": 1,
@@ -5111,7 +5111,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Marilu Portilla Wolff",
       "fecha_publicacion": "2026-05-22",
-      "days_on_market": 121,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/36182305-7d12-42ff-a8e2-018b291ce843",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/230504162934-e941bd7eff7145bd9cc9b227d9b903e3.jpg",
@@ -5119,9 +5119,9 @@
         "https://s3.amazonaws.com/nocnok-img/230504162936-a87f5ddeb4294941a60cf876921a2c44.jpg"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-24",
-      "status": "delisted",
-      "delisted_at": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 210,
       "precio_history": [
         {
@@ -5132,7 +5132,7 @@
       ],
       "lat": 25.5501673,
       "lng": -103.4079169,
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 717,
       "m2_construccion": 600,
       "banos": null,
@@ -5204,7 +5204,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Marilu Portilla Wolff",
       "fecha_publicacion": "2026-05-22",
-      "days_on_market": 121,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/007726bc-a1b7-4cec-8349-018b1d498409",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/150806120355-307b4e4db7b242fcb235cdf57cf12973.jpg",
@@ -5212,9 +5212,9 @@
         "https://s3.amazonaws.com/nocnok-img/150806120312-6b7e9213487c4d939c5fbc26432e010b.jpg"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-24",
-      "status": "delisted",
-      "delisted_at": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 210,
       "precio_history": [
         {
@@ -5225,7 +5225,7 @@
       ],
       "lat": 25.5426189,
       "lng": -103.4583872,
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 1000,
       "m2_construccion": 1000,
       "banos": 4,
@@ -5250,7 +5250,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Marilu Portilla Wolff",
       "fecha_publicacion": "2026-05-22",
-      "days_on_market": 121,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/b70678a9-cf13-4d46-b9cb-019cb0a4c585",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260302162341-2c60615e1dd14c43a0105322bd50d98bs.webp",
@@ -5258,9 +5258,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260302162344-afe63cfff4ee4848afa05b9efe155b43s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-24",
-      "status": "delisted",
-      "delisted_at": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 210,
       "precio_history": [
         {
@@ -5271,7 +5271,7 @@
       ],
       "lat": 25.5426189,
       "lng": -103.4583872,
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 300,
       "m2_construccion": 300,
       "banos": 6,
@@ -23244,9 +23244,9 @@
       ],
       "first_seen": "2026-06-01",
       "last_seen": "2026-12-28",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 136,
+      "status": "delisted",
+      "delisted_at": "2026-12-28",
+      "days_listed": 210,
       "precio_history": [
         {
           "date": "2026-06-01",
@@ -23254,7 +23254,7 @@
           "precio": "13,000 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 117,
       "m2_construccion": 117,
       "banos": 2,
@@ -57275,7 +57275,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Firme Patrimonio Inmobiliaria",
       "fecha_publicacion": "2026-05-26",
-      "days_on_market": 89,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/6646f27b-2df0-4385-ab69-019e6baf6386",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260527170624-eda434e55968472eb9a88567c84586afs.webp",
@@ -57283,9 +57283,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260527170624-a9643d23183c42ebbec61bf684f8a437s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-24",
-      "status": "delisted",
-      "delisted_at": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 210,
       "precio_history": [
         {
@@ -57294,7 +57294,7 @@
           "precio": "22,000 MXN Renta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 1600,
       "m2_construccion": null,
       "banos": null,
@@ -89291,7 +89291,7 @@
       "estado": "Durango",
       "broker": "Firme Patrimonio Inmobiliaria",
       "fecha_publicacion": "2026-05-10",
-      "days_on_market": 127,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/b7c4804c-a0fc-42aa-a71f-019e17f2beab",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260511105104-c7cd9b456ff94c998bc3909937eb1da5s.webp",
@@ -89299,9 +89299,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260511105104-fff074847da44a3dab5102eb76a9b2b6s.webp"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-24",
-      "status": "delisted",
-      "delisted_at": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 210,
       "precio_history": [
         {
@@ -89310,7 +89310,7 @@
           "precio": "7,090,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 600,
       "m2_construccion": 600,
       "banos": 6,
@@ -144128,7 +144128,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Marilu Portilla Wolff",
       "fecha_publicacion": "2026-06-28",
-      "days_on_market": 121,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/3adb7684-c508-415f-8fed-019f0f80c510",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260628123435-5c0e8dab116e4ef08b3b1c00321e23a9s.webp",
@@ -144136,9 +144136,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260628123528-6686b7a03877429695da89ed1ad59d5bs.webp"
       ],
       "first_seen": "2026-06-29",
-      "last_seen": "2026-12-24",
-      "status": "delisted",
-      "delisted_at": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 182,
       "precio_history": [
         {
@@ -144152,7 +144152,7 @@
           "precio": "4,900,000 MXN Venta"
         }
       ],
-      "delisted_reason": "sold",
+      "delisted_reason": null,
       "m2_terreno": 600,
       "m2_construccion": 385,
       "banos": 2,
@@ -235566,12 +235566,12 @@
       "tipo": "Bodega",
       "operacion": "Renta",
       "op_key": "renta",
-      "precio": "59,500 MXN Renta",
-      "precio_num": 59500.0,
+      "precio": "65,000 MXN Renta",
+      "precio_num": 65000.0,
       "superficie": "921 m²",
       "area_num": 921.0,
-      "precio_m2": "$64.6/m²",
-      "pm2_num": 64.6,
+      "precio_m2": "$70.6/m²",
+      "pm2_num": 70.58,
       "ubicacion": "San Felipe, Torreón, Coahuila de Zaragoza",
       "municipio": "Torreón",
       "estado": "Coahuila de Zaragoza",
@@ -242641,7 +242641,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Firme Patrimonio Inmobiliaria",
       "fecha_publicacion": "2026-09-26",
-      "days_on_market": 89,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/820b0828-289b-4880-b66b-01a0df07ef23",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260926124553-7cdfd8cdd97946d6b4916539219b72bbs.webp",
@@ -242649,9 +242649,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260926124738-16f728ea3f004b649066432f5b2fa01fs.webp"
       ],
       "first_seen": "2026-09-27",
-      "last_seen": "2026-12-24",
-      "status": "delisted",
-      "delisted_at": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 92,
       "precio_history": [
         {
@@ -242664,7 +242664,7 @@
       "m2_construccion": 850,
       "banos": 2,
       "estacionamientos": null,
-      "delisted_reason": "sold"
+      "delisted_reason": null
     },
     "08b73968-f153-465d-b400-01a0df3c5df7": {
       "id": "08b73968-f153-465d-b400-01a0df3c5df7",
@@ -243332,7 +243332,7 @@
       "estado": "Coahuila de Zaragoza",
       "broker": "Firme Patrimonio Inmobiliaria",
       "fecha_publicacion": "2026-09-28",
-      "days_on_market": 87,
+      "days_on_market": 0,
       "link": "https://app.nocnok.com/crm/154940/properties/5b3b24f4-2e49-43b0-86f1-01a0eb4ea367",
       "fotos_local": [
         "https://s3.amazonaws.com/nocnok-img/pp-260928220322-146b717e77f548ecae96c391e170ee93s.webp",
@@ -243340,9 +243340,9 @@
         "https://s3.amazonaws.com/nocnok-img/pp-260928220323-5b223cccf22b495c98c3d91760628eb4s.webp"
       ],
       "first_seen": "2026-09-29",
-      "last_seen": "2026-12-24",
-      "status": "delisted",
-      "delisted_at": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
       "days_listed": 90,
       "precio_history": [
         {
@@ -243355,7 +243355,7 @@
       "m2_construccion": 550,
       "banos": 1,
       "estacionamientos": null,
-      "delisted_reason": "sold"
+      "delisted_reason": null
     },
     "b987c018-b05c-481e-9c1f-01a0ee303c52": {
       "id": "b987c018-b05c-481e-9c1f-01a0ee303c52",
@@ -249408,7 +249408,7 @@
     "b11f2701-0a2c-4a4c-b932-01a1407f4327": {
       "id": "b11f2701-0a2c-4a4c-b932-01a1407f4327",
       "code": "NN-HGV480",
-      "title": "Bodega en Renta en Magdalenas, Torreón, Coahuila de Zaragoza",
+      "title": "Bodega Comercial de 300 m² en Renta | Col. Las Magdalenas",
       "categoria": "Comercial",
       "tipo": "Bodega",
       "operacion": "Renta",
@@ -281034,6 +281034,304 @@
           "date": "2026-12-28",
           "precio_num": 1494220.0,
           "precio": "1,494,220 MXN Renta"
+        }
+      ]
+    },
+    "20f1c550-ce07-4091-9f49-01a2be004d64": {
+      "id": "20f1c550-ce07-4091-9f49-01a2be004d64",
+      "code": "NN-HKP042",
+      "title": "Oficina en Renta en Las Margaritas, Torreón: Espacio Funcional y Bien Ubicado",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "10,000 MXN Renta",
+      "precio_num": 10000.0,
+      "superficie": "63 m²",
+      "area_num": 63.0,
+      "m2_terreno": null,
+      "m2_construccion": 63,
+      "banos": 2,
+      "estacionamientos": null,
+      "precio_m2": "$158.7/m²",
+      "pm2_num": 158.73,
+      "ubicacion": "Las Margaritas, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "ORDUÑA Y ASOCIADOS",
+      "fecha_publicacion": "2026-12-28",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/20f1c550-ce07-4091-9f49-01a2be004d64",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261228125542-ebecbc5460154b78a1633c2de52b1484s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261228125542-b3f491efb96b453fa1e3ce4ab1af6e44s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261228125542-7152b2b88b8844f889db41650d36b0a0s.webp"
+      ],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-28",
+          "precio_num": 10000.0,
+          "precio": "10,000 MXN Renta"
+        }
+      ]
+    },
+    "367b03e1-c074-4340-8964-01a2bf081dba": {
+      "id": "367b03e1-c074-4340-8964-01a2bf081dba",
+      "code": "NN-HKP136",
+      "title": "Local en Renta en Residencial Portones Paraíso, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "22,500 MXN Renta",
+      "precio_num": 22500.0,
+      "superficie": "120 m²",
+      "area_num": 120.0,
+      "m2_terreno": null,
+      "m2_construccion": 120,
+      "banos": 1,
+      "estacionamientos": null,
+      "precio_m2": "$187.5/m²",
+      "pm2_num": 187.5,
+      "ubicacion": "Residencial Portones Paraíso, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RED Bienes Raíces",
+      "fecha_publicacion": "2026-12-28",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/367b03e1-c074-4340-8964-01a2bf081dba",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261228174231-59f090ab8ac848409884b757b81dd602s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261228174231-057d28f898ca402db7cd46cf18ce39bbs.webp"
+      ],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-28",
+          "precio_num": 22500.0,
+          "precio": "22,500 MXN Renta"
+        }
+      ]
+    },
+    "6b052bda-777f-4bad-ba7a-01a2bf4ec173": {
+      "id": "6b052bda-777f-4bad-ba7a-01a2bf4ec173",
+      "code": "NN-HKP147",
+      "title": "Bodega en Renta en Aeropuerto, Torreón: Espacio Amplio y Funcional",
+      "categoria": "Comercial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "39,500 MXN Renta",
+      "precio_num": 39500.0,
+      "superficie": "530 m²",
+      "area_num": 530.0,
+      "m2_terreno": 530,
+      "m2_construccion": 530,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$74.5/m²",
+      "pm2_num": 74.53,
+      "ubicacion": "Aeropuerto, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Grupo Dominio Bienes Raices",
+      "fecha_publicacion": "2026-12-28",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/6b052bda-777f-4bad-ba7a-01a2bf4ec173",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261228185924-ad83897f960e49209ca85bfba67df9c0s.webp"
+      ],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-28",
+          "precio_num": 39500.0,
+          "precio": "39,500 MXN Renta"
+        }
+      ]
+    },
+    "39297473-0620-421c-a2e3-01a2bfcb7c8f": {
+      "id": "39297473-0620-421c-a2e3-01a2bfcb7c8f",
+      "code": "NN-HKP173",
+      "title": "Oficina en Renta en Gomez Palacio Centro, Gómez Palacio, Durango",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "22,000 MXN Renta",
+      "precio_num": 22000.0,
+      "superficie": "90 m²",
+      "area_num": 90.0,
+      "m2_terreno": 320,
+      "m2_construccion": 90,
+      "banos": 3,
+      "estacionamientos": 4,
+      "precio_m2": "$244.4/m²",
+      "pm2_num": 244.44,
+      "ubicacion": "Gomez Palacio Centro, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "Sofía Tejada",
+      "fecha_publicacion": "2026-12-28",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/39297473-0620-421c-a2e3-01a2bfcb7c8f",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261228211514-48ca326ea510445f8e06e5bbe901c1a0s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261228211514-859c47298b3a4d96bc511d1ad9a19fa8s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261228211514-be10f0127b0849d9ad92d42559c203des.webp"
+      ],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-28",
+          "precio_num": 22000.0,
+          "precio": "22,000 MXN Renta"
+        }
+      ]
+    },
+    "be611114-d22f-4229-9019-01a2bde6d1df": {
+      "id": "be611114-d22f-4229-9019-01a2bde6d1df",
+      "code": "NN-HKP027",
+      "title": "Nave Industrial en Gómez Palacio, Durango",
+      "categoria": "Industrial",
+      "tipo": "Nave",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "308,000 MXN Renta",
+      "precio_num": 308000.0,
+      "superficie": "2,200 m²",
+      "area_num": 2200.0,
+      "m2_terreno": 10000,
+      "m2_construccion": 2200,
+      "banos": null,
+      "estacionamientos": 30,
+      "precio_m2": "$140.0/m²",
+      "pm2_num": 140.0,
+      "ubicacion": "Ciudad la Encantada, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "AVC INDUSTRIAL REAL STATE",
+      "fecha_publicacion": "2026-12-28",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/be611114-d22f-4229-9019-01a2bde6d1df",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261228122712-6ad2012df00449bbb052b86b24e2b5fbs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261228122712-bd68ce53b6b64c2e899ccb3487d886dds.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261228122712-b300e27a288346088fb4932377c225e9s.webp"
+      ],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-28",
+          "precio_num": 308000.0,
+          "precio": "308,000 MXN Renta"
+        }
+      ]
+    },
+    "e7dd042c-a268-4279-9546-01a2bdda25a9": {
+      "id": "e7dd042c-a268-4279-9546-01a2bdda25a9",
+      "code": "NN-HKP021",
+      "title": "Nave Industrial  en Matamoros, Coahuila",
+      "categoria": "Industrial",
+      "tipo": "Nave",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "1,281,421 MXN Renta",
+      "precio_num": 1281421.0,
+      "superficie": "9,153.01 m²",
+      "area_num": 9153.01,
+      "m2_terreno": 10000,
+      "m2_construccion": 9153.01,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$140.0/m²",
+      "pm2_num": 140.0,
+      "ubicacion": "Nuevo Mieleras (La Tres), Matamoros, Coahuila de Zaragoza",
+      "municipio": "Matamoros",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "AVC INDUSTRIAL REAL STATE",
+      "fecha_publicacion": "2026-12-28",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/e7dd042c-a268-4279-9546-01a2bdda25a9",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261228121438-2a2cf0a4522e4480b5ebf2e37560cf40s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261228121438-c9fa200552bc49fa83144f3f2571e90as.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261228121438-0b93356d8ad046eba930492fc45e49b0s.webp"
+      ],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-28",
+          "precio_num": 1281421.0,
+          "precio": "1,281,421 MXN Renta"
+        }
+      ]
+    },
+    "2004fd3a-3fdd-4b7a-b19e-01a2bde1876f": {
+      "id": "2004fd3a-3fdd-4b7a-b19e-01a2bde1876f",
+      "code": "NN-HKP024",
+      "title": "Nave Industrial en Matamoros, Coahuila",
+      "categoria": "Industrial",
+      "tipo": "Nave",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "1,281,421 MXN Renta",
+      "precio_num": 1281421.0,
+      "superficie": "9,153.01 m²",
+      "area_num": 9153.01,
+      "m2_terreno": 10000,
+      "m2_construccion": 9153.01,
+      "banos": null,
+      "estacionamientos": null,
+      "precio_m2": "$140.0/m²",
+      "pm2_num": 140.0,
+      "ubicacion": "Nuevo Mieleras (La Tres), Matamoros, Coahuila de Zaragoza",
+      "municipio": "Matamoros",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "AVC INDUSTRIAL REAL STATE",
+      "fecha_publicacion": "2026-12-28",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/2004fd3a-3fdd-4b7a-b19e-01a2bde1876f",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261228122014-bae751398af74059bacc891242cf567as.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261228122014-5765ceb6ac5849b9b4c2c92fb9b943fbs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261228122014-cea46a52350b46df84424b8f859b615as.webp"
+      ],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-28",
+          "precio_num": 1281421.0,
+          "precio": "1,281,421 MXN Renta"
         }
       ]
     }
