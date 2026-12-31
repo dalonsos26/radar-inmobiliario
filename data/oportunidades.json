@@ -1,6 +1,60 @@
 {
   "delisted": [
     {
+      "id": "cf88fa09-e8b7-4a55-992c-019e9902687f",
+      "code": "NN-HAA949",
+      "title": "Bodega en Venta en Magdalenas, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Bodega",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "4,500,000 MXN Venta",
+      "precio_num": 4500000.0,
+      "superficie": "385 m²",
+      "area_num": 385.0,
+      "precio_m2": "$11,688/m²",
+      "pm2_num": 11688.31,
+      "ubicacion": "Magdalenas, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RE/MAX LAGUNA",
+      "fecha_publicacion": "2026-06-05",
+      "days_on_market": 156,
+      "link": "https://app.nocnok.com/crm/154940/properties/cf88fa09-e8b7-4a55-992c-019e9902687f",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-260605122145-df9e17a3be3642678e2a0aef41ab7e23s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260605122146-a122101c296f450689f131a846d8ba5fs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260605122145-50c2fea439b34fd9b1a8e9779e946137s.webp"
+      ],
+      "first_seen": "2026-06-08",
+      "last_seen": "2026-12-30",
+      "status": "delisted",
+      "delisted_at": "2026-12-30",
+      "days_listed": 205,
+      "precio_history": [
+        {
+          "date": "2026-06-08",
+          "precio_num": 5300000.0,
+          "precio": "5,300,000 MXN Venta"
+        },
+        {
+          "date": "2026-07-28",
+          "precio_num": 4900000.0,
+          "precio": "4,900,000 MXN Venta"
+        },
+        {
+          "date": "2026-11-18",
+          "precio_num": 4500000.0,
+          "precio": "4,500,000 MXN Venta"
+        }
+      ],
+      "delisted_reason": "sold",
+      "m2_terreno": 600,
+      "m2_construccion": 385,
+      "banos": 2,
+      "estacionamientos": null
+    },
+    {
       "id": "19d6e4f8-b80e-4510-8764-01a001ba02f2",
       "code": "NN-HDR115",
       "title": "Local en Renta en Granjas San Isidro, Torreón, Coahuila de Zaragoza",
@@ -41,6 +95,138 @@
       "m2_construccion": 175,
       "banos": null,
       "estacionamientos": null,
+      "delisted_reason": "sold"
+    },
+    {
+      "id": "54473866-5ebd-444a-8221-01a0d936d7db",
+      "code": "NN-HFY547",
+      "title": "Local en Renta en Gomez Palacio Centro, Gómez Palacio, Durango",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "15,000 MXN Renta",
+      "precio_num": 15000.0,
+      "superficie": "100 m²",
+      "area_num": 100.0,
+      "precio_m2": "$150.0/m²",
+      "pm2_num": 150.0,
+      "ubicacion": "Gomez Palacio Centro, Gómez Palacio, Durango",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "RE/MAX LAGUNA",
+      "fecha_publicacion": "2026-09-25",
+      "days_on_market": 96,
+      "link": "https://app.nocnok.com/crm/154940/properties/54473866-5ebd-444a-8221-01a0d936d7db",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-260925094129-2db812113193459c9d3a037019f5fde5s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260925094128-c419567c80a045c2ac63436072492d1fs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260925094128-7e932db8a4d7491e967ba3e2bc50111bs.webp"
+      ],
+      "first_seen": "2026-09-25",
+      "last_seen": "2026-12-30",
+      "status": "delisted",
+      "delisted_at": "2026-12-30",
+      "days_listed": 96,
+      "precio_history": [
+        {
+          "date": "2026-09-25",
+          "precio_num": 15000.0,
+          "precio": "15,000 MXN Renta"
+        }
+      ],
+      "m2_terreno": 100,
+      "m2_construccion": 100,
+      "banos": 1,
+      "estacionamientos": null,
+      "delisted_reason": "sold"
+    },
+    {
+      "id": "831398b4-c316-455b-b9e4-01a0f32c4ced",
+      "code": "NN-HGC703",
+      "title": "Oficina en Renta en Gomez Palacio Centro, Gómez Palacio, Durango",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "15,000 MXN Renta",
+      "precio_num": 15000.0,
+      "superficie": "100 m²",
+      "area_num": 100.0,
+      "precio_m2": "$150.0/m²",
+      "pm2_num": 150.0,
+      "ubicacion": "Gomez Palacio Centro, Gómez Palacio, Durango",
+      "municipio": "Gómez Palacio",
+      "estado": "Durango",
+      "broker": "RE/MAX LAGUNA",
+      "fecha_publicacion": "2026-09-30",
+      "days_on_market": 91,
+      "link": "https://app.nocnok.com/crm/154940/properties/831398b4-c316-455b-b9e4-01a0f32c4ced",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-260930103643-b8ee60c8e20f456bbbfb755fddc5ddccs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260930103642-2f03ba22c46e4027823f403e26eed43fs.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260930103642-ea3f393021da40c5a93e0bdde99992afs.webp"
+      ],
+      "first_seen": "2026-09-30",
+      "last_seen": "2026-12-30",
+      "status": "delisted",
+      "delisted_at": "2026-12-30",
+      "days_listed": 91,
+      "precio_history": [
+        {
+          "date": "2026-09-30",
+          "precio_num": 15000.0,
+          "precio": "15,000 MXN Renta"
+        }
+      ],
+      "m2_terreno": 100,
+      "m2_construccion": 100,
+      "banos": 1,
+      "estacionamientos": null,
+      "delisted_reason": "sold"
+    },
+    {
+      "id": "e2d3e7ad-6b49-4594-a9b0-01a1793608c3",
+      "code": "NN-HHR486",
+      "title": "Oficina en Renta en Loma Real - Avenida Principal",
+      "categoria": "Comercial",
+      "tipo": "Oficina",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "6,000 MXN Renta",
+      "precio_num": 6000.0,
+      "superficie": "120 m²",
+      "area_num": 120.0,
+      "precio_m2": "$50.0/m²",
+      "pm2_num": 50.0,
+      "ubicacion": "Loma Real, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "NATALIA GTZ & ASOC",
+      "fecha_publicacion": "2026-10-26",
+      "days_on_market": 65,
+      "link": "https://app.nocnok.com/crm/154940/properties/e2d3e7ad-6b49-4594-a9b0-01a1793608c3",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261026111654-20aee29053df4b158164063fe6072eb4s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261026111654-49559f27ed1e478ca5a57f79012c7817s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261026111654-a5de501c8efb49da93d4348b4391d39fs.webp"
+      ],
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-30",
+      "status": "delisted",
+      "delisted_at": "2026-12-30",
+      "days_listed": 65,
+      "precio_history": [
+        {
+          "date": "2026-10-26",
+          "precio_num": 6000.0,
+          "precio": "6,000 MXN Renta"
+        }
+      ],
+      "m2_terreno": 126,
+      "m2_construccion": 120,
+      "banos": 1,
+      "estacionamientos": 1,
       "delisted_reason": "sold"
     },
     {
@@ -75370,9 +75556,9 @@
       ],
       "first_seen": "2026-06-08",
       "last_seen": "2026-12-30",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 18,
+      "status": "delisted",
+      "delisted_at": "2026-12-30",
+      "days_listed": 205,
       "precio_history": [
         {
           "date": "2026-06-08",
@@ -75390,7 +75576,7 @@
           "precio": "4,500,000 MXN Venta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": 600,
       "m2_construccion": 385,
       "banos": 2,
