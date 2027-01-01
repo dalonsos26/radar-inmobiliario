@@ -1,6 +1,94 @@
 {
   "delisted": [
     {
+      "id": "f8764b8b-86af-4385-bf15-019e958858e1",
+      "code": "NN-HAA630",
+      "title": "Local en Renta en Santa Fe, Torreón, Coahuila de Zaragoza",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "7,350 MXN Renta",
+      "precio_num": 7350.0,
+      "superficie": "40 m²",
+      "area_num": 40.0,
+      "precio_m2": "$183.8/m²",
+      "pm2_num": 183.75,
+      "ubicacion": "Santa Fe, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "Sofía Medinilla Bienes Raíces",
+      "fecha_publicacion": "2026-06-04",
+      "days_on_market": 10,
+      "link": "https://app.nocnok.com/crm/154940/properties/f8764b8b-86af-4385-bf15-019e958858e1",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-260604200717-25a6d7af784c478abdf49225faba0d82s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260604200716-c4a7f88066a64c97bd15fdfab3f7230as.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260604200717-d6f4b251724a46d394a4df992a23e0bfs.webp"
+      ],
+      "first_seen": "2026-06-05",
+      "last_seen": "2026-12-31",
+      "status": "delisted",
+      "delisted_at": "2026-12-31",
+      "days_listed": 209,
+      "precio_history": [
+        {
+          "date": "2026-06-05",
+          "precio_num": 7350.0,
+          "precio": "7,350 MXN Renta"
+        }
+      ],
+      "delisted_reason": "sold",
+      "m2_terreno": null,
+      "m2_construccion": 40,
+      "banos": 1,
+      "estacionamientos": null
+    },
+    {
+      "id": "5de7fbfb-118b-499b-a09b-01a0b82b4c40",
+      "code": "NN-HFS179",
+      "title": "Bodega en Renta en Ciudad Industrial, Torreón, Coahuila de Zaragoza",
+      "categoria": "Industrial",
+      "tipo": "Bodega",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "19,500 MXN Renta",
+      "precio_num": 19500.0,
+      "superficie": "280 m²",
+      "area_num": 280.0,
+      "precio_m2": "$69.6/m²",
+      "pm2_num": 69.64,
+      "ubicacion": "Ciudad Industrial, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "FIRMEZA",
+      "fecha_publicacion": "2026-09-18",
+      "days_on_market": 104,
+      "link": "https://app.nocnok.com/crm/154940/properties/5de7fbfb-118b-499b-a09b-01a0b82b4c40",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-260919130441-ba9bfbf126694b25b52503040d7339e8s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260919130727-f50b56055ce448d68e5b9d3d59edd19es.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-260919131820-4c3211e4a99f459c936adc36486598e7s.webp"
+      ],
+      "first_seen": "2026-09-25",
+      "last_seen": "2026-12-31",
+      "status": "delisted",
+      "delisted_at": "2026-12-31",
+      "days_listed": 97,
+      "precio_history": [
+        {
+          "date": "2026-09-25",
+          "precio_num": 19500.0,
+          "precio": "19,500 MXN Renta"
+        }
+      ],
+      "m2_terreno": 280,
+      "m2_construccion": 280,
+      "banos": 2,
+      "estacionamientos": 4,
+      "delisted_reason": "sold"
+    },
+    {
       "id": "cf88fa09-e8b7-4a55-992c-019e9902687f",
       "code": "NN-HAA949",
       "title": "Bodega en Venta en Magdalenas, Torreón, Coahuila de Zaragoza",

@@ -93029,7 +93029,7 @@
       "tipo": "Bodega",
       "operacion": "Venta",
       "op_key": "venta",
-      "precio": "12,000,000 MXN Venta | 70,000 MXN Renta",
+      "precio": "12,000,000 MXN Venta | 90,000 MXN Renta",
       "precio_num": 12000000.0,
       "superficie": "2,603 m²",
       "area_num": 2603.0,
@@ -127684,9 +127684,9 @@
       ],
       "first_seen": "2026-06-05",
       "last_seen": "2026-12-31",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 199,
+      "status": "delisted",
+      "delisted_at": "2026-12-31",
+      "days_listed": 209,
       "precio_history": [
         {
           "date": "2026-06-05",
@@ -127694,7 +127694,7 @@
           "precio": "7,350 MXN Renta"
         }
       ],
-      "delisted_reason": null,
+      "delisted_reason": "sold",
       "m2_terreno": null,
       "m2_construccion": 40,
       "banos": 1,
@@ -241624,9 +241624,9 @@
       ],
       "first_seen": "2026-09-25",
       "last_seen": "2026-12-31",
-      "status": "active",
-      "delisted_at": null,
-      "days_listed": 0,
+      "status": "delisted",
+      "delisted_at": "2026-12-31",
+      "days_listed": 97,
       "precio_history": [
         {
           "date": "2026-09-25",
@@ -241637,7 +241637,8 @@
       "m2_terreno": 280,
       "m2_construccion": 280,
       "banos": 2,
-      "estacionamientos": 4
+      "estacionamientos": 4,
+      "delisted_reason": "sold"
     },
     "30cd574b-3ff5-49f6-a7a6-01a0b0e46751": {
       "id": "30cd574b-3ff5-49f6-a7a6-01a0b0e46751",
@@ -282257,6 +282258,49 @@
           "date": "2026-12-30",
           "precio_num": 38000.0,
           "precio": "38,000 MXN Renta"
+        }
+      ]
+    },
+    "4433932e-957f-43be-a274-01a2cd71eed0": {
+      "id": "4433932e-957f-43be-a274-01a2cd71eed0",
+      "code": "NN-HKQ417",
+      "title": "TALLER EN VENTA / PROPIEDAD DE USOS MIXTO",
+      "categoria": "Comercial",
+      "tipo": "Casa",
+      "operacion": "Venta",
+      "op_key": "venta",
+      "precio": "2,800,000 MXN Venta",
+      "precio_num": 2800000.0,
+      "superficie": "195.37 m²",
+      "area_num": 195.37,
+      "m2_terreno": 337.5,
+      "m2_construccion": 195.37,
+      "banos": 2,
+      "estacionamientos": null,
+      "precio_m2": "$14,332/m²",
+      "pm2_num": 14331.78,
+      "ubicacion": "Villa California, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "CVR CONSTRUCCIONES",
+      "fecha_publicacion": "2026-12-31",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/4433932e-957f-43be-a274-01a2cd71eed0",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-261231125946-70add89cb60e46eb873b1c9ca4ec44b8s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261231125946-dd9fb761a01e47869cb81aeb9a388af5s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-261231125946-93864624c15f456aa0f92a8c00cf5779s.webp"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2026-12-31",
+          "precio_num": 2800000.0,
+          "precio": "2,800,000 MXN Venta"
         }
       ]
     }
