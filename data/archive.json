@@ -282303,6 +282303,49 @@
           "precio": "2,800,000 MXN Venta"
         }
       ]
+    },
+    "b35306f8-fd73-4743-a4e3-01a2d2eca186": {
+      "id": "b35306f8-fd73-4743-a4e3-01a2d2eca186",
+      "code": "NN-HKQ468",
+      "title": "SE RENTA LOCAL COMERCIAL PARA ASOCIACION CIVIL",
+      "categoria": "Comercial",
+      "tipo": "Local",
+      "operacion": "Renta",
+      "op_key": "renta",
+      "precio": "20,000 MXN Renta",
+      "precio_num": 20000.0,
+      "superficie": "250 m²",
+      "area_num": 250.0,
+      "m2_terreno": 465,
+      "m2_construccion": 250,
+      "banos": null,
+      "estacionamientos": 3,
+      "precio_m2": "$80.0/m²",
+      "pm2_num": 80.0,
+      "ubicacion": "Torreon Centro, Torreón, Coahuila de Zaragoza",
+      "municipio": "Torreón",
+      "estado": "Coahuila de Zaragoza",
+      "broker": "TM Inmobiliaria",
+      "fecha_publicacion": "2027-01-01",
+      "days_on_market": 0,
+      "link": "https://app.nocnok.com/crm/154940/properties/b35306f8-fd73-4743-a4e3-01a2d2eca186",
+      "fotos_local": [
+        "https://s3.amazonaws.com/nocnok-img/pp-270101142448-edf5655ed77e463aa22ff3c931ecda19s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-270101142447-7ebbbd31cc0d4ebf8fbc9c4ed062b781s.webp",
+        "https://s3.amazonaws.com/nocnok-img/pp-270101142447-09b97344fc044407bca4626af6073334s.webp"
+      ],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "active",
+      "delisted_at": null,
+      "days_listed": 0,
+      "precio_history": [
+        {
+          "date": "2027-01-01",
+          "precio_num": 20000.0,
+          "precio": "20,000 MXN Renta"
+        }
+      ]
     }
   }
 }
